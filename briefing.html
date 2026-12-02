@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="投資ブリーフィング" />
   <link rel="apple-touch-icon" href="icon.png" />
-  <title>投資情報ブリーフィング [朝]</title>
+  <title>投資情報ブリーフィング [夕]</title>
   <style>
     :root[data-theme="dark"] {
       --bg: #0f1117;
@@ -521,11 +521,11 @@
 <header>
   <div class="header-left">
     <h1>📊 投資情報ブリーフィング</h1>
-    <span class="slot-badge">朝</span>
-    <span class="slot-desc">米国市場結果・ADR・先物・夜間ニュース</span>
+    <span class="slot-badge">夕</span>
+    <span class="slot-desc">日本大引け総括・主要決算・米国市場プレビュー</span>
   </div>
   <div class="header-right">
-    <span class="updated">更新: 2026年12月02日 14:15 JST</span>
+    <span class="updated">更新: 2026年12月02日 20:29 JST</span>
     <div class="claude-btns">
       <button class="btn-claude" onclick="copyClip('clip-overview', this)" title="全体の動きをニュースと紐付けて解説依頼">📊 全体解説を依頼</button>
       <button class="btn-claude" onclick="copyClip('clip-deep', this)" title="特に動きが大きかった指標の深掘り依頼">🔍 個別の動きを深掘り</button>
@@ -544,6 +544,41 @@
   <section class="card market-section">
     <div class="card-title">📈 マーケットデータ</div>
     <div class="market-grid">
+      
+      <div class="market-tile primary">
+        <div class="tile-name">日経225</div>
+        
+          <div class="tile-price">60,632.73 <span class="tile-unit">pt</span></div>
+          <div class="tile-change up">
+            +276.88&nbsp;&nbsp;+0.46%
+          </div>
+        
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">TOPIX (1306連動ETF)</div>
+        
+          <div class="tile-price">411.9 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +0.90&nbsp;&nbsp;+0.22%
+          </div>
+        
+        
+          <div class="tile-note">TOPIX指数連動ETF</div>
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">ドル円</div>
+        
+          <div class="tile-price">161.38 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +1.77&nbsp;&nbsp;+1.11%
+          </div>
+        
+        
+      </div>
       
       <div class="market-tile primary">
         <div class="tile-name">S&P 500</div>
@@ -567,7 +602,7 @@
         
       </div>
       
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">ダウ</div>
         
           <div class="tile-price">50,935.33 <span class="tile-unit"></span></div>
@@ -578,18 +613,7 @@
         
       </div>
       
-      <div class="market-tile primary">
-        <div class="tile-name">ドル円</div>
-        
-          <div class="tile-price">160.66 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +1.05&nbsp;&nbsp;+0.66%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">米10年債利回り</div>
         
           <div class="tile-price">5.054 <span class="tile-unit">%</span></div>
@@ -603,9 +627,9 @@
       <div class="market-tile ">
         <div class="tile-name">WTI原油</div>
         
-          <div class="tile-price">86.74 <span class="tile-unit">USD</span></div>
+          <div class="tile-price">87.61 <span class="tile-unit">USD</span></div>
           <div class="tile-change up">
-            +0.33&nbsp;&nbsp;+0.38%
+            +1.20&nbsp;&nbsp;+1.39%
           </div>
         
         
@@ -614,35 +638,11 @@
       <div class="market-tile ">
         <div class="tile-name">金</div>
         
-          <div class="tile-price">3626.10 <span class="tile-unit">USD</span></div>
-          <div class="tile-change down">
-            -1.60&nbsp;&nbsp;-0.04%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">日経225</div>
-        
-          <div class="tile-price">60,622.89 <span class="tile-unit">pt</span></div>
+          <div class="tile-price">3655.50 <span class="tile-unit">USD</span></div>
           <div class="tile-change up">
-            +267.04&nbsp;&nbsp;+0.44%
+            +27.80&nbsp;&nbsp;+0.77%
           </div>
         
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">TOPIX (1306連動ETF)</div>
-        
-          <div class="tile-price">412.2 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +1.20&nbsp;&nbsp;+0.29%
-          </div>
-        
-        
-          <div class="tile-note">TOPIX指数連動ETF</div>
         
       </div>
       
@@ -672,17 +672,8 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/9983:TYO" target="_blank" rel="noopener">ファーストリテイリング</a>
                 <span class="contrib-sector">小売</span>
               </td>
-              <td class="up">+29.64</td>
-              <td class="up">+0.98%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/7741:TYO" target="_blank" rel="noopener">HOYA</a>
-                <span class="contrib-sector">精密機器</span>
-              </td>
-              <td class="up">+20.54</td>
-              <td class="up">+2.35%</td>
+              <td class="up">+30.71</td>
+              <td class="up">+1.02%</td>
             </tr>
             
             <tr>
@@ -690,17 +681,17 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/6098:TYO" target="_blank" rel="noopener">リクルートHD</a>
                 <span class="contrib-sector">サービス</span>
               </td>
-              <td class="up">+20.18</td>
-              <td class="up">+3.28%</td>
+              <td class="up">+22.32</td>
+              <td class="up">+3.63%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6367:TYO" target="_blank" rel="noopener">ダイキン</a>
-                <span class="contrib-sector">機械</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/7741:TYO" target="_blank" rel="noopener">HOYA</a>
+                <span class="contrib-sector">精密機器</span>
               </td>
-              <td class="up">+12.86</td>
-              <td class="up">+1.51%</td>
+              <td class="up">+20.00</td>
+              <td class="up">+2.28%</td>
             </tr>
             
             <tr>
@@ -708,8 +699,17 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/6861:TYO" target="_blank" rel="noopener">キーエンス</a>
                 <span class="contrib-sector">電機</span>
               </td>
-              <td class="up">+12.68</td>
-              <td class="up">+2.34%</td>
+              <td class="up">+13.04</td>
+              <td class="up">+2.41%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/6367:TYO" target="_blank" rel="noopener">ダイキン</a>
+                <span class="contrib-sector">機械</span>
+              </td>
+              <td class="up">+11.25</td>
+              <td class="up">+1.32%</td>
             </tr>
             
             </tbody>
@@ -731,8 +731,8 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/6857:TYO" target="_blank" rel="noopener">アドバンテスト</a>
                 <span class="contrib-sector">電機</span>
               </td>
-              <td class="down">-9.11</td>
-              <td class="down">-0.91%</td>
+              <td class="down">-7.14</td>
+              <td class="down">-0.71%</td>
             </tr>
             
             <tr>
@@ -740,26 +740,8 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/9984:TYO" target="_blank" rel="noopener">ソフトバンクG</a>
                 <span class="contrib-sector">通信</span>
               </td>
-              <td class="down">-3.75</td>
-              <td class="down">-3.25%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/8058:TYO" target="_blank" rel="noopener">三菱商事</a>
-                <span class="contrib-sector">商社</span>
-              </td>
-              <td class="down">-1.50</td>
-              <td class="down">-0.79%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/7203:TYO" target="_blank" rel="noopener">トヨタ</a>
-                <span class="contrib-sector">自動車</span>
-              </td>
-              <td class="down">-1.21</td>
-              <td class="down">-0.99%</td>
+              <td class="down">-3.57</td>
+              <td class="down">-3.09%</td>
             </tr>
             
             <tr>
@@ -767,8 +749,26 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/8031:TYO" target="_blank" rel="noopener">三井物産</a>
                 <span class="contrib-sector">商社</span>
               </td>
-              <td class="down">-0.96</td>
-              <td class="down">-0.56%</td>
+              <td class="down">-2.21</td>
+              <td class="down">-1.29%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/7974:TYO" target="_blank" rel="noopener">任天堂</a>
+                <span class="contrib-sector">電機</span>
+              </td>
+              <td class="down">-1.96</td>
+              <td class="down">-0.63%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/8058:TYO" target="_blank" rel="noopener">三菱商事</a>
+                <span class="contrib-sector">商社</span>
+              </td>
+              <td class="down">-1.86</td>
+              <td class="down">-0.97%</td>
             </tr>
             
             </tbody>
@@ -915,7 +915,7 @@
 
   <!-- News -->
   <section class="card news-section">
-    <div class="card-title">📰 最新ニュース (16件)</div>
+    <div class="card-title">📰 最新ニュース (15件)</div>
     
     
     
@@ -925,65 +925,102 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📈 マーケット全般 (8件)</div>
+          <div class="news-group-title">📈 マーケット全般 (10件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/cd23965b3c662135d7ad5092f0340edb21d31d47?source=rss" target="_blank" rel="noopener">日本郵便、2027年2月1日から国際郵便料金を改定。米国あてEMS1kgは5300円から7400円、はがきは140円に(LIMO)</a>
+                <a href="https://news.yahoo.co.jp/articles/aa205b9ee1e8d54c95a07a0fb0979c62d1fc052d?source=rss" target="_blank" rel="noopener">トライアルが業績・配当を上方修正、エフィッシモがTOWA買い増し/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月2日号(ダイヤモンド・ザイ)</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/02 14:03</span>
+                <span>12/02 20:10</span>
               </div>
               
-              <div class="news-summary">日本郵便株式会社は2026年10月9日、国際郵便の料金を2027年2月1日から改定すると発表しました。EMS（国際スピード郵便）は全地帯・全重量帯で料金が変わり、米国あての1kgまでは現行の5300円…</div>
+              <div class="news-summary">◆今日の内容を10秒でチェック！ ・日経平均は5日続伸、一時1400円高もエヌビディア巡る不透明感から失速・トライアルHDが業績・配当を上方修正、エフィッシモがTOWA買い増し今日の株式相場＆話題株</div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1775929" target="_blank" rel="noopener">令和ＡＨ---大幅続落、148万3600株の立会外分売を予定、流通株式比率の向上など目的</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1776246" target="_blank" rel="noopener">Box株価が本日急騰した理由とは</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/02 14:00</span>
+                <span>12/02 20:03</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1775911" target="_blank" rel="noopener">NvidiaへのAI規制懸念がアジア株式市場の勢いを削ぐ</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/02 13:24</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1775903" target="_blank" rel="noopener">後場の日経平均は813円高でスタート、レーザーテックやSUMCOなどが上昇</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/02 13:00</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/303957" target="_blank" rel="noopener">FX/為替「ドル/円今日の見通し｜強い米経済指標で160円突破 ADP次第でドル高加速？」 外為どっとコム トゥデイ 2026年12月2日号</a>
+                <a href="https://zuuonline.com/archives/303970" target="_blank" rel="noopener">日々是相場［夕刊］――  2026年12月2日（水）</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">ZUU online</span>
-                <span>12/02 10:32</span>
+                <span>12/02 20:00</span>
               </div>
               
-              <div class="news-summary">主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月2日8時30分執筆・監修：株式会社外…</div>
+              <div class="news-summary">日経平均 60,632.73円 △276.88円 為替 １ドル＝160.847円 売買高（東証プライム、以下同） 29億8,035万株 売買代金 8兆7040億12百万円 値上り銘柄数 948銘柄 値…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1776219" target="_blank" rel="noopener">JPモルガン・チェース・アンド・カンパニーがMTUエアロエンジンズを格下げ、株価下落</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/02 19:57</span>
+              </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1776212" target="_blank" rel="noopener">Oomaの株価が本日急騰した理由とは</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/02 19:56</span>
+              </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1776200" target="_blank" rel="noopener">ムーグ株が時間外取引で小幅下落、新たな材料なく市場全体の軟調が要因</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/02 19:48</span>
+              </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/303969" target="_blank" rel="noopener">米ドル／円 ―― ロングは引き続き有効とみるがこの水準で買うなら短期勝負、ポジションを構築するのであれば深めの押し目を狙いたい</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/02 19:30</span>
+              </div>
+              
+              <div class="news-summary">この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「井口喜雄氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午後12時ころにトレ…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/303968" target="_blank" rel="noopener">米ドル／円 ―― 節目の160円を突破し160円台後半まで上昇、まずは今週のFOMCの行方に注目したい</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/02 19:00</span>
+              </div>
+              
+              <div class="news-summary">この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「西原宏一氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午前10時すぎに、現…</div>
               
             </div>
             
@@ -1013,19 +1050,6 @@
               
             </div>
             
-            <div class="news-item">
-              <div class="news-title">
-                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html" target="_blank" rel="noopener">NY外国為替市場 円高ドル安が進む 米雇用統計発表受け</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">NHK経済</span>
-                <span>08/07 22:14</span>
-              </div>
-              
-              <div class="news-summary">7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい…</div>
-              
-            </div>
-            
           </div>
         </div>
         
@@ -1033,8 +1057,21 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">🌐 マクロ・金利 (1件)</div>
+          <div class="news-group-title">🌐 マクロ・金利 (2件)</div>
           <div class="news-list">
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/303914" target="_blank" rel="noopener">FRBの金融政策を占う「ブレークイーブン雇用増」の動向</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/02 15:00</span>
+              </div>
+              
+              <div class="news-summary">この記事は2026年11月20日に「きんざいOnline：週刊金融財政事情」で公開された「FRBの金融政策を占う「ブレークイーブン雇用増」の動向」を一部編集し、転載したものです。 米国の雇用統計を見る…</div>
+              
+            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -1056,32 +1093,8 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📋 決算・個別銘柄 (3件)</div>
+          <div class="news-group-title">📋 決算・個別銘柄 (1件)</div>
           <div class="news-list">
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/89b8b6250df07c3aed0057d16155589a8cc097e9?source=rss" target="_blank" rel="noopener">【村田製作所】配当は年70円の予想、11月30日開催のIR DayではMLCC売上を2030年度に2倍以上にする計画も(LIMO)</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/02 14:10</span>
-              </div>
-              
-              <div class="news-summary">村田製作所＜6981＞は11月30日、「IR Day 2026 事業説明会」を開き、AIの活用がデータセンターから幅広い用途へ広がるなかで、新たな成長機会を取り込んでいく考えを説明しました。◆【村田製…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1775925" target="_blank" rel="noopener">オンデック---ストップ高買い気配、26年11月期の営業利益予想を上方修正、従来予想の2.7倍</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/02 14:00</span>
-              </div>
-              
-            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -1103,43 +1116,19 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📌 その他 (4件)</div>
+          <div class="news-group-title">📌 その他 (2件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1775909" target="_blank" rel="noopener">サイバーマンデー延長セール：AIで2027年の投資機会を発見、最大55%オフ</a>
+                <a href="https://news.yahoo.co.jp/articles/8e4acda7df9ba6493a5137a0a9cb1158e2b32105?source=rss" target="_blank" rel="noopener">EU、核融合商用化へ戦略　茨城での研究開発も支援(共同通信)</a>
               </div>
               <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/02 13:13</span>
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>12/02 20:19</span>
               </div>
               
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/303586" target="_blank" rel="noopener">区分マンションとは？分譲マンションとの違いや投資のメリット・デメリットを初心者向けに解説</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/02 10:00</span>
-              </div>
-              
-              <div class="news-summary">区分マンションとは、一棟の建物を住戸ごとに区切り、一室単位で所有できるマンションのことです（法律上は「区分所有建物」）。 その一室を購入して第三者に賃貸し、家賃収入を得ることを「区分マンション投資」と…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/303587" target="_blank" rel="noopener">年収2,000万円の会社員の節税は不動産投資が有力｜仕組みとシミュレーション・注意点を解説</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/02 10:00</span>
-              </div>
-              
-              <div class="news-summary">年収2,000万円の会社員は所得税・住民税の負担が重く、使える控除も限られるため、節税の選択肢が少ない層です。そのなかで有力なのが、減価償却と損益通算によって課税所得を圧縮できる不動産投資です。 高い…</div>
+              <div class="news-summary">【ブリュッセル共同】欧州連合（EU）欧州委員会は2日、次世代エネルギーとして期待される核融合発電の商用化に向けた戦略を発表した。EU域内で初となる核融合発電所の建設を目指す。安全性を確保し、民間の投資…</div>
               
             </div>
             
@@ -1166,34 +1155,34 @@
 </main>
 
 <!-- Hidden clipboard data -->
-<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-02 14:15）の投資ブリーフィング情報です。
+<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-02 20:29）の投資ブリーフィング情報です。
 
-【時間帯】朝（米国市場結果・ADR・先物・夜間ニュース）
+【時間帯】夕（日本大引け総括・主要決算・米国市場プレビュー）
 
 【マーケットデータ】
+- 日経225: 60,632.73 pt (+0.46%)
+- TOPIX (1306連動ETF): 411.9 円 (+0.22%)
+- ドル円: 161.38 円 (+1.11%)
 - S&P 500: 7,404.20 (+0.81%)
 - NASDAQ: 24,800.05 (+1.31%)
 - ダウ: 50,935.33 (+0.22%)
-- ドル円: 160.66 円 (+0.66%)
 - 米10年債利回り: 5.054 % (+2.66%)
-- WTI原油: 86.74 USD (+0.38%)
-- 金: 3626.10 USD (-0.04%)
-- 日経225: 60,622.89 pt (+0.44%)
-- TOPIX (1306連動ETF): 412.2 円 (+0.29%)
+- WTI原油: 87.61 USD (+1.39%)
+- 金: 3655.50 USD (+0.77%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++29.64円  ファーストリテイリング(9983)  +0.98%  [小売]
-  ++20.54円  HOYA(7741)  +2.35%  [精密機器]
-  ++20.18円  リクルートHD(6098)  +3.28%  [サービス]
-  ++12.86円  ダイキン(6367)  +1.51%  [機械]
-  ++12.68円  キーエンス(6861)  +2.34%  [電機]
+  ++30.71円  ファーストリテイリング(9983)  +1.02%  [小売]
+  ++22.32円  リクルートHD(6098)  +3.63%  [サービス]
+  ++20.00円  HOYA(7741)  +2.28%  [精密機器]
+  ++13.04円  キーエンス(6861)  +2.41%  [電機]
+  ++11.25円  ダイキン(6367)  +1.32%  [機械]
 ▼ 日経225 (下落寄与TOP5)
-  -9.11円  アドバンテスト(6857)  -0.91%  [電機]
-  -3.75円  ソフトバンクG(9984)  -3.25%  [通信]
-  -1.50円  三菱商事(8058)  -0.79%  [商社]
-  -1.21円  トヨタ(7203)  -0.99%  [自動車]
-  -0.96円  三井物産(8031)  -0.56%  [商社]
+  -7.14円  アドバンテスト(6857)  -0.71%  [電機]
+  -3.57円  ソフトバンクG(9984)  -3.09%  [通信]
+  -2.21円  三井物産(8031)  -1.29%  [商社]
+  -1.96円  任天堂(7974)  -0.63%  [電機]
+  -1.86円  三菱商事(8058)  -0.97%  [商社]
 ▼ S&P500 (上昇寄与TOP5)
   ++16.21pt  Nvidia(NVDA)  +2.70%  wt:8.17%  [Information Technology]
   ++12.94pt  Broadcom(AVGO)  +5.41%  wt:3.25%  [Information Technology]
@@ -1208,31 +1197,30 @@
   -2.09pt  Johnson & Johnson(JNJ)  -1.90%  wt:1.49%  [Health Care]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 日本郵便、2027年2月1日から国際郵便料金を改定。米国あてEMS1kgは5300円から7400円、はがきは140円に(LIMO) (12/02 14:03)
-  概要: 日本郵便株式会社は2026年10月9日、国際郵便の料金を2027年2月1日から改定すると発表しました。EMS（国際スピード郵便）は全地帯・全重量帯で料金が変わり、米国あての1kgまでは現行の5300円
-- [Investing.com日本] 令和ＡＨ---大幅続落、148万3600株の立会外分売を予定、流通株式比率の向上など目的 (12/02 14:00)
-- [Investing.com日本] NvidiaへのAI規制懸念がアジア株式市場の勢いを削ぐ (12/02 13:24)
-- [Investing.com日本] 後場の日経平均は813円高でスタート、レーザーテックやSUMCOなどが上昇 (12/02 13:00)
-- [ZUU online] FX/為替「ドル/円今日の見通し｜強い米経済指標で160円突破 ADP次第でドル高加速？」 外為どっとコム トゥデイ 2026年12月2日号 (12/02 10:32)
-  概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月2日8時30分執筆・監修：株式会社外
+- [Yahoo!ファイナンス] トライアルが業績・配当を上方修正、エフィッシモがTOWA買い増し/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月2日号(ダイヤモンド・ザイ) (12/02 20:10)
+  概要: ◆今日の内容を10秒でチェック！ ・日経平均は5日続伸、一時1400円高もエヌビディア巡る不透明感から失速・トライアルHDが業績・配当を上方修正、エフィッシモがTOWA買い増し今日の株式相場＆話題株
+- [Investing.com日本] Box株価が本日急騰した理由とは (12/02 20:03)
+- [ZUU online] 日々是相場［夕刊］――  2026年12月2日（水） (12/02 20:00)
+  概要: 日経平均 60,632.73円 △276.88円 為替 １ドル＝160.847円 売買高（東証プライム、以下同） 29億8,035万株 売買代金 8兆7040億12百万円 値上り銘柄数 948銘柄 値
+- [Investing.com日本] JPモルガン・チェース・アンド・カンパニーがMTUエアロエンジンズを格下げ、株価下落 (12/02 19:57)
+- [Investing.com日本] Oomaの株価が本日急騰した理由とは (12/02 19:56)
+- [Investing.com日本] ムーグ株が時間外取引で小幅下落、新たな材料なく市場全体の軟調が要因 (12/02 19:48)
+- [ZUU online] 米ドル／円 ―― ロングは引き続き有効とみるがこの水準で買うなら短期勝負、ポジションを構築するのであれば深めの押し目を狙いたい (12/02 19:30)
+  概要: この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「井口喜雄氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午後12時ころにトレ
+- [ZUU online] 米ドル／円 ―― 節目の160円を突破し160円台後半まで上昇、まずは今週のFOMCの行方に注目したい (12/02 19:00)
+  概要: この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「西原宏一氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午前10時すぎに、現
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
-- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
-  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
+- [ZUU online] FRBの金融政策を占う「ブレークイーブン雇用増」の動向 (12/02 15:00)
+  概要: この記事は2026年11月20日に「きんざいOnline：週刊金融財政事情」で公開された「FRBの金融政策を占う「ブレークイーブン雇用増」の動向」を一部編集し、転載したものです。 米国の雇用統計を見る
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Yahoo!ファイナンス] 【村田製作所】配当は年70円の予想、11月30日開催のIR DayではMLCC売上を2030年度に2倍以上にする計画も(LIMO) (12/02 14:10)
-  概要: 村田製作所＜6981＞は11月30日、「IR Day 2026 事業説明会」を開き、AIの活用がデータセンターから幅広い用途へ広がるなかで、新たな成長機会を取り込んでいく考えを説明しました。◆【村田製
-- [Investing.com日本] オンデック---ストップ高買い気配、26年11月期の営業利益予想を上方修正、従来予想の2.7倍 (12/02 14:00)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Investing.com日本] サイバーマンデー延長セール：AIで2027年の投資機会を発見、最大55%オフ (12/02 13:13)
-- [ZUU online] 区分マンションとは？分譲マンションとの違いや投資のメリット・デメリットを初心者向けに解説 (12/02 10:00)
-  概要: 区分マンションとは、一棟の建物を住戸ごとに区切り、一室単位で所有できるマンションのことです（法律上は「区分所有建物」）。 その一室を購入して第三者に賃貸し、家賃収入を得ることを「区分マンション投資」と
-- [ZUU online] 年収2,000万円の会社員の節税は不動産投資が有力｜仕組みとシミュレーション・注意点を解説 (12/02 10:00)
-  概要: 年収2,000万円の会社員は所得税・住民税の負担が重く、使える控除も限られるため、節税の選択肢が少ない層です。そのなかで有力なのが、減価償却と損益通算によって課税所得を圧縮できる不動産投資です。 高い
+- [Yahoo!ファイナンス] EU、核融合商用化へ戦略　茨城での研究開発も支援(共同通信) (12/02 20:19)
+  概要: 【ブリュッセル共同】欧州連合（EU）欧州委員会は2日、次世代エネルギーとして期待される核融合発電の商用化に向けた戦略を発表した。EU域内で初となる核融合発電所の建設を目指す。安全性を確保し、民間の投資
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1249,29 +1237,29 @@
 特に動きが大きかった指標について、その背景をニュースから推測して解説してください。
 
 【マーケットデータ】
+- 日経225: 60,632.73 pt (+0.46%)
+- TOPIX (1306連動ETF): 411.9 円 (+0.22%)
+- ドル円: 161.38 円 (+1.11%)
 - S&P 500: 7,404.20 (+0.81%)
 - NASDAQ: 24,800.05 (+1.31%)
 - ダウ: 50,935.33 (+0.22%)
-- ドル円: 160.66 円 (+0.66%)
 - 米10年債利回り: 5.054 % (+2.66%)
-- WTI原油: 86.74 USD (+0.38%)
-- 金: 3626.10 USD (-0.04%)
-- 日経225: 60,622.89 pt (+0.44%)
-- TOPIX (1306連動ETF): 412.2 円 (+0.29%)
+- WTI原油: 87.61 USD (+1.39%)
+- 金: 3655.50 USD (+0.77%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++29.64円  ファーストリテイリング(9983)  +0.98%  [小売]
-  ++20.54円  HOYA(7741)  +2.35%  [精密機器]
-  ++20.18円  リクルートHD(6098)  +3.28%  [サービス]
-  ++12.86円  ダイキン(6367)  +1.51%  [機械]
-  ++12.68円  キーエンス(6861)  +2.34%  [電機]
+  ++30.71円  ファーストリテイリング(9983)  +1.02%  [小売]
+  ++22.32円  リクルートHD(6098)  +3.63%  [サービス]
+  ++20.00円  HOYA(7741)  +2.28%  [精密機器]
+  ++13.04円  キーエンス(6861)  +2.41%  [電機]
+  ++11.25円  ダイキン(6367)  +1.32%  [機械]
 ▼ 日経225 (下落寄与TOP5)
-  -9.11円  アドバンテスト(6857)  -0.91%  [電機]
-  -3.75円  ソフトバンクG(9984)  -3.25%  [通信]
-  -1.50円  三菱商事(8058)  -0.79%  [商社]
-  -1.21円  トヨタ(7203)  -0.99%  [自動車]
-  -0.96円  三井物産(8031)  -0.56%  [商社]
+  -7.14円  アドバンテスト(6857)  -0.71%  [電機]
+  -3.57円  ソフトバンクG(9984)  -3.09%  [通信]
+  -2.21円  三井物産(8031)  -1.29%  [商社]
+  -1.96円  任天堂(7974)  -0.63%  [電機]
+  -1.86円  三菱商事(8058)  -0.97%  [商社]
 ▼ S&P500 (上昇寄与TOP5)
   ++16.21pt  Nvidia(NVDA)  +2.70%  wt:8.17%  [Information Technology]
   ++12.94pt  Broadcom(AVGO)  +5.41%  wt:3.25%  [Information Technology]
@@ -1286,31 +1274,30 @@
   -2.09pt  Johnson & Johnson(JNJ)  -1.90%  wt:1.49%  [Health Care]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 日本郵便、2027年2月1日から国際郵便料金を改定。米国あてEMS1kgは5300円から7400円、はがきは140円に(LIMO) (12/02 14:03)
-  概要: 日本郵便株式会社は2026年10月9日、国際郵便の料金を2027年2月1日から改定すると発表しました。EMS（国際スピード郵便）は全地帯・全重量帯で料金が変わり、米国あての1kgまでは現行の5300円
-- [Investing.com日本] 令和ＡＨ---大幅続落、148万3600株の立会外分売を予定、流通株式比率の向上など目的 (12/02 14:00)
-- [Investing.com日本] NvidiaへのAI規制懸念がアジア株式市場の勢いを削ぐ (12/02 13:24)
-- [Investing.com日本] 後場の日経平均は813円高でスタート、レーザーテックやSUMCOなどが上昇 (12/02 13:00)
-- [ZUU online] FX/為替「ドル/円今日の見通し｜強い米経済指標で160円突破 ADP次第でドル高加速？」 外為どっとコム トゥデイ 2026年12月2日号 (12/02 10:32)
-  概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月2日8時30分執筆・監修：株式会社外
+- [Yahoo!ファイナンス] トライアルが業績・配当を上方修正、エフィッシモがTOWA買い増し/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月2日号(ダイヤモンド・ザイ) (12/02 20:10)
+  概要: ◆今日の内容を10秒でチェック！ ・日経平均は5日続伸、一時1400円高もエヌビディア巡る不透明感から失速・トライアルHDが業績・配当を上方修正、エフィッシモがTOWA買い増し今日の株式相場＆話題株
+- [Investing.com日本] Box株価が本日急騰した理由とは (12/02 20:03)
+- [ZUU online] 日々是相場［夕刊］――  2026年12月2日（水） (12/02 20:00)
+  概要: 日経平均 60,632.73円 △276.88円 為替 １ドル＝160.847円 売買高（東証プライム、以下同） 29億8,035万株 売買代金 8兆7040億12百万円 値上り銘柄数 948銘柄 値
+- [Investing.com日本] JPモルガン・チェース・アンド・カンパニーがMTUエアロエンジンズを格下げ、株価下落 (12/02 19:57)
+- [Investing.com日本] Oomaの株価が本日急騰した理由とは (12/02 19:56)
+- [Investing.com日本] ムーグ株が時間外取引で小幅下落、新たな材料なく市場全体の軟調が要因 (12/02 19:48)
+- [ZUU online] 米ドル／円 ―― ロングは引き続き有効とみるがこの水準で買うなら短期勝負、ポジションを構築するのであれば深めの押し目を狙いたい (12/02 19:30)
+  概要: この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「井口喜雄氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午後12時ころにトレ
+- [ZUU online] 米ドル／円 ―― 節目の160円を突破し160円台後半まで上昇、まずは今週のFOMCの行方に注目したい (12/02 19:00)
+  概要: この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「西原宏一氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午前10時すぎに、現
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
-- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
-  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
+- [ZUU online] FRBの金融政策を占う「ブレークイーブン雇用増」の動向 (12/02 15:00)
+  概要: この記事は2026年11月20日に「きんざいOnline：週刊金融財政事情」で公開された「FRBの金融政策を占う「ブレークイーブン雇用増」の動向」を一部編集し、転載したものです。 米国の雇用統計を見る
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Yahoo!ファイナンス] 【村田製作所】配当は年70円の予想、11月30日開催のIR DayではMLCC売上を2030年度に2倍以上にする計画も(LIMO) (12/02 14:10)
-  概要: 村田製作所＜6981＞は11月30日、「IR Day 2026 事業説明会」を開き、AIの活用がデータセンターから幅広い用途へ広がるなかで、新たな成長機会を取り込んでいく考えを説明しました。◆【村田製
-- [Investing.com日本] オンデック---ストップ高買い気配、26年11月期の営業利益予想を上方修正、従来予想の2.7倍 (12/02 14:00)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Investing.com日本] サイバーマンデー延長セール：AIで2027年の投資機会を発見、最大55%オフ (12/02 13:13)
-- [ZUU online] 区分マンションとは？分譲マンションとの違いや投資のメリット・デメリットを初心者向けに解説 (12/02 10:00)
-  概要: 区分マンションとは、一棟の建物を住戸ごとに区切り、一室単位で所有できるマンションのことです（法律上は「区分所有建物」）。 その一室を購入して第三者に賃貸し、家賃収入を得ることを「区分マンション投資」と
-- [ZUU online] 年収2,000万円の会社員の節税は不動産投資が有力｜仕組みとシミュレーション・注意点を解説 (12/02 10:00)
-  概要: 年収2,000万円の会社員は所得税・住民税の負担が重く、使える控除も限られるため、節税の選択肢が少ない層です。そのなかで有力なのが、減価償却と損益通算によって課税所得を圧縮できる不動産投資です。 高い
+- [Yahoo!ファイナンス] EU、核融合商用化へ戦略　茨城での研究開発も支援(共同通信) (12/02 20:19)
+  概要: 【ブリュッセル共同】欧州連合（EU）欧州委員会は2日、次世代エネルギーとして期待される核融合発電の商用化に向けた戦略を発表した。EU域内で初となる核融合発電所の建設を目指す。安全性を確保し、民間の投資
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1321,29 +1308,29 @@
 <textarea id="clip-risk"     readonly style="position:absolute;left:-9999px;top:0">以下の情報から、投資判断において注視すべきリスクと注目点を抽出してください。
 
 【マーケットデータ】
+- 日経225: 60,632.73 pt (+0.46%)
+- TOPIX (1306連動ETF): 411.9 円 (+0.22%)
+- ドル円: 161.38 円 (+1.11%)
 - S&P 500: 7,404.20 (+0.81%)
 - NASDAQ: 24,800.05 (+1.31%)
 - ダウ: 50,935.33 (+0.22%)
-- ドル円: 160.66 円 (+0.66%)
 - 米10年債利回り: 5.054 % (+2.66%)
-- WTI原油: 86.74 USD (+0.38%)
-- 金: 3626.10 USD (-0.04%)
-- 日経225: 60,622.89 pt (+0.44%)
-- TOPIX (1306連動ETF): 412.2 円 (+0.29%)
+- WTI原油: 87.61 USD (+1.39%)
+- 金: 3655.50 USD (+0.77%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++29.64円  ファーストリテイリング(9983)  +0.98%  [小売]
-  ++20.54円  HOYA(7741)  +2.35%  [精密機器]
-  ++20.18円  リクルートHD(6098)  +3.28%  [サービス]
-  ++12.86円  ダイキン(6367)  +1.51%  [機械]
-  ++12.68円  キーエンス(6861)  +2.34%  [電機]
+  ++30.71円  ファーストリテイリング(9983)  +1.02%  [小売]
+  ++22.32円  リクルートHD(6098)  +3.63%  [サービス]
+  ++20.00円  HOYA(7741)  +2.28%  [精密機器]
+  ++13.04円  キーエンス(6861)  +2.41%  [電機]
+  ++11.25円  ダイキン(6367)  +1.32%  [機械]
 ▼ 日経225 (下落寄与TOP5)
-  -9.11円  アドバンテスト(6857)  -0.91%  [電機]
-  -3.75円  ソフトバンクG(9984)  -3.25%  [通信]
-  -1.50円  三菱商事(8058)  -0.79%  [商社]
-  -1.21円  トヨタ(7203)  -0.99%  [自動車]
-  -0.96円  三井物産(8031)  -0.56%  [商社]
+  -7.14円  アドバンテスト(6857)  -0.71%  [電機]
+  -3.57円  ソフトバンクG(9984)  -3.09%  [通信]
+  -2.21円  三井物産(8031)  -1.29%  [商社]
+  -1.96円  任天堂(7974)  -0.63%  [電機]
+  -1.86円  三菱商事(8058)  -0.97%  [商社]
 ▼ S&P500 (上昇寄与TOP5)
   ++16.21pt  Nvidia(NVDA)  +2.70%  wt:8.17%  [Information Technology]
   ++12.94pt  Broadcom(AVGO)  +5.41%  wt:3.25%  [Information Technology]
@@ -1358,31 +1345,30 @@
   -2.09pt  Johnson & Johnson(JNJ)  -1.90%  wt:1.49%  [Health Care]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 日本郵便、2027年2月1日から国際郵便料金を改定。米国あてEMS1kgは5300円から7400円、はがきは140円に(LIMO) (12/02 14:03)
-  概要: 日本郵便株式会社は2026年10月9日、国際郵便の料金を2027年2月1日から改定すると発表しました。EMS（国際スピード郵便）は全地帯・全重量帯で料金が変わり、米国あての1kgまでは現行の5300円
-- [Investing.com日本] 令和ＡＨ---大幅続落、148万3600株の立会外分売を予定、流通株式比率の向上など目的 (12/02 14:00)
-- [Investing.com日本] NvidiaへのAI規制懸念がアジア株式市場の勢いを削ぐ (12/02 13:24)
-- [Investing.com日本] 後場の日経平均は813円高でスタート、レーザーテックやSUMCOなどが上昇 (12/02 13:00)
-- [ZUU online] FX/為替「ドル/円今日の見通し｜強い米経済指標で160円突破 ADP次第でドル高加速？」 外為どっとコム トゥデイ 2026年12月2日号 (12/02 10:32)
-  概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月2日8時30分執筆・監修：株式会社外
+- [Yahoo!ファイナンス] トライアルが業績・配当を上方修正、エフィッシモがTOWA買い増し/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月2日号(ダイヤモンド・ザイ) (12/02 20:10)
+  概要: ◆今日の内容を10秒でチェック！ ・日経平均は5日続伸、一時1400円高もエヌビディア巡る不透明感から失速・トライアルHDが業績・配当を上方修正、エフィッシモがTOWA買い増し今日の株式相場＆話題株
+- [Investing.com日本] Box株価が本日急騰した理由とは (12/02 20:03)
+- [ZUU online] 日々是相場［夕刊］――  2026年12月2日（水） (12/02 20:00)
+  概要: 日経平均 60,632.73円 △276.88円 為替 １ドル＝160.847円 売買高（東証プライム、以下同） 29億8,035万株 売買代金 8兆7040億12百万円 値上り銘柄数 948銘柄 値
+- [Investing.com日本] JPモルガン・チェース・アンド・カンパニーがMTUエアロエンジンズを格下げ、株価下落 (12/02 19:57)
+- [Investing.com日本] Oomaの株価が本日急騰した理由とは (12/02 19:56)
+- [Investing.com日本] ムーグ株が時間外取引で小幅下落、新たな材料なく市場全体の軟調が要因 (12/02 19:48)
+- [ZUU online] 米ドル／円 ―― ロングは引き続き有効とみるがこの水準で買うなら短期勝負、ポジションを構築するのであれば深めの押し目を狙いたい (12/02 19:30)
+  概要: この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「井口喜雄氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午後12時ころにトレ
+- [ZUU online] 米ドル／円 ―― 節目の160円を突破し160円台後半まで上昇、まずは今週のFOMCの行方に注目したい (12/02 19:00)
+  概要: この記事は2026年12月2日（水）に「羊飼いのFXブログ」で公開された「西原宏一氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月2日（水）の午前10時すぎに、現
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
-- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
-  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
+- [ZUU online] FRBの金融政策を占う「ブレークイーブン雇用増」の動向 (12/02 15:00)
+  概要: この記事は2026年11月20日に「きんざいOnline：週刊金融財政事情」で公開された「FRBの金融政策を占う「ブレークイーブン雇用増」の動向」を一部編集し、転載したものです。 米国の雇用統計を見る
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Yahoo!ファイナンス] 【村田製作所】配当は年70円の予想、11月30日開催のIR DayではMLCC売上を2030年度に2倍以上にする計画も(LIMO) (12/02 14:10)
-  概要: 村田製作所＜6981＞は11月30日、「IR Day 2026 事業説明会」を開き、AIの活用がデータセンターから幅広い用途へ広がるなかで、新たな成長機会を取り込んでいく考えを説明しました。◆【村田製
-- [Investing.com日本] オンデック---ストップ高買い気配、26年11月期の営業利益予想を上方修正、従来予想の2.7倍 (12/02 14:00)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Investing.com日本] サイバーマンデー延長セール：AIで2027年の投資機会を発見、最大55%オフ (12/02 13:13)
-- [ZUU online] 区分マンションとは？分譲マンションとの違いや投資のメリット・デメリットを初心者向けに解説 (12/02 10:00)
-  概要: 区分マンションとは、一棟の建物を住戸ごとに区切り、一室単位で所有できるマンションのことです（法律上は「区分所有建物」）。 その一室を購入して第三者に賃貸し、家賃収入を得ることを「区分マンション投資」と
-- [ZUU online] 年収2,000万円の会社員の節税は不動産投資が有力｜仕組みとシミュレーション・注意点を解説 (12/02 10:00)
-  概要: 年収2,000万円の会社員は所得税・住民税の負担が重く、使える控除も限られるため、節税の選択肢が少ない層です。そのなかで有力なのが、減価償却と損益通算によって課税所得を圧縮できる不動産投資です。 高い
+- [Yahoo!ファイナンス] EU、核融合商用化へ戦略　茨城での研究開発も支援(共同通信) (12/02 20:19)
+  概要: 【ブリュッセル共同】欧州連合（EU）欧州委員会は2日、次世代エネルギーとして期待される核融合発電の商用化に向けた戦略を発表した。EU域内で初となる核融合発電所の建設を目指す。安全性を確保し、民間の投資
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
