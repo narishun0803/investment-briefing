@@ -525,7 +525,7 @@
     <span class="slot-desc">米国市場結果・ADR・先物・夜間ニュース</span>
   </div>
   <div class="header-right">
-    <span class="updated">更新: 2026年12月12日 10:01 JST</span>
+    <span class="updated">更新: 2026年12月12日 15:16 JST</span>
     <div class="claude-btns">
       <button class="btn-claude" onclick="copyClip('clip-overview', this)" title="全体の動きをニュースと紐付けて解説依頼">📊 全体解説を依頼</button>
       <button class="btn-claude" onclick="copyClip('clip-deep', this)" title="特に動きが大きかった指標の深掘り依頼">🔍 個別の動きを深掘り</button>
@@ -603,9 +603,9 @@
       <div class="market-tile ">
         <div class="tile-name">WTI原油</div>
         
-          <div class="tile-price">76.95 <span class="tile-unit">USD</span></div>
+          <div class="tile-price">77.20 <span class="tile-unit">USD</span></div>
           <div class="tile-change down">
-            -4.96&nbsp;&nbsp;-6.06%
+            -4.71&nbsp;&nbsp;-5.75%
           </div>
         
         
@@ -614,9 +614,9 @@
       <div class="market-tile ">
         <div class="tile-name">金</div>
         
-          <div class="tile-price">3753.40 <span class="tile-unit">USD</span></div>
-          <div class="tile-change up">
-            +7.60&nbsp;&nbsp;+0.20%
+          <div class="tile-price">3743.70 <span class="tile-unit">USD</span></div>
+          <div class="tile-change down">
+            -2.10&nbsp;&nbsp;-0.06%
           </div>
         
         
@@ -625,9 +625,9 @@
       <div class="market-tile ">
         <div class="tile-name">日経225</div>
         
-          <div class="tile-price">59,814.04 <span class="tile-unit">pt</span></div>
-          <div class="tile-change flat">
-            +0.00&nbsp;&nbsp;+0.00%
+          <div class="tile-price">57,564.61 <span class="tile-unit">pt</span></div>
+          <div class="tile-change down">
+            -2249.43&nbsp;&nbsp;-3.76%
           </div>
         
         
@@ -747,12 +747,130 @@
 
         <div class="contrib-sub">
           <div class="contrib-sub-label up">▲ 上昇寄与 TOP5</div>
-          <p class="contrib-empty">データなし</p>
+          
+          <table class="contrib-table">
+            <thead><tr>
+              <th>銘柄</th><th>寄与(pt)</th><th>騰落</th><th>比率</th>
+            </tr></thead>
+            <tbody>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/AVGO:NASDAQ" target="_blank" rel="noopener">AVGO</a>
+                <span class="contrib-sector">Broadcom</span>
+              </td>
+              <td class="up">+21.84</td>
+              <td class="up">+8.72%</td>
+              <td style="color:var(--text2)">3.55%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/META:NASDAQ" target="_blank" rel="noopener">META</a>
+                <span class="contrib-sector">Meta Platforms</span>
+              </td>
+              <td class="up">+14.90</td>
+              <td class="up">+5.85%</td>
+              <td style="color:var(--text2)">3.61%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/NVDA:NASDAQ" target="_blank" rel="noopener">NVDA</a>
+                <span class="contrib-sector">Nvidia</span>
+              </td>
+              <td class="up">+8.81</td>
+              <td class="up">+1.56%</td>
+              <td style="color:var(--text2)">8.01%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/MU:NASDAQ" target="_blank" rel="noopener">MU</a>
+                <span class="contrib-sector">Micron Technology</span>
+              </td>
+              <td class="up">+8.33</td>
+              <td class="up">+6.62%</td>
+              <td style="color:var(--text2)">1.79%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/AMZN:NASDAQ" target="_blank" rel="noopener">AMZN</a>
+                <span class="contrib-sector">Amazon</span>
+              </td>
+              <td class="up">+4.38</td>
+              <td class="up">+1.00%</td>
+              <td style="color:var(--text2)">6.21%</td>
+            </tr>
+            
+            </tbody>
+          </table>
+          
         </div>
 
         <div class="contrib-sub">
           <div class="contrib-sub-label down">▼ 下落寄与 TOP5</div>
-          <p class="contrib-empty">データなし</p>
+          
+          <table class="contrib-table">
+            <thead><tr>
+              <th>銘柄</th><th>寄与(pt)</th><th>騰落</th><th>比率</th>
+            </tr></thead>
+            <tbody>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/GOOG:NASDAQ" target="_blank" rel="noopener">GOOG</a>
+                <span class="contrib-sector">Alphabet Inc. (Class…</span>
+              </td>
+              <td class="down">-7.21</td>
+              <td class="down">-1.32%</td>
+              <td style="color:var(--text2)">7.76%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/AAPL:NASDAQ" target="_blank" rel="noopener">AAPL</a>
+                <span class="contrib-sector">Apple Inc.</span>
+              </td>
+              <td class="down">-6.40</td>
+              <td class="down">-0.81%</td>
+              <td style="color:var(--text2)">11.15%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/GOOGL:NASDAQ" target="_blank" rel="noopener">GOOGL</a>
+                <span class="contrib-sector">Alphabet Inc. (Class…</span>
+              </td>
+              <td class="down">-6.36</td>
+              <td class="down">-1.15%</td>
+              <td style="color:var(--text2)">7.84%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/XOM:NYSE" target="_blank" rel="noopener">XOM</a>
+                <span class="contrib-sector">ExxonMobil</span>
+              </td>
+              <td class="down">-5.39</td>
+              <td class="down">-5.26%</td>
+              <td style="color:var(--text2)">1.45%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/CVX:NYSE" target="_blank" rel="noopener">CVX</a>
+                <span class="contrib-sector">Chevron Corporation</span>
+              </td>
+              <td class="down">-3.58</td>
+              <td class="down">-5.53%</td>
+              <td style="color:var(--text2)">0.92%</td>
+            </tr>
+            
+            </tbody>
+          </table>
+          
         </div>
       </div>
 
@@ -761,7 +879,7 @@
 
   <!-- News -->
   <section class="card news-section">
-    <div class="card-title">📰 最新ニュース (14件)</div>
+    <div class="card-title">📰 最新ニュース (15件)</div>
     
     
     
@@ -776,14 +894,47 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/ee604e3ae5ed5717555b3546bcb8473465c3081d?source=rss" target="_blank" rel="noopener">首都高速道路の年末は12月17日〜25日の平日に渋滞が多い見込み。ETC車は0時〜4時に入口を通れば料金が20％引き(LIMO)</a>
+                <a href="https://news.yahoo.co.jp/articles/ca045d6b97ad18e330e0f84d648da8fdba8b0533?source=rss" target="_blank" rel="noopener">【ファミマのゆうちょATM終了】約5400台が2027年1月から順次、ファミマATMの預入・払戻しは1回220円か330円(LIMO)</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/12 09:33</span>
+                <span>12/12 15:05</span>
               </div>
               
-              <div class="news-summary">2026年12月1日、首都高速道路株式会社は年末年始の渋滞予測を公表し、12月17日（木）から25日（金）までの平日は「年末に向けて渋滞が非常に多くなる見込み」だとしています。首都高では、深夜0時から…</div>
+              <div class="news-summary">ゆうちょ銀行は2026年10月6日、株式会社ファミリーマートとのATM設置にかかる契約の終了に伴い、ファミリーマート店舗に設置しているゆうちょATM（約5400台）の営業を、2027年1月から順次終了…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788242" target="_blank" rel="noopener">国内外の注目経済指標：米PPI・小売売上高に注目、主要中銀の政策スタンスも相場を左右</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/12 14:00</span>
+              </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788241" target="_blank" rel="noopener">ユーロ圏株式は英国・スイス市場に対する優位性を取り戻せるか</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/12 13:57</span>
+              </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788221" target="_blank" rel="noopener">サイバー攻撃疑惑で米9州の健康保険市場がオフライン</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/12 12:44</span>
+              </div>
               
             </div>
             
@@ -794,28 +945,6 @@
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
                 <span>12/12 08:00</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1788105" target="_blank" rel="noopener">キオ・エナジー、ベネズエラ石油復興へナスダックIPOを計画</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/12 07:26</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788104" target="_blank" rel="noopener">ホイン・バンコープ、1,500万ドルの自社株買い承認を受け株価上昇</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/12 07:24</span>
               </div>
               
             </div>
@@ -861,32 +990,6 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://zuuonline.com/archives/303967" target="_blank" rel="noopener">「問い合わせがいらない世界」をコールセンター会社がつくる。業界の矛盾に挑むＩＣＶコンサルティング</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/11 14:00</span>
-              </div>
-              
-              <div class="news-summary">企業の問い合わせ窓口であるコールセンターの多くは、企業の社員ではなく、専門の受託会社が運営している。 ＩＣＶコンサルティング株式会社は、その受託運営と、委託する側の企業に入って業務を立て直すコンサルテ…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/303995" target="_blank" rel="noopener">築100年の旅館を1日1組限定で守る。寿司・和食の音羽を率いる田舞社長が「広げずに深める」理由</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/11 14:00</span>
-              </div>
-              
-              <div class="news-summary">店舗を増やせば売り上げは伸びる。それが飲食業の定石だとすれば、株式会社音羽の田舞登志徳氏はその逆を行く経営者だ。 1970年に大阪府池田市で創業した音羽鮨に始まり、寿司・和食の店舗に加え、箕面の旅館「…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
                 <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html" target="_blank" rel="noopener">米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む</a>
               </div>
               <div class="news-meta">
@@ -895,6 +998,19 @@
               </div>
               
               <div class="news-summary">円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html" target="_blank" rel="noopener">東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">NHK経済</span>
+                <span>08/07 22:19</span>
+              </div>
+              
+              <div class="news-summary">株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ…</div>
               
             </div>
             
@@ -951,8 +1067,21 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📌 その他 (2件)</div>
+          <div class="news-group-title">📌 その他 (3件)</div>
           <div class="news-list">
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://news.yahoo.co.jp/articles/4877fe4d17d2ef79764542a1770af42fa9001ee7?source=rss" target="_blank" rel="noopener">アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求(ニュースイッチ)</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>12/12 15:12</span>
+              </div>
+              
+              <div class="news-summary">東京・有明の東京ビッグサイトで開催された半導体の国際展示会「セミコン・ジャパン２０２６」では、半導体製造装置メーカー各社が先進後工程への対応やＡＩ（人工知能）の活用など、半導体デバイスの進化に応える価…</div>
+              
+            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -988,7 +1117,7 @@
 </main>
 
 <!-- Hidden clipboard data -->
-<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-12 10:01）の投資ブリーフィング情報です。
+<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-12 15:16）の投資ブリーフィング情報です。
 
 【時間帯】朝（米国市場結果・ADR・先物・夜間ニュース）
 
@@ -998,9 +1127,9 @@
 - ダウ: 48,993.88 (-0.31%)
 - ドル円: 161.56 円 (+0.29%)
 - 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 76.95 USD (-6.06%)
-- 金: 3753.40 USD (+0.20%)
-- 日経225: 59,814.04 pt (+0.00%)
+- WTI原油: 77.20 USD (-5.75%)
+- 金: 3743.70 USD (-0.06%)
+- 日経225: 57,564.61 pt (-3.76%)
 - TOPIX (1306連動ETF): 396.9 円 (-3.15%)
 
 【個別株の寄与度ランキング】
@@ -1013,30 +1142,41 @@
   -25.71円  ダイキン(6367)  -3.00%  [機械]
   -23.39円  キーエンス(6861)  -4.27%  [電機]
 ▼ S&P500 (上昇寄与TOP5)
+  ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
+  ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
+  ++8.81pt  Nvidia(NVDA)  +1.56%  wt:8.01%  [Information Technology]
+  ++8.33pt  Micron Technology(MU)  +6.62%  wt:1.79%  [Information Technology]
+  ++4.38pt  Amazon(AMZN)  +1.00%  wt:6.21%  [Consumer Discretionary]
 ▼ S&P500 (下落寄与TOP5)
+  -7.21pt  Alphabet Inc. (Class C)(GOOG)  -1.32%  wt:7.76%  [Communication Services]
+  -6.40pt  Apple Inc.(AAPL)  -0.81%  wt:11.15%  [Information Technology]
+  -6.36pt  Alphabet Inc. (Class A)(GOOGL)  -1.15%  wt:7.84%  [Communication Services]
+  -5.39pt  ExxonMobil(XOM)  -5.26%  wt:1.45%  [Energy]
+  -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 首都高速道路の年末は12月17日〜25日の平日に渋滞が多い見込み。ETC車は0時〜4時に入口を通れば料金が20％引き(LIMO) (12/12 09:33)
-  概要: 2026年12月1日、首都高速道路株式会社は年末年始の渋滞予測を公表し、12月17日（木）から25日（金）までの平日は「年末に向けて渋滞が非常に多くなる見込み」だとしています。首都高では、深夜0時から
+- [Yahoo!ファイナンス] 【ファミマのゆうちょATM終了】約5400台が2027年1月から順次、ファミマATMの預入・払戻しは1回220円か330円(LIMO) (12/12 15:05)
+  概要: ゆうちょ銀行は2026年10月6日、株式会社ファミリーマートとのATM設置にかかる契約の終了に伴い、ファミリーマート店舗に設置しているゆうちょATM（約5400台）の営業を、2027年1月から順次終了
+- [Investing.com日本] 国内外の注目経済指標：米PPI・小売売上高に注目、主要中銀の政策スタンスも相場を左右 (12/12 14:00)
+- [Investing.com日本] ユーロ圏株式は英国・スイス市場に対する優位性を取り戻せるか (12/12 13:57)
+- [Investing.com日本] サイバー攻撃疑惑で米9州の健康保険市場がオフライン (12/12 12:44)
 - [Investing.com日本] 米国株式市場はまちまち、原油相場急落で金利低下が支えに (12/12 08:00)
-- [Investing.com日本] キオ・エナジー、ベネズエラ石油復興へナスダックIPOを計画 (12/12 07:26)
-- [Investing.com日本] ホイン・バンコープ、1,500万ドルの自社株買い承認を受け株価上昇 (12/12 07:24)
 - [ZUU online] 日々是相場［夕刊］――  2026年12月11日（金） (12/11 19:30)
   概要: 日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄
 - [ZUU online] 【中央倉庫】次の100年を見据え、初の大型M＆A｜宝HD傘下の物流会社を子会社化へ (12/11 17:32)
   概要: 中央倉庫は京都に本社を置く中堅総合物流企業。倉庫、運輸、国際貨物を手がけ、直近売上高は280億円。東証プライムの上場企業としては小粒の部類だが、2027年に創業100周年を迎える老舗でもある。その節目
 - [ZUU online] 運ぶ仕事を誇れる仕事に──。サキュレ宇都宮社長が挑む、運送と産業廃棄物の生産性改革 (12/11 14:00)
   概要: 企業の荷物を運ぶ運送と、ごみを集めて処理施設まで運ぶ廃棄物の収集運搬。どちらも社会に欠かせない仕事だが、若い世代から憧れの仕事として選ばれることは少ない。 東京都大田区の株式会社サキュレは、1980年
-- [ZUU online] 「問い合わせがいらない世界」をコールセンター会社がつくる。業界の矛盾に挑むＩＣＶコンサルティング (12/11 14:00)
-  概要: 企業の問い合わせ窓口であるコールセンターの多くは、企業の社員ではなく、専門の受託会社が運営している。 ＩＣＶコンサルティング株式会社は、その受託運営と、委託する側の企業に入って業務を立て直すコンサルテ
-- [ZUU online] 築100年の旅館を1日1組限定で守る。寿司・和食の音羽を率いる田舞社長が「広げずに深める」理由 (12/11 14:00)
-  概要: 店舗を増やせば売り上げは伸びる。それが飲食業の定石だとすれば、株式会社音羽の田舞登志徳氏はその逆を行く経営者だ。 1970年に大阪府池田市で創業した音羽鮨に始まり、寿司・和食の店舗に加え、箕面の旅館「
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
+- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
+  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Yahoo!ファイナンス] アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求(ニュースイッチ) (12/12 15:12)
+  概要: 東京・有明の東京ビッグサイトで開催された半導体の国際展示会「セミコン・ジャパン２０２６」では、半導体製造装置メーカー各社が先進後工程への対応やＡＩ（人工知能）の活用など、半導体デバイスの進化に応える価
 - [Investing.com日本] イラン戦争終結なら「半導体株が反発の主役」、アナリストが分析 (12/12 08:06)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
@@ -1059,9 +1199,9 @@
 - ダウ: 48,993.88 (-0.31%)
 - ドル円: 161.56 円 (+0.29%)
 - 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 76.95 USD (-6.06%)
-- 金: 3753.40 USD (+0.20%)
-- 日経225: 59,814.04 pt (+0.00%)
+- WTI原油: 77.20 USD (-5.75%)
+- 金: 3743.70 USD (-0.06%)
+- 日経225: 57,564.61 pt (-3.76%)
 - TOPIX (1306連動ETF): 396.9 円 (-3.15%)
 
 【個別株の寄与度ランキング】
@@ -1074,30 +1214,41 @@
   -25.71円  ダイキン(6367)  -3.00%  [機械]
   -23.39円  キーエンス(6861)  -4.27%  [電機]
 ▼ S&P500 (上昇寄与TOP5)
+  ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
+  ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
+  ++8.81pt  Nvidia(NVDA)  +1.56%  wt:8.01%  [Information Technology]
+  ++8.33pt  Micron Technology(MU)  +6.62%  wt:1.79%  [Information Technology]
+  ++4.38pt  Amazon(AMZN)  +1.00%  wt:6.21%  [Consumer Discretionary]
 ▼ S&P500 (下落寄与TOP5)
+  -7.21pt  Alphabet Inc. (Class C)(GOOG)  -1.32%  wt:7.76%  [Communication Services]
+  -6.40pt  Apple Inc.(AAPL)  -0.81%  wt:11.15%  [Information Technology]
+  -6.36pt  Alphabet Inc. (Class A)(GOOGL)  -1.15%  wt:7.84%  [Communication Services]
+  -5.39pt  ExxonMobil(XOM)  -5.26%  wt:1.45%  [Energy]
+  -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 首都高速道路の年末は12月17日〜25日の平日に渋滞が多い見込み。ETC車は0時〜4時に入口を通れば料金が20％引き(LIMO) (12/12 09:33)
-  概要: 2026年12月1日、首都高速道路株式会社は年末年始の渋滞予測を公表し、12月17日（木）から25日（金）までの平日は「年末に向けて渋滞が非常に多くなる見込み」だとしています。首都高では、深夜0時から
+- [Yahoo!ファイナンス] 【ファミマのゆうちょATM終了】約5400台が2027年1月から順次、ファミマATMの預入・払戻しは1回220円か330円(LIMO) (12/12 15:05)
+  概要: ゆうちょ銀行は2026年10月6日、株式会社ファミリーマートとのATM設置にかかる契約の終了に伴い、ファミリーマート店舗に設置しているゆうちょATM（約5400台）の営業を、2027年1月から順次終了
+- [Investing.com日本] 国内外の注目経済指標：米PPI・小売売上高に注目、主要中銀の政策スタンスも相場を左右 (12/12 14:00)
+- [Investing.com日本] ユーロ圏株式は英国・スイス市場に対する優位性を取り戻せるか (12/12 13:57)
+- [Investing.com日本] サイバー攻撃疑惑で米9州の健康保険市場がオフライン (12/12 12:44)
 - [Investing.com日本] 米国株式市場はまちまち、原油相場急落で金利低下が支えに (12/12 08:00)
-- [Investing.com日本] キオ・エナジー、ベネズエラ石油復興へナスダックIPOを計画 (12/12 07:26)
-- [Investing.com日本] ホイン・バンコープ、1,500万ドルの自社株買い承認を受け株価上昇 (12/12 07:24)
 - [ZUU online] 日々是相場［夕刊］――  2026年12月11日（金） (12/11 19:30)
   概要: 日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄
 - [ZUU online] 【中央倉庫】次の100年を見据え、初の大型M＆A｜宝HD傘下の物流会社を子会社化へ (12/11 17:32)
   概要: 中央倉庫は京都に本社を置く中堅総合物流企業。倉庫、運輸、国際貨物を手がけ、直近売上高は280億円。東証プライムの上場企業としては小粒の部類だが、2027年に創業100周年を迎える老舗でもある。その節目
 - [ZUU online] 運ぶ仕事を誇れる仕事に──。サキュレ宇都宮社長が挑む、運送と産業廃棄物の生産性改革 (12/11 14:00)
   概要: 企業の荷物を運ぶ運送と、ごみを集めて処理施設まで運ぶ廃棄物の収集運搬。どちらも社会に欠かせない仕事だが、若い世代から憧れの仕事として選ばれることは少ない。 東京都大田区の株式会社サキュレは、1980年
-- [ZUU online] 「問い合わせがいらない世界」をコールセンター会社がつくる。業界の矛盾に挑むＩＣＶコンサルティング (12/11 14:00)
-  概要: 企業の問い合わせ窓口であるコールセンターの多くは、企業の社員ではなく、専門の受託会社が運営している。 ＩＣＶコンサルティング株式会社は、その受託運営と、委託する側の企業に入って業務を立て直すコンサルテ
-- [ZUU online] 築100年の旅館を1日1組限定で守る。寿司・和食の音羽を率いる田舞社長が「広げずに深める」理由 (12/11 14:00)
-  概要: 店舗を増やせば売り上げは伸びる。それが飲食業の定石だとすれば、株式会社音羽の田舞登志徳氏はその逆を行く経営者だ。 1970年に大阪府池田市で創業した音羽鮨に始まり、寿司・和食の店舗に加え、箕面の旅館「
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
+- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
+  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Yahoo!ファイナンス] アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求(ニュースイッチ) (12/12 15:12)
+  概要: 東京・有明の東京ビッグサイトで開催された半導体の国際展示会「セミコン・ジャパン２０２６」では、半導体製造装置メーカー各社が先進後工程への対応やＡＩ（人工知能）の活用など、半導体デバイスの進化に応える価
 - [Investing.com日本] イラン戦争終結なら「半導体株が反発の主役」、アナリストが分析 (12/12 08:06)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
@@ -1114,9 +1265,9 @@
 - ダウ: 48,993.88 (-0.31%)
 - ドル円: 161.56 円 (+0.29%)
 - 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 76.95 USD (-6.06%)
-- 金: 3753.40 USD (+0.20%)
-- 日経225: 59,814.04 pt (+0.00%)
+- WTI原油: 77.20 USD (-5.75%)
+- 金: 3743.70 USD (-0.06%)
+- 日経225: 57,564.61 pt (-3.76%)
 - TOPIX (1306連動ETF): 396.9 円 (-3.15%)
 
 【個別株の寄与度ランキング】
@@ -1129,30 +1280,41 @@
   -25.71円  ダイキン(6367)  -3.00%  [機械]
   -23.39円  キーエンス(6861)  -4.27%  [電機]
 ▼ S&P500 (上昇寄与TOP5)
+  ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
+  ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
+  ++8.81pt  Nvidia(NVDA)  +1.56%  wt:8.01%  [Information Technology]
+  ++8.33pt  Micron Technology(MU)  +6.62%  wt:1.79%  [Information Technology]
+  ++4.38pt  Amazon(AMZN)  +1.00%  wt:6.21%  [Consumer Discretionary]
 ▼ S&P500 (下落寄与TOP5)
+  -7.21pt  Alphabet Inc. (Class C)(GOOG)  -1.32%  wt:7.76%  [Communication Services]
+  -6.40pt  Apple Inc.(AAPL)  -0.81%  wt:11.15%  [Information Technology]
+  -6.36pt  Alphabet Inc. (Class A)(GOOGL)  -1.15%  wt:7.84%  [Communication Services]
+  -5.39pt  ExxonMobil(XOM)  -5.26%  wt:1.45%  [Energy]
+  -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 首都高速道路の年末は12月17日〜25日の平日に渋滞が多い見込み。ETC車は0時〜4時に入口を通れば料金が20％引き(LIMO) (12/12 09:33)
-  概要: 2026年12月1日、首都高速道路株式会社は年末年始の渋滞予測を公表し、12月17日（木）から25日（金）までの平日は「年末に向けて渋滞が非常に多くなる見込み」だとしています。首都高では、深夜0時から
+- [Yahoo!ファイナンス] 【ファミマのゆうちょATM終了】約5400台が2027年1月から順次、ファミマATMの預入・払戻しは1回220円か330円(LIMO) (12/12 15:05)
+  概要: ゆうちょ銀行は2026年10月6日、株式会社ファミリーマートとのATM設置にかかる契約の終了に伴い、ファミリーマート店舗に設置しているゆうちょATM（約5400台）の営業を、2027年1月から順次終了
+- [Investing.com日本] 国内外の注目経済指標：米PPI・小売売上高に注目、主要中銀の政策スタンスも相場を左右 (12/12 14:00)
+- [Investing.com日本] ユーロ圏株式は英国・スイス市場に対する優位性を取り戻せるか (12/12 13:57)
+- [Investing.com日本] サイバー攻撃疑惑で米9州の健康保険市場がオフライン (12/12 12:44)
 - [Investing.com日本] 米国株式市場はまちまち、原油相場急落で金利低下が支えに (12/12 08:00)
-- [Investing.com日本] キオ・エナジー、ベネズエラ石油復興へナスダックIPOを計画 (12/12 07:26)
-- [Investing.com日本] ホイン・バンコープ、1,500万ドルの自社株買い承認を受け株価上昇 (12/12 07:24)
 - [ZUU online] 日々是相場［夕刊］――  2026年12月11日（金） (12/11 19:30)
   概要: 日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄
 - [ZUU online] 【中央倉庫】次の100年を見据え、初の大型M＆A｜宝HD傘下の物流会社を子会社化へ (12/11 17:32)
   概要: 中央倉庫は京都に本社を置く中堅総合物流企業。倉庫、運輸、国際貨物を手がけ、直近売上高は280億円。東証プライムの上場企業としては小粒の部類だが、2027年に創業100周年を迎える老舗でもある。その節目
 - [ZUU online] 運ぶ仕事を誇れる仕事に──。サキュレ宇都宮社長が挑む、運送と産業廃棄物の生産性改革 (12/11 14:00)
   概要: 企業の荷物を運ぶ運送と、ごみを集めて処理施設まで運ぶ廃棄物の収集運搬。どちらも社会に欠かせない仕事だが、若い世代から憧れの仕事として選ばれることは少ない。 東京都大田区の株式会社サキュレは、1980年
-- [ZUU online] 「問い合わせがいらない世界」をコールセンター会社がつくる。業界の矛盾に挑むＩＣＶコンサルティング (12/11 14:00)
-  概要: 企業の問い合わせ窓口であるコールセンターの多くは、企業の社員ではなく、専門の受託会社が運営している。 ＩＣＶコンサルティング株式会社は、その受託運営と、委託する側の企業に入って業務を立て直すコンサルテ
-- [ZUU online] 築100年の旅館を1日1組限定で守る。寿司・和食の音羽を率いる田舞社長が「広げずに深める」理由 (12/11 14:00)
-  概要: 店舗を増やせば売り上げは伸びる。それが飲食業の定石だとすれば、株式会社音羽の田舞登志徳氏はその逆を行く経営者だ。 1970年に大阪府池田市で創業した音羽鮨に始まり、寿司・和食の店舗に加え、箕面の旅館「
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
+- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
+  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Yahoo!ファイナンス] アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求(ニュースイッチ) (12/12 15:12)
+  概要: 東京・有明の東京ビッグサイトで開催された半導体の国際展示会「セミコン・ジャパン２０２６」では、半導体製造装置メーカー各社が先進後工程への対応やＡＩ（人工知能）の活用など、半導体デバイスの進化に応える価
 - [Investing.com日本] イラン戦争終結なら「半導体株が反発の主役」、アナリストが分析 (12/12 08:06)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
