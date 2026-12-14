@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="投資ブリーフィング" />
   <link rel="apple-touch-icon" href="icon.png" />
-  <title>投資情報ブリーフィング [夕]</title>
+  <title>投資情報ブリーフィング [朝]</title>
   <style>
     :root[data-theme="dark"] {
       --bg: #0f1117;
@@ -521,11 +521,11 @@
 <header>
   <div class="header-left">
     <h1>📊 投資情報ブリーフィング</h1>
-    <span class="slot-badge">夕</span>
-    <span class="slot-desc">日本大引け総括・主要決算・米国市場プレビュー</span>
+    <span class="slot-badge">朝</span>
+    <span class="slot-desc">米国市場結果・ADR・先物・夜間ニュース</span>
   </div>
   <div class="header-right">
-    <span class="updated">更新: 2026年12月14日 18:12 JST</span>
+    <span class="updated">更新: 2026年12月15日 02:42 JST</span>
     <div class="claude-btns">
       <button class="btn-claude" onclick="copyClip('clip-overview', this)" title="全体の動きをニュースと紐付けて解説依頼">📊 全体解説を依頼</button>
       <button class="btn-claude" onclick="copyClip('clip-deep', this)" title="特に動きが大きかった指標の深掘り依頼">🔍 個別の動きを深掘り</button>
@@ -546,46 +546,11 @@
     <div class="market-grid">
       
       <div class="market-tile primary">
-        <div class="tile-name">日経225</div>
-        
-          <div class="tile-price">58,683.56 <span class="tile-unit">pt</span></div>
-          <div class="tile-change up">
-            +1118.95&nbsp;&nbsp;+1.94%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile primary">
-        <div class="tile-name">TOPIX (1306連動ETF)</div>
-        
-          <div class="tile-price">401.4 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +4.50&nbsp;&nbsp;+1.13%
-          </div>
-        
-        
-          <div class="tile-note">TOPIX指数連動ETF</div>
-        
-      </div>
-      
-      <div class="market-tile primary">
-        <div class="tile-name">ドル円</div>
-        
-          <div class="tile-price">161.84 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +0.28&nbsp;&nbsp;+0.17%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile primary">
         <div class="tile-name">S&P 500</div>
         
-          <div class="tile-price">7,066.17 <span class="tile-unit"></span></div>
-          <div class="tile-change up">
-            +19.60&nbsp;&nbsp;+0.28%
+          <div class="tile-price">7,024.23 <span class="tile-unit"></span></div>
+          <div class="tile-change down">
+            -41.94&nbsp;&nbsp;-0.59%
           </div>
         
         
@@ -594,31 +559,42 @@
       <div class="market-tile primary">
         <div class="tile-name">NASDAQ</div>
         
-          <div class="tile-price">23,587.96 <span class="tile-unit"></span></div>
-          <div class="tile-change up">
-            +253.62&nbsp;&nbsp;+1.09%
+          <div class="tile-price">23,470.58 <span class="tile-unit"></span></div>
+          <div class="tile-change down">
+            -117.38&nbsp;&nbsp;-0.50%
           </div>
         
         
       </div>
       
-      <div class="market-tile ">
+      <div class="market-tile primary">
         <div class="tile-name">ダウ</div>
         
-          <div class="tile-price">48,993.88 <span class="tile-unit"></span></div>
+          <div class="tile-price">48,668.38 <span class="tile-unit"></span></div>
           <div class="tile-change down">
-            -154.71&nbsp;&nbsp;-0.31%
+            -325.50&nbsp;&nbsp;-0.66%
           </div>
         
         
       </div>
       
-      <div class="market-tile ">
+      <div class="market-tile primary">
+        <div class="tile-name">ドル円</div>
+        
+          <div class="tile-price">161.76 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +0.20&nbsp;&nbsp;+0.12%
+          </div>
+        
+        
+      </div>
+      
+      <div class="market-tile primary">
         <div class="tile-name">米10年債利回り</div>
         
-          <div class="tile-price">4.883 <span class="tile-unit">%</span></div>
+          <div class="tile-price">4.851 <span class="tile-unit">%</span></div>
           <div class="tile-change down">
-            -0.05&nbsp;&nbsp;-0.93%
+            -0.03&nbsp;&nbsp;-0.66%
           </div>
         
         
@@ -627,7 +603,7 @@
       <div class="market-tile ">
         <div class="tile-name">WTI原油</div>
         
-          <div class="tile-price">78.02 <span class="tile-unit">USD</span></div>
+          <div class="tile-price">77.98 <span class="tile-unit">USD</span></div>
           <div class="tile-change flat">
             +0.00&nbsp;&nbsp;+0.00%
           </div>
@@ -638,11 +614,35 @@
       <div class="market-tile ">
         <div class="tile-name">金</div>
         
-          <div class="tile-price">3714.80 <span class="tile-unit">USD</span></div>
+          <div class="tile-price">3682.00 <span class="tile-unit">USD</span></div>
           <div class="tile-change flat">
             +0.00&nbsp;&nbsp;+0.00%
           </div>
         
+        
+      </div>
+      
+      <div class="market-tile ">
+        <div class="tile-name">日経225</div>
+        
+          <div class="tile-price">57,564.61 <span class="tile-unit">pt</span></div>
+          <div class="tile-change flat">
+            +0.00&nbsp;&nbsp;+0.00%
+          </div>
+        
+        
+      </div>
+      
+      <div class="market-tile ">
+        <div class="tile-name">TOPIX (1306連動ETF)</div>
+        
+          <div class="tile-price">401.4 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +4.50&nbsp;&nbsp;+1.13%
+          </div>
+        
+        
+          <div class="tile-note">TOPIX指数連動ETF</div>
         
       </div>
       
@@ -660,120 +660,12 @@
 
         <div class="contrib-sub">
           <div class="contrib-sub-label up">▲ 上昇寄与 TOP5</div>
-          
-          <table class="contrib-table">
-            <thead><tr>
-              <th>銘柄</th><th>寄与(円)</th><th>騰落</th>
-            </tr></thead>
-            <tbody>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/9983:TYO" target="_blank" rel="noopener">ファーストリテイリング</a>
-                <span class="contrib-sector">小売</span>
-              </td>
-              <td class="up">+81.43</td>
-              <td class="up">+3.03%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6857:TYO" target="_blank" rel="noopener">アドバンテスト</a>
-                <span class="contrib-sector">電機</span>
-              </td>
-              <td class="up">+38.75</td>
-              <td class="up">+4.25%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6098:TYO" target="_blank" rel="noopener">リクルートHD</a>
-                <span class="contrib-sector">サービス</span>
-              </td>
-              <td class="up">+16.79</td>
-              <td class="up">+2.92%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/7741:TYO" target="_blank" rel="noopener">HOYA</a>
-                <span class="contrib-sector">精密機器</span>
-              </td>
-              <td class="up">+15.36</td>
-              <td class="up">+1.75%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6861:TYO" target="_blank" rel="noopener">キーエンス</a>
-                <span class="contrib-sector">電機</span>
-              </td>
-              <td class="up">+7.14</td>
-              <td class="up">+1.36%</td>
-            </tr>
-            
-            </tbody>
-          </table>
-          
+          <p class="contrib-empty">データなし</p>
         </div>
 
         <div class="contrib-sub">
           <div class="contrib-sub-label down">▼ 下落寄与 TOP5</div>
-          
-          <table class="contrib-table">
-            <thead><tr>
-              <th>銘柄</th><th>寄与(円)</th><th>騰落</th>
-            </tr></thead>
-            <tbody>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/7974:TYO" target="_blank" rel="noopener">任天堂</a>
-                <span class="contrib-sector">電機</span>
-              </td>
-              <td class="down">-7.68</td>
-              <td class="down">-2.45%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/8411:TYO" target="_blank" rel="noopener">みずほFG</a>
-                <span class="contrib-sector">銀行</span>
-              </td>
-              <td class="down">-4.14</td>
-              <td class="down">-1.58%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/4661:TYO" target="_blank" rel="noopener">オリエンタルランド</a>
-                <span class="contrib-sector">サービス</span>
-              </td>
-              <td class="down">-1.89</td>
-              <td class="down">-1.45%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/8766:TYO" target="_blank" rel="noopener">東京海上HD</a>
-                <span class="contrib-sector">保険</span>
-              </td>
-              <td class="down">-1.01</td>
-              <td class="down">-4.83%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/8306:TYO" target="_blank" rel="noopener">三菱UFJ</a>
-                <span class="contrib-sector">銀行</span>
-              </td>
-              <td class="down">-1.00</td>
-              <td class="down">-0.92%</td>
-            </tr>
-            
-            </tbody>
-          </table>
-          
+          <p class="contrib-empty">データなし</p>
         </div>
       </div>
 
@@ -792,32 +684,12 @@
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/AVGO:NASDAQ" target="_blank" rel="noopener">AVGO</a>
-                <span class="contrib-sector">Broadcom</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/TSLA:NASDAQ" target="_blank" rel="noopener">TSLA</a>
+                <span class="contrib-sector">Tesla, Inc.</span>
               </td>
-              <td class="up">+21.84</td>
-              <td class="up">+8.72%</td>
-              <td style="color:var(--text2)">3.55%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/META:NASDAQ" target="_blank" rel="noopener">META</a>
-                <span class="contrib-sector">Meta Platforms</span>
-              </td>
-              <td class="up">+14.90</td>
-              <td class="up">+5.85%</td>
-              <td style="color:var(--text2)">3.61%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/NVDA:NASDAQ" target="_blank" rel="noopener">NVDA</a>
-                <span class="contrib-sector">Nvidia</span>
-              </td>
-              <td class="up">+8.81</td>
-              <td class="up">+1.56%</td>
-              <td style="color:var(--text2)">8.01%</td>
+              <td class="up">+9.04</td>
+              <td class="up">+3.84%</td>
+              <td style="color:var(--text2)">3.33%</td>
             </tr>
             
             <tr>
@@ -825,19 +697,39 @@
                 <a class="contrib-name" href="https://www.google.com/finance/quote/MU:NASDAQ" target="_blank" rel="noopener">MU</a>
                 <span class="contrib-sector">Micron Technology</span>
               </td>
-              <td class="up">+8.33</td>
-              <td class="up">+6.62%</td>
-              <td style="color:var(--text2)">1.79%</td>
+              <td class="up">+3.04</td>
+              <td class="up">+2.11%</td>
+              <td style="color:var(--text2)">2.04%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/AMZN:NASDAQ" target="_blank" rel="noopener">AMZN</a>
-                <span class="contrib-sector">Amazon</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/CSCO:NASDAQ" target="_blank" rel="noopener">CSCO</a>
+                <span class="contrib-sector">Cisco</span>
               </td>
-              <td class="up">+4.38</td>
-              <td class="up">+1.00%</td>
-              <td style="color:var(--text2)">6.21%</td>
+              <td class="up">+2.15</td>
+              <td class="up">+2.75%</td>
+              <td style="color:var(--text2)">1.11%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/AVGO:NASDAQ" target="_blank" rel="noopener">AVGO</a>
+                <span class="contrib-sector">Broadcom</span>
+              </td>
+              <td class="up">+2.14</td>
+              <td class="up">+0.77%</td>
+              <td style="color:var(--text2)">3.92%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/ORCL:NYSE" target="_blank" rel="noopener">ORCL</a>
+                <span class="contrib-sector">Oracle Corporation</span>
+              </td>
+              <td class="up">+1.65</td>
+              <td class="up">+3.21%</td>
+              <td style="color:var(--text2)">0.73%</td>
             </tr>
             
             </tbody>
@@ -856,52 +748,52 @@
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/GOOG:NASDAQ" target="_blank" rel="noopener">GOOG</a>
-                <span class="contrib-sector">Alphabet Inc. (Class…</span>
-              </td>
-              <td class="down">-7.21</td>
-              <td class="down">-1.32%</td>
-              <td style="color:var(--text2)">7.76%</td>
-            </tr>
-            
-            <tr>
-              <td>
                 <a class="contrib-name" href="https://www.google.com/finance/quote/AAPL:NASDAQ" target="_blank" rel="noopener">AAPL</a>
                 <span class="contrib-sector">Apple Inc.</span>
               </td>
-              <td class="down">-6.40</td>
-              <td class="down">-0.81%</td>
-              <td style="color:var(--text2)">11.15%</td>
+              <td class="down">-12.56</td>
+              <td class="down">-1.58%</td>
+              <td style="color:var(--text2)">11.24%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/GOOGL:NASDAQ" target="_blank" rel="noopener">GOOGL</a>
-                <span class="contrib-sector">Alphabet Inc. (Class…</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/META:NASDAQ" target="_blank" rel="noopener">META</a>
+                <span class="contrib-sector">Meta Platforms</span>
               </td>
-              <td class="down">-6.36</td>
-              <td class="down">-1.15%</td>
-              <td style="color:var(--text2)">7.84%</td>
+              <td class="down">-10.42</td>
+              <td class="down">-3.76%</td>
+              <td style="color:var(--text2)">3.92%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/XOM:NYSE" target="_blank" rel="noopener">XOM</a>
-                <span class="contrib-sector">ExxonMobil</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/NVDA:NASDAQ" target="_blank" rel="noopener">NVDA</a>
+                <span class="contrib-sector">Nvidia</span>
               </td>
-              <td class="down">-5.39</td>
-              <td class="down">-5.26%</td>
-              <td style="color:var(--text2)">1.45%</td>
+              <td class="down">-8.61</td>
+              <td class="down">-1.74%</td>
+              <td style="color:var(--text2)">6.98%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/CVX:NYSE" target="_blank" rel="noopener">CVX</a>
-                <span class="contrib-sector">Chevron Corporation</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/MSFT:NASDAQ" target="_blank" rel="noopener">MSFT</a>
+                <span class="contrib-sector">Microsoft</span>
               </td>
-              <td class="down">-3.58</td>
-              <td class="down">-5.53%</td>
-              <td style="color:var(--text2)">0.92%</td>
+              <td class="down">-8.27</td>
+              <td class="down">-1.57%</td>
+              <td style="color:var(--text2)">7.46%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/JPM:NYSE" target="_blank" rel="noopener">JPM</a>
+                <span class="contrib-sector">JPMorgan Chase</span>
+              </td>
+              <td class="down">-3.83</td>
+              <td class="down">-2.99%</td>
+              <td style="color:var(--text2)">1.81%</td>
             </tr>
             
             </tbody>
@@ -915,7 +807,7 @@
 
   <!-- News -->
   <section class="card news-section">
-    <div class="card-title">📰 最新ニュース (14件)</div>
+    <div class="card-title">📰 最新ニュース (17件)</div>
     
     
     
@@ -925,28 +817,93 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📈 マーケット全般 (8件)</div>
+          <div class="news-group-title">📈 マーケット全般 (10件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788808" target="_blank" rel="noopener">東証グロ－ス指数は大幅反発、材料株や直近IPO、バイオ株などに物色散見</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1789345" target="_blank" rel="noopener">Chewyの株価が本日上昇した理由とは</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/14 17:15</span>
+                <span>12/15 02:12</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788789" target="_blank" rel="noopener">日経平均寄与度ランキング（大引け）～日経平均は大幅反発、アドバンテストとファーストリテの2銘柄で約418円押し上げ</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1789311" target="_blank" rel="noopener">ビットマイン、12月21日の決算発表前にオプションが3.6%の値動きを示唆</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/14 16:45</span>
+                <span>12/15 01:30</span>
               </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://news.yahoo.co.jp/articles/8daf9acefb89f51b3202be4136895782f4d0042d?source=rss" target="_blank" rel="noopener">伊藤忠商事が文化シヤッターを持分法適用会社に、議決権21.09％で独禁法手続きも完了(ビジネス＋IT)</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>12/14 23:55</span>
+              </div>
+              
+              <div class="news-summary">伊藤忠商事は12月14日、文化シヤッターの株式を議決権ベースで1.66％追加取得し、同社を持分法適用会社にしたと発表した。合計の議決権保有割合は21.09％。完了にあたり、公正取引委員会から排除措置命…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://news.yahoo.co.jp/articles/e18f6943c490059cc668c5562f89b01f95a2f340?source=rss" target="_blank" rel="noopener">NY株、反発して始まる(共同通信)</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>12/14 23:52</span>
+              </div>
+              
+              <div class="news-summary">【ニューヨーク共同】週明け14日のニューヨーク株式市場のダウ工業株30種平均は反発し、午前9時45分現在は前週末比65.94ドル高の4万9059.82ドルを付けた。</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/304084" target="_blank" rel="noopener">日々是相場［夕刊］――  2026年12月14日（月）</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/14 20:00</span>
+              </div>
+              
+              <div class="news-summary">日経平均 58,683.56円 △1,118.95円 為替 １ドル＝161.596円 売買高（東証プライム、以下同） 24億1,598万株 売買代金 6兆4991億46百万円 値上り銘柄数 1,326…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/304083" target="_blank" rel="noopener">米ドル／円  ―― 160.20円を割り込まない限りは押し目買いでよさそう</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/14 19:30</span>
+              </div>
+              
+              <div class="news-summary">この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「齊藤トモラニ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の午前9時過ぎ…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/304082" target="_blank" rel="noopener">米ドル／円 ―― クロス円の売りを継続しながらも短期的な底入れには気をつけたい</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/14 19:00</span>
+              </div>
+              
+              <div class="news-summary">この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「竹内のりひろ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の8時時点に現…</div>
               
             </div>
             
@@ -978,19 +935,6 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://zuuonline.com/archives/304072" target="_blank" rel="noopener">サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/13 12:02</span>
-              </div>
-              
-              <div class="news-summary">かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
                 <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html" target="_blank" rel="noopener">米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む</a>
               </div>
               <div class="news-meta">
@@ -999,32 +943,6 @@
               </div>
               
               <div class="news-summary">円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html" target="_blank" rel="noopener">東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">NHK経済</span>
-                <span>08/07 22:19</span>
-              </div>
-              
-              <div class="news-summary">株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html" target="_blank" rel="noopener">NY外国為替市場 円高ドル安が進む 米雇用統計発表受け</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">NHK経済</span>
-                <span>08/07 22:14</span>
-              </div>
-              
-              <div class="news-summary">7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい…</div>
               
             </div>
             
@@ -1040,12 +958,14 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788811" target="_blank" rel="noopener">ロンドンFTSE100、英中銀金利決定を前に約2週間ぶり安値圏で推移</a>
+                <a href="https://news.yahoo.co.jp/articles/98a687e8dcf60ef87cdcea18424d4de5e7709e4b?source=rss" target="_blank" rel="noopener">G20サミット、米国で開幕　貿易・AIの宣言合意に注目(共同通信)</a>
               </div>
               <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/14 17:23</span>
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>12/14 23:21</span>
               </div>
+              
+              <div class="news-summary">【マイアミ共同】日米欧の先進国に新興国を加えた20カ国・地域首脳会議（G20サミット）が14日、米南部マイアミで2日間の日程で開幕した。不均衡が指摘される世界貿易や人工知能（AI）の規制といった課題に…</div>
               
             </div>
             
@@ -1074,22 +994,22 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788825" target="_blank" rel="noopener">ワイヤレスゲート---2026年12月期期末配当予想を修正し、復配へ</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1789313" target="_blank" rel="noopener">データベーススタートアップのClickHouse、5億ドル調達後に2028年のIPOを目指す</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/14 17:45</span>
+                <span>12/15 01:30</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1788821" target="_blank" rel="noopener">メルローズ株が2.2%上昇、アポロとCVCの買収検討報道受け</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1789308" target="_blank" rel="noopener">MTNがテルコムに25億ドルの買収提案を検討、ブルームバーグ報道</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/14 17:39</span>
+                <span>12/15 01:25</span>
               </div>
               
             </div>
@@ -1114,8 +1034,19 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📌 その他 (1件)</div>
+          <div class="news-group-title">📌 その他 (2件)</div>
           <div class="news-list">
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-1789317" target="_blank" rel="noopener">カザフスタン、金価格回復見込みで金売却ペースを縮小へ</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/15 01:35</span>
+              </div>
+              
+            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -1140,69 +1071,65 @@
 </main>
 
 <!-- Hidden clipboard data -->
-<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-14 18:12）の投資ブリーフィング情報です。
+<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-15 02:42）の投資ブリーフィング情報です。
 
-【時間帯】夕（日本大引け総括・主要決算・米国市場プレビュー）
+【時間帯】朝（米国市場結果・ADR・先物・夜間ニュース）
 
 【マーケットデータ】
-- 日経225: 58,683.56 pt (+1.94%)
+- S&P 500: 7,024.23 (-0.59%)
+- NASDAQ: 23,470.58 (-0.50%)
+- ダウ: 48,668.38 (-0.66%)
+- ドル円: 161.76 円 (+0.12%)
+- 米10年債利回り: 4.851 % (-0.66%)
+- WTI原油: 77.98 USD (+0.00%)
+- 金: 3682.00 USD (+0.00%)
+- 日経225: 57,564.61 pt (+0.00%)
 - TOPIX (1306連動ETF): 401.4 円 (+1.13%)
-- ドル円: 161.84 円 (+0.17%)
-- S&P 500: 7,066.17 (+0.28%)
-- NASDAQ: 23,587.96 (+1.09%)
-- ダウ: 48,993.88 (-0.31%)
-- 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 78.02 USD (+0.00%)
-- 金: 3714.80 USD (+0.00%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++81.43円  ファーストリテイリング(9983)  +3.03%  [小売]
-  ++38.75円  アドバンテスト(6857)  +4.25%  [電機]
-  ++16.79円  リクルートHD(6098)  +2.92%  [サービス]
-  ++15.36円  HOYA(7741)  +1.75%  [精密機器]
-  ++7.14円  キーエンス(6861)  +1.36%  [電機]
 ▼ 日経225 (下落寄与TOP5)
-  -7.68円  任天堂(7974)  -2.45%  [電機]
-  -4.14円  みずほFG(8411)  -1.58%  [銀行]
-  -1.89円  オリエンタルランド(4661)  -1.45%  [サービス]
-  -1.01円  東京海上HD(8766)  -4.83%  [保険]
-  -1.00円  三菱UFJ(8306)  -0.92%  [銀行]
 ▼ S&P500 (上昇寄与TOP5)
-  ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
-  ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
-  ++8.81pt  Nvidia(NVDA)  +1.56%  wt:8.01%  [Information Technology]
-  ++8.33pt  Micron Technology(MU)  +6.62%  wt:1.79%  [Information Technology]
-  ++4.38pt  Amazon(AMZN)  +1.00%  wt:6.21%  [Consumer Discretionary]
+  ++9.04pt  Tesla, Inc.(TSLA)  +3.84%  wt:3.33%  [Consumer Discretionary]
+  ++3.04pt  Micron Technology(MU)  +2.11%  wt:2.04%  [Information Technology]
+  ++2.15pt  Cisco(CSCO)  +2.75%  wt:1.11%  [Information Technology]
+  ++2.14pt  Broadcom(AVGO)  +0.77%  wt:3.92%  [Information Technology]
+  ++1.65pt  Oracle Corporation(ORCL)  +3.21%  wt:0.73%  [Information Technology]
 ▼ S&P500 (下落寄与TOP5)
-  -7.21pt  Alphabet Inc. (Class C)(GOOG)  -1.32%  wt:7.76%  [Communication Services]
-  -6.40pt  Apple Inc.(AAPL)  -0.81%  wt:11.15%  [Information Technology]
-  -6.36pt  Alphabet Inc. (Class A)(GOOGL)  -1.15%  wt:7.84%  [Communication Services]
-  -5.39pt  ExxonMobil(XOM)  -5.26%  wt:1.45%  [Energy]
-  -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
+  -12.56pt  Apple Inc.(AAPL)  -1.58%  wt:11.24%  [Information Technology]
+  -10.42pt  Meta Platforms(META)  -3.76%  wt:3.92%  [Communication Services]
+  -8.61pt  Nvidia(NVDA)  -1.74%  wt:6.98%  [Information Technology]
+  -8.27pt  Microsoft(MSFT)  -1.57%  wt:7.46%  [Information Technology]
+  -3.83pt  JPMorgan Chase(JPM)  -2.99%  wt:1.81%  [Financials]
 
 【関連ニュース見出し】
-- [Investing.com日本] 東証グロ－ス指数は大幅反発、材料株や直近IPO、バイオ株などに物色散見 (12/14 17:15)
-- [Investing.com日本] 日経平均寄与度ランキング（大引け）～日経平均は大幅反発、アドバンテストとファーストリテの2銘柄で約418円押し上げ (12/14 16:45)
+- [Investing.com日本] Chewyの株価が本日上昇した理由とは (12/15 02:12)
+- [Investing.com日本] ビットマイン、12月21日の決算発表前にオプションが3.6%の値動きを示唆 (12/15 01:30)
+- [Yahoo!ファイナンス] 伊藤忠商事が文化シヤッターを持分法適用会社に、議決権21.09％で独禁法手続きも完了(ビジネス＋IT) (12/14 23:55)
+  概要: 伊藤忠商事は12月14日、文化シヤッターの株式を議決権ベースで1.66％追加取得し、同社を持分法適用会社にしたと発表した。合計の議決権保有割合は21.09％。完了にあたり、公正取引委員会から排除措置命
+- [Yahoo!ファイナンス] NY株、反発して始まる(共同通信) (12/14 23:52)
+  概要: 【ニューヨーク共同】週明け14日のニューヨーク株式市場のダウ工業株30種平均は反発し、午前9時45分現在は前週末比65.94ドル高の4万9059.82ドルを付けた。
+- [ZUU online] 日々是相場［夕刊］――  2026年12月14日（月） (12/14 20:00)
+  概要: 日経平均 58,683.56円 △1,118.95円 為替 １ドル＝161.596円 売買高（東証プライム、以下同） 24億1,598万株 売買代金 6兆4991億46百万円 値上り銘柄数 1,326
+- [ZUU online] 米ドル／円  ―― 160.20円を割り込まない限りは押し目買いでよさそう (12/14 19:30)
+  概要: この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「齊藤トモラニ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の午前9時過ぎ
+- [ZUU online] 米ドル／円 ―― クロス円の売りを継続しながらも短期的な底入れには気をつけたい (12/14 19:00)
+  概要: この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「竹内のりひろ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の8時時点に現
 - [ZUU online] FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号 (12/14 10:32)
   概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社
 - [ZUU online] 2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン (12/14 10:30)
   概要: この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう
-- [ZUU online] サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日 (12/13 12:02)
-  概要: かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
-- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
-  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
-- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
-  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Investing.com日本] ロンドンFTSE100、英中銀金利決定を前に約2週間ぶり安値圏で推移 (12/14 17:23)
+- [Yahoo!ファイナンス] G20サミット、米国で開幕　貿易・AIの宣言合意に注目(共同通信) (12/14 23:21)
+  概要: 【マイアミ共同】日米欧の先進国に新興国を加えた20カ国・地域首脳会議（G20サミット）が14日、米南部マイアミで2日間の日程で開幕した。不均衡が指摘される世界貿易や人工知能（AI）の規制といった課題に
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Investing.com日本] ワイヤレスゲート---2026年12月期期末配当予想を修正し、復配へ (12/14 17:45)
-- [Investing.com日本] メルローズ株が2.2%上昇、アポロとCVCの買収検討報道受け (12/14 17:39)
+- [Investing.com日本] データベーススタートアップのClickHouse、5億ドル調達後に2028年のIPOを目指す (12/15 01:30)
+- [Investing.com日本] MTNがテルコムに25億ドルの買収提案を検討、ブルームバーグ報道 (12/15 01:25)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Investing.com日本] カザフスタン、金価格回復見込みで金売却ペースを縮小へ (12/15 01:35)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1219,64 +1146,60 @@
 特に動きが大きかった指標について、その背景をニュースから推測して解説してください。
 
 【マーケットデータ】
-- 日経225: 58,683.56 pt (+1.94%)
+- S&P 500: 7,024.23 (-0.59%)
+- NASDAQ: 23,470.58 (-0.50%)
+- ダウ: 48,668.38 (-0.66%)
+- ドル円: 161.76 円 (+0.12%)
+- 米10年債利回り: 4.851 % (-0.66%)
+- WTI原油: 77.98 USD (+0.00%)
+- 金: 3682.00 USD (+0.00%)
+- 日経225: 57,564.61 pt (+0.00%)
 - TOPIX (1306連動ETF): 401.4 円 (+1.13%)
-- ドル円: 161.84 円 (+0.17%)
-- S&P 500: 7,066.17 (+0.28%)
-- NASDAQ: 23,587.96 (+1.09%)
-- ダウ: 48,993.88 (-0.31%)
-- 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 78.02 USD (+0.00%)
-- 金: 3714.80 USD (+0.00%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++81.43円  ファーストリテイリング(9983)  +3.03%  [小売]
-  ++38.75円  アドバンテスト(6857)  +4.25%  [電機]
-  ++16.79円  リクルートHD(6098)  +2.92%  [サービス]
-  ++15.36円  HOYA(7741)  +1.75%  [精密機器]
-  ++7.14円  キーエンス(6861)  +1.36%  [電機]
 ▼ 日経225 (下落寄与TOP5)
-  -7.68円  任天堂(7974)  -2.45%  [電機]
-  -4.14円  みずほFG(8411)  -1.58%  [銀行]
-  -1.89円  オリエンタルランド(4661)  -1.45%  [サービス]
-  -1.01円  東京海上HD(8766)  -4.83%  [保険]
-  -1.00円  三菱UFJ(8306)  -0.92%  [銀行]
 ▼ S&P500 (上昇寄与TOP5)
-  ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
-  ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
-  ++8.81pt  Nvidia(NVDA)  +1.56%  wt:8.01%  [Information Technology]
-  ++8.33pt  Micron Technology(MU)  +6.62%  wt:1.79%  [Information Technology]
-  ++4.38pt  Amazon(AMZN)  +1.00%  wt:6.21%  [Consumer Discretionary]
+  ++9.04pt  Tesla, Inc.(TSLA)  +3.84%  wt:3.33%  [Consumer Discretionary]
+  ++3.04pt  Micron Technology(MU)  +2.11%  wt:2.04%  [Information Technology]
+  ++2.15pt  Cisco(CSCO)  +2.75%  wt:1.11%  [Information Technology]
+  ++2.14pt  Broadcom(AVGO)  +0.77%  wt:3.92%  [Information Technology]
+  ++1.65pt  Oracle Corporation(ORCL)  +3.21%  wt:0.73%  [Information Technology]
 ▼ S&P500 (下落寄与TOP5)
-  -7.21pt  Alphabet Inc. (Class C)(GOOG)  -1.32%  wt:7.76%  [Communication Services]
-  -6.40pt  Apple Inc.(AAPL)  -0.81%  wt:11.15%  [Information Technology]
-  -6.36pt  Alphabet Inc. (Class A)(GOOGL)  -1.15%  wt:7.84%  [Communication Services]
-  -5.39pt  ExxonMobil(XOM)  -5.26%  wt:1.45%  [Energy]
-  -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
+  -12.56pt  Apple Inc.(AAPL)  -1.58%  wt:11.24%  [Information Technology]
+  -10.42pt  Meta Platforms(META)  -3.76%  wt:3.92%  [Communication Services]
+  -8.61pt  Nvidia(NVDA)  -1.74%  wt:6.98%  [Information Technology]
+  -8.27pt  Microsoft(MSFT)  -1.57%  wt:7.46%  [Information Technology]
+  -3.83pt  JPMorgan Chase(JPM)  -2.99%  wt:1.81%  [Financials]
 
 【関連ニュース見出し】
-- [Investing.com日本] 東証グロ－ス指数は大幅反発、材料株や直近IPO、バイオ株などに物色散見 (12/14 17:15)
-- [Investing.com日本] 日経平均寄与度ランキング（大引け）～日経平均は大幅反発、アドバンテストとファーストリテの2銘柄で約418円押し上げ (12/14 16:45)
+- [Investing.com日本] Chewyの株価が本日上昇した理由とは (12/15 02:12)
+- [Investing.com日本] ビットマイン、12月21日の決算発表前にオプションが3.6%の値動きを示唆 (12/15 01:30)
+- [Yahoo!ファイナンス] 伊藤忠商事が文化シヤッターを持分法適用会社に、議決権21.09％で独禁法手続きも完了(ビジネス＋IT) (12/14 23:55)
+  概要: 伊藤忠商事は12月14日、文化シヤッターの株式を議決権ベースで1.66％追加取得し、同社を持分法適用会社にしたと発表した。合計の議決権保有割合は21.09％。完了にあたり、公正取引委員会から排除措置命
+- [Yahoo!ファイナンス] NY株、反発して始まる(共同通信) (12/14 23:52)
+  概要: 【ニューヨーク共同】週明け14日のニューヨーク株式市場のダウ工業株30種平均は反発し、午前9時45分現在は前週末比65.94ドル高の4万9059.82ドルを付けた。
+- [ZUU online] 日々是相場［夕刊］――  2026年12月14日（月） (12/14 20:00)
+  概要: 日経平均 58,683.56円 △1,118.95円 為替 １ドル＝161.596円 売買高（東証プライム、以下同） 24億1,598万株 売買代金 6兆4991億46百万円 値上り銘柄数 1,326
+- [ZUU online] 米ドル／円  ―― 160.20円を割り込まない限りは押し目買いでよさそう (12/14 19:30)
+  概要: この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「齊藤トモラニ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の午前9時過ぎ
+- [ZUU online] 米ドル／円 ―― クロス円の売りを継続しながらも短期的な底入れには気をつけたい (12/14 19:00)
+  概要: この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「竹内のりひろ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の8時時点に現
 - [ZUU online] FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号 (12/14 10:32)
   概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社
 - [ZUU online] 2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン (12/14 10:30)
   概要: この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう
-- [ZUU online] サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日 (12/13 12:02)
-  概要: かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
-- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
-  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
-- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
-  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Investing.com日本] ロンドンFTSE100、英中銀金利決定を前に約2週間ぶり安値圏で推移 (12/14 17:23)
+- [Yahoo!ファイナンス] G20サミット、米国で開幕　貿易・AIの宣言合意に注目(共同通信) (12/14 23:21)
+  概要: 【マイアミ共同】日米欧の先進国に新興国を加えた20カ国・地域首脳会議（G20サミット）が14日、米南部マイアミで2日間の日程で開幕した。不均衡が指摘される世界貿易や人工知能（AI）の規制といった課題に
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Investing.com日本] ワイヤレスゲート---2026年12月期期末配当予想を修正し、復配へ (12/14 17:45)
-- [Investing.com日本] メルローズ株が2.2%上昇、アポロとCVCの買収検討報道受け (12/14 17:39)
+- [Investing.com日本] データベーススタートアップのClickHouse、5億ドル調達後に2028年のIPOを目指す (12/15 01:30)
+- [Investing.com日本] MTNがテルコムに25億ドルの買収提案を検討、ブルームバーグ報道 (12/15 01:25)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Investing.com日本] カザフスタン、金価格回復見込みで金売却ペースを縮小へ (12/15 01:35)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1287,64 +1210,60 @@
 <textarea id="clip-risk"     readonly style="position:absolute;left:-9999px;top:0">以下の情報から、投資判断において注視すべきリスクと注目点を抽出してください。
 
 【マーケットデータ】
-- 日経225: 58,683.56 pt (+1.94%)
+- S&P 500: 7,024.23 (-0.59%)
+- NASDAQ: 23,470.58 (-0.50%)
+- ダウ: 48,668.38 (-0.66%)
+- ドル円: 161.76 円 (+0.12%)
+- 米10年債利回り: 4.851 % (-0.66%)
+- WTI原油: 77.98 USD (+0.00%)
+- 金: 3682.00 USD (+0.00%)
+- 日経225: 57,564.61 pt (+0.00%)
 - TOPIX (1306連動ETF): 401.4 円 (+1.13%)
-- ドル円: 161.84 円 (+0.17%)
-- S&P 500: 7,066.17 (+0.28%)
-- NASDAQ: 23,587.96 (+1.09%)
-- ダウ: 48,993.88 (-0.31%)
-- 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 78.02 USD (+0.00%)
-- 金: 3714.80 USD (+0.00%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++81.43円  ファーストリテイリング(9983)  +3.03%  [小売]
-  ++38.75円  アドバンテスト(6857)  +4.25%  [電機]
-  ++16.79円  リクルートHD(6098)  +2.92%  [サービス]
-  ++15.36円  HOYA(7741)  +1.75%  [精密機器]
-  ++7.14円  キーエンス(6861)  +1.36%  [電機]
 ▼ 日経225 (下落寄与TOP5)
-  -7.68円  任天堂(7974)  -2.45%  [電機]
-  -4.14円  みずほFG(8411)  -1.58%  [銀行]
-  -1.89円  オリエンタルランド(4661)  -1.45%  [サービス]
-  -1.01円  東京海上HD(8766)  -4.83%  [保険]
-  -1.00円  三菱UFJ(8306)  -0.92%  [銀行]
 ▼ S&P500 (上昇寄与TOP5)
-  ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
-  ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
-  ++8.81pt  Nvidia(NVDA)  +1.56%  wt:8.01%  [Information Technology]
-  ++8.33pt  Micron Technology(MU)  +6.62%  wt:1.79%  [Information Technology]
-  ++4.38pt  Amazon(AMZN)  +1.00%  wt:6.21%  [Consumer Discretionary]
+  ++9.04pt  Tesla, Inc.(TSLA)  +3.84%  wt:3.33%  [Consumer Discretionary]
+  ++3.04pt  Micron Technology(MU)  +2.11%  wt:2.04%  [Information Technology]
+  ++2.15pt  Cisco(CSCO)  +2.75%  wt:1.11%  [Information Technology]
+  ++2.14pt  Broadcom(AVGO)  +0.77%  wt:3.92%  [Information Technology]
+  ++1.65pt  Oracle Corporation(ORCL)  +3.21%  wt:0.73%  [Information Technology]
 ▼ S&P500 (下落寄与TOP5)
-  -7.21pt  Alphabet Inc. (Class C)(GOOG)  -1.32%  wt:7.76%  [Communication Services]
-  -6.40pt  Apple Inc.(AAPL)  -0.81%  wt:11.15%  [Information Technology]
-  -6.36pt  Alphabet Inc. (Class A)(GOOGL)  -1.15%  wt:7.84%  [Communication Services]
-  -5.39pt  ExxonMobil(XOM)  -5.26%  wt:1.45%  [Energy]
-  -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
+  -12.56pt  Apple Inc.(AAPL)  -1.58%  wt:11.24%  [Information Technology]
+  -10.42pt  Meta Platforms(META)  -3.76%  wt:3.92%  [Communication Services]
+  -8.61pt  Nvidia(NVDA)  -1.74%  wt:6.98%  [Information Technology]
+  -8.27pt  Microsoft(MSFT)  -1.57%  wt:7.46%  [Information Technology]
+  -3.83pt  JPMorgan Chase(JPM)  -2.99%  wt:1.81%  [Financials]
 
 【関連ニュース見出し】
-- [Investing.com日本] 東証グロ－ス指数は大幅反発、材料株や直近IPO、バイオ株などに物色散見 (12/14 17:15)
-- [Investing.com日本] 日経平均寄与度ランキング（大引け）～日経平均は大幅反発、アドバンテストとファーストリテの2銘柄で約418円押し上げ (12/14 16:45)
+- [Investing.com日本] Chewyの株価が本日上昇した理由とは (12/15 02:12)
+- [Investing.com日本] ビットマイン、12月21日の決算発表前にオプションが3.6%の値動きを示唆 (12/15 01:30)
+- [Yahoo!ファイナンス] 伊藤忠商事が文化シヤッターを持分法適用会社に、議決権21.09％で独禁法手続きも完了(ビジネス＋IT) (12/14 23:55)
+  概要: 伊藤忠商事は12月14日、文化シヤッターの株式を議決権ベースで1.66％追加取得し、同社を持分法適用会社にしたと発表した。合計の議決権保有割合は21.09％。完了にあたり、公正取引委員会から排除措置命
+- [Yahoo!ファイナンス] NY株、反発して始まる(共同通信) (12/14 23:52)
+  概要: 【ニューヨーク共同】週明け14日のニューヨーク株式市場のダウ工業株30種平均は反発し、午前9時45分現在は前週末比65.94ドル高の4万9059.82ドルを付けた。
+- [ZUU online] 日々是相場［夕刊］――  2026年12月14日（月） (12/14 20:00)
+  概要: 日経平均 58,683.56円 △1,118.95円 為替 １ドル＝161.596円 売買高（東証プライム、以下同） 24億1,598万株 売買代金 6兆4991億46百万円 値上り銘柄数 1,326
+- [ZUU online] 米ドル／円  ―― 160.20円を割り込まない限りは押し目買いでよさそう (12/14 19:30)
+  概要: この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「齊藤トモラニ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の午前9時過ぎ
+- [ZUU online] 米ドル／円 ―― クロス円の売りを継続しながらも短期的な底入れには気をつけたい (12/14 19:00)
+  概要: この記事は2026年12月14日（月）に「羊飼いのFXブログ」で公開された「竹内のりひろ氏の現在の相場観とFXトレード戦略」を一部編集し、転載したものです。 2026年12月14日（月）の8時時点に現
 - [ZUU online] FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号 (12/14 10:32)
   概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社
 - [ZUU online] 2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン (12/14 10:30)
   概要: この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう
-- [ZUU online] サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日 (12/13 12:02)
-  概要: かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
-- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
-  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
-- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
-  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Investing.com日本] ロンドンFTSE100、英中銀金利決定を前に約2週間ぶり安値圏で推移 (12/14 17:23)
+- [Yahoo!ファイナンス] G20サミット、米国で開幕　貿易・AIの宣言合意に注目(共同通信) (12/14 23:21)
+  概要: 【マイアミ共同】日米欧の先進国に新興国を加えた20カ国・地域首脳会議（G20サミット）が14日、米南部マイアミで2日間の日程で開幕した。不均衡が指摘される世界貿易や人工知能（AI）の規制といった課題に
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Investing.com日本] ワイヤレスゲート---2026年12月期期末配当予想を修正し、復配へ (12/14 17:45)
-- [Investing.com日本] メルローズ株が2.2%上昇、アポロとCVCの買収検討報道受け (12/14 17:39)
+- [Investing.com日本] データベーススタートアップのClickHouse、5億ドル調達後に2028年のIPOを目指す (12/15 01:30)
+- [Investing.com日本] MTNがテルコムに25億ドルの買収提案を検討、ブルームバーグ報道 (12/15 01:25)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Investing.com日本] カザフスタン、金価格回復見込みで金売却ペースを縮小へ (12/15 01:35)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
