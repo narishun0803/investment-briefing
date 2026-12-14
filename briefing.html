@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="投資ブリーフィング" />
   <link rel="apple-touch-icon" href="icon.png" />
-  <title>投資情報ブリーフィング [朝]</title>
+  <title>投資情報ブリーフィング [昼]</title>
   <style>
     :root[data-theme="dark"] {
       --bg: #0f1117;
@@ -521,11 +521,11 @@
 <header>
   <div class="header-left">
     <h1>📊 投資情報ブリーフィング</h1>
-    <span class="slot-badge">朝</span>
-    <span class="slot-desc">米国市場結果・ADR・先物・夜間ニュース</span>
+    <span class="slot-badge">昼</span>
+    <span class="slot-desc">日本前場総括・セクター騰落・決算速報</span>
   </div>
   <div class="header-right">
-    <span class="updated">更新: 2026年12月14日 01:13 JST</span>
+    <span class="updated">更新: 2026年12月14日 13:03 JST</span>
     <div class="claude-btns">
       <button class="btn-claude" onclick="copyClip('clip-overview', this)" title="全体の動きをニュースと紐付けて解説依頼">📊 全体解説を依頼</button>
       <button class="btn-claude" onclick="copyClip('clip-deep', this)" title="特に動きが大きかった指標の深掘り依頼">🔍 個別の動きを深掘り</button>
@@ -544,6 +544,41 @@
   <section class="card market-section">
     <div class="card-title">📈 マーケットデータ</div>
     <div class="market-grid">
+      
+      <div class="market-tile primary">
+        <div class="tile-name">日経225</div>
+        
+          <div class="tile-price">58,735.37 <span class="tile-unit">pt</span></div>
+          <div class="tile-change up">
+            +1170.76&nbsp;&nbsp;+2.03%
+          </div>
+        
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">TOPIX (1306連動ETF)</div>
+        
+          <div class="tile-price">402.0 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +5.10&nbsp;&nbsp;+1.28%
+          </div>
+        
+        
+          <div class="tile-note">TOPIX指数連動ETF</div>
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">ドル円</div>
+        
+          <div class="tile-price">161.41 <span class="tile-unit">円</span></div>
+          <div class="tile-change down">
+            -0.15&nbsp;&nbsp;-0.09%
+          </div>
+        
+        
+      </div>
       
       <div class="market-tile primary">
         <div class="tile-name">S&P 500</div>
@@ -567,7 +602,7 @@
         
       </div>
       
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">ダウ</div>
         
           <div class="tile-price">48,993.88 <span class="tile-unit"></span></div>
@@ -578,18 +613,7 @@
         
       </div>
       
-      <div class="market-tile primary">
-        <div class="tile-name">ドル円</div>
-        
-          <div class="tile-price">161.56 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +0.47&nbsp;&nbsp;+0.29%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">米10年債利回り</div>
         
           <div class="tile-price">4.883 <span class="tile-unit">%</span></div>
@@ -603,9 +627,9 @@
       <div class="market-tile ">
         <div class="tile-name">WTI原油</div>
         
-          <div class="tile-price">77.20 <span class="tile-unit">USD</span></div>
-          <div class="tile-change flat">
-            +0.00&nbsp;&nbsp;+0.00%
+          <div class="tile-price">77.91 <span class="tile-unit">USD</span></div>
+          <div class="tile-change up">
+            +0.71&nbsp;&nbsp;+0.92%
           </div>
         
         
@@ -614,35 +638,11 @@
       <div class="market-tile ">
         <div class="tile-name">金</div>
         
-          <div class="tile-price">3743.70 <span class="tile-unit">USD</span></div>
-          <div class="tile-change flat">
-            +0.00&nbsp;&nbsp;+0.00%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">日経225</div>
-        
-          <div class="tile-price">57,564.61 <span class="tile-unit">pt</span></div>
+          <div class="tile-price">3725.40 <span class="tile-unit">USD</span></div>
           <div class="tile-change down">
-            -2249.43&nbsp;&nbsp;-3.76%
+            -18.30&nbsp;&nbsp;-0.49%
           </div>
         
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">TOPIX (1306連動ETF)</div>
-        
-          <div class="tile-price">396.9 <span class="tile-unit">円</span></div>
-          <div class="tile-change down">
-            -12.90&nbsp;&nbsp;-3.15%
-          </div>
-        
-        
-          <div class="tile-note">TOPIX指数連動ETF</div>
         
       </div>
       
@@ -669,11 +669,47 @@
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/9433:TYO" target="_blank" rel="noopener">KDDI</a>
-                <span class="contrib-sector">通信</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/9983:TYO" target="_blank" rel="noopener">ファーストリテイリング</a>
+                <span class="contrib-sector">小売</span>
               </td>
-              <td class="up">+1.30</td>
-              <td class="up">+1.29%</td>
+              <td class="up">+83.93</td>
+              <td class="up">+3.12%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/6857:TYO" target="_blank" rel="noopener">アドバンテスト</a>
+                <span class="contrib-sector">電機</span>
+              </td>
+              <td class="up">+37.32</td>
+              <td class="up">+4.10%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/7741:TYO" target="_blank" rel="noopener">HOYA</a>
+                <span class="contrib-sector">精密機器</span>
+              </td>
+              <td class="up">+17.32</td>
+              <td class="up">+1.97%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/6098:TYO" target="_blank" rel="noopener">リクルートHD</a>
+                <span class="contrib-sector">サービス</span>
+              </td>
+              <td class="up">+13.57</td>
+              <td class="up">+2.36%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/6861:TYO" target="_blank" rel="noopener">キーエンス</a>
+                <span class="contrib-sector">電機</span>
+              </td>
+              <td class="up">+8.57</td>
+              <td class="up">+1.63%</td>
             </tr>
             
             </tbody>
@@ -692,47 +728,47 @@
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/9983:TYO" target="_blank" rel="noopener">ファーストリテイリング</a>
-                <span class="contrib-sector">小売</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/7974:TYO" target="_blank" rel="noopener">任天堂</a>
+                <span class="contrib-sector">電機</span>
               </td>
-              <td class="down">-163.21</td>
-              <td class="down">-5.72%</td>
+              <td class="down">-3.32</td>
+              <td class="down">-1.06%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6098:TYO" target="_blank" rel="noopener">リクルートHD</a>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/8411:TYO" target="_blank" rel="noopener">みずほFG</a>
+                <span class="contrib-sector">銀行</span>
+              </td>
+              <td class="down">-1.96</td>
+              <td class="down">-0.75%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/4661:TYO" target="_blank" rel="noopener">オリエンタルランド</a>
                 <span class="contrib-sector">サービス</span>
               </td>
-              <td class="down">-58.39</td>
-              <td class="down">-9.23%</td>
+              <td class="down">-1.32</td>
+              <td class="down">-1.01%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6857:TYO" target="_blank" rel="noopener">アドバンテスト</a>
-                <span class="contrib-sector">電機</span>
-              </td>
-              <td class="down">-54.11</td>
-              <td class="down">-5.61%</td>
-            </tr>
-            
-            <tr>
-              <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6367:TYO" target="_blank" rel="noopener">ダイキン</a>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/7012:TYO" target="_blank" rel="noopener">川崎重工</a>
                 <span class="contrib-sector">機械</span>
               </td>
-              <td class="down">-25.71</td>
-              <td class="down">-3.00%</td>
+              <td class="down">-0.89</td>
+              <td class="down">-1.39%</td>
             </tr>
             
             <tr>
               <td>
-                <a class="contrib-name" href="https://www.google.com/finance/quote/6861:TYO" target="_blank" rel="noopener">キーエンス</a>
-                <span class="contrib-sector">電機</span>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/7011:TYO" target="_blank" rel="noopener">三菱重工</a>
+                <span class="contrib-sector">機械</span>
               </td>
-              <td class="down">-23.39</td>
-              <td class="down">-4.27%</td>
+              <td class="down">-0.82</td>
+              <td class="down">-0.76%</td>
             </tr>
             
             </tbody>
@@ -889,41 +925,67 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📈 マーケット全般 (6件)</div>
+          <div class="news-group-title">📈 マーケット全般 (8件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788398" target="_blank" rel="noopener">インドの株式市場、8,140億ドルの反発が2027年に重大な試練に直面</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788620" target="_blank" rel="noopener">日経平均は大幅反発、アドバンテとファーストリテの2銘柄で約415円押し上げ</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/13 13:32</span>
+                <span>12/14 12:30</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788374" target="_blank" rel="noopener">ペプシコ、CEO交代と戦略見直しを検討―株価低迷と米国売上不振で</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788614" target="_blank" rel="noopener">日経平均は大幅反発、米半導体株高や原油価格下落を好感</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/13 06:13</span>
+                <span>12/14 12:15</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://zuuonline.com/archives/304069" target="_blank" rel="noopener">日々是相場［夕刊］――  2026年12月11日（金）</a>
+                <a href="https://zuuonline.com/archives/304074" target="_blank" rel="noopener">FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">ZUU online</span>
-                <span>12/11 19:30</span>
+                <span>12/14 10:32</span>
               </div>
               
-              <div class="news-summary">日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄…</div>
+              <div class="news-summary">主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/304075" target="_blank" rel="noopener">2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/14 10:30</span>
+              </div>
+              
+              <div class="news-summary">この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/304072" target="_blank" rel="noopener">サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>12/13 12:02</span>
+              </div>
+              
+              <div class="news-summary">かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール…</div>
               
             </div>
             
@@ -973,32 +1035,19 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">🌐 マクロ・金利 (3件)</div>
+          <div class="news-group-title">🌐 マクロ・金利 (2件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/adfcdd8d44d627d52b34023db19163a39f6dcde1?source=rss" target="_blank" rel="noopener">オービス(7827)、2期連続となる「増配」を発表し、配当利回り6.9％に！ 年間配当は2年で1.8倍に増加、2027年10月期は前期比51円増の｢1株あたり113円｣(ダイヤモンド・ザイ)</a>
+                <a href="https://news.yahoo.co.jp/articles/25dcba38c8cda648c2336fc2fc777037dd074ad1?source=rss" target="_blank" rel="noopener">「金利7％の時代に60回ローンで購入！」25歳から人生を共にするBNR32の熱き物語(MotorFan)</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/14 00:05</span>
+                <span>12/14 13:00</span>
               </div>
               
-              <div class="news-summary">オービスは、2027年10月期の配当を前期比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、オービスの配当利回り(予想)は3.80％⇒6.93％にアップした。この配…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/61c223aaa3a9a78d94d5328cfae161ac1d9daf61?source=rss" target="_blank" rel="noopener">スペース（9622）、4期連続の「増配」を発表して、配当利回り5.2％に！ 年間配当は4年で2.2倍に増加、2026年12月期は前期比2円増の｢1株あたり80円｣に(ダイヤモンド・ザイ)</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/13 23:40</span>
-              </div>
-              
-              <div class="news-summary">スペースは、2026年12月期の配当予想を修正し、前期比および前回予想比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、スペースの配当利回り(予想)は4.70％⇒5…</div>
+              <div class="news-summary">BNR32が生産終了になるという噂を聞き、購入を決意したのは25歳の時。金利7％、60回ローンという時代に手に入れた愛車は、当初のノーマル志向から一転、タービン交換やエンジン換装を経て現在の仕様へと進…</div>
               
             </div>
             
@@ -1022,19 +1071,8 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📋 決算・個別銘柄 (2件)</div>
+          <div class="news-group-title">📋 決算・個別銘柄 (1件)</div>
           <div class="news-list">
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1787377" target="_blank" rel="noopener">今週決算で急騰期待の米国株4銘柄、AI分析で最大55％の上昇余地</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/13 07:12</span>
-              </div>
-              
-            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -1061,22 +1099,22 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788440" target="_blank" rel="noopener">バンク・オブ・アメリカ、AIの設備投資サイクルへの懸念からスイス株を推奨</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788623" target="_blank" rel="noopener">アジア株が反発、半導体株が上昇もAIへの懸念は残る</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/13 21:35</span>
+                <span>12/14 12:38</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1788363" target="_blank" rel="noopener">ユーロ圏の家計、預金から投資へ：欧州で構造的シフトは起きているか</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788616" target="_blank" rel="noopener">米半導体株高や原油価格下落を好感</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/13 05:21</span>
+                <span>12/14 12:30</span>
               </div>
               
             </div>
@@ -1104,30 +1142,34 @@
 </main>
 
 <!-- Hidden clipboard data -->
-<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-14 01:13）の投資ブリーフィング情報です。
+<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-14 13:03）の投資ブリーフィング情報です。
 
-【時間帯】朝（米国市場結果・ADR・先物・夜間ニュース）
+【時間帯】昼（日本前場総括・セクター騰落・決算速報）
 
 【マーケットデータ】
+- 日経225: 58,735.37 pt (+2.03%)
+- TOPIX (1306連動ETF): 402.0 円 (+1.28%)
+- ドル円: 161.41 円 (-0.09%)
 - S&P 500: 7,066.17 (+0.28%)
 - NASDAQ: 23,587.96 (+1.09%)
 - ダウ: 48,993.88 (-0.31%)
-- ドル円: 161.56 円 (+0.29%)
 - 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 77.20 USD (+0.00%)
-- 金: 3743.70 USD (+0.00%)
-- 日経225: 57,564.61 pt (-3.76%)
-- TOPIX (1306連動ETF): 396.9 円 (-3.15%)
+- WTI原油: 77.91 USD (+0.92%)
+- 金: 3725.40 USD (-0.49%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++1.30円  KDDI(9433)  +1.29%  [通信]
+  ++83.93円  ファーストリテイリング(9983)  +3.12%  [小売]
+  ++37.32円  アドバンテスト(6857)  +4.10%  [電機]
+  ++17.32円  HOYA(7741)  +1.97%  [精密機器]
+  ++13.57円  リクルートHD(6098)  +2.36%  [サービス]
+  ++8.57円  キーエンス(6861)  +1.63%  [電機]
 ▼ 日経225 (下落寄与TOP5)
-  -163.21円  ファーストリテイリング(9983)  -5.72%  [小売]
-  -58.39円  リクルートHD(6098)  -9.23%  [サービス]
-  -54.11円  アドバンテスト(6857)  -5.61%  [電機]
-  -25.71円  ダイキン(6367)  -3.00%  [機械]
-  -23.39円  キーエンス(6861)  -4.27%  [電機]
+  -3.32円  任天堂(7974)  -1.06%  [電機]
+  -1.96円  みずほFG(8411)  -0.75%  [銀行]
+  -1.32円  オリエンタルランド(4661)  -1.01%  [サービス]
+  -0.89円  川崎重工(7012)  -1.39%  [機械]
+  -0.82円  三菱重工(7011)  -0.76%  [機械]
 ▼ S&P500 (上昇寄与TOP5)
   ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
   ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
@@ -1142,27 +1184,28 @@
   -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
 
 【関連ニュース見出し】
-- [Investing.com日本] インドの株式市場、8,140億ドルの反発が2027年に重大な試練に直面 (12/13 13:32)
-- [Investing.com日本] ペプシコ、CEO交代と戦略見直しを検討―株価低迷と米国売上不振で (12/13 06:13)
-- [ZUU online] 日々是相場［夕刊］――  2026年12月11日（金） (12/11 19:30)
-  概要: 日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄
+- [Investing.com日本] 日経平均は大幅反発、アドバンテとファーストリテの2銘柄で約415円押し上げ (12/14 12:30)
+- [Investing.com日本] 日経平均は大幅反発、米半導体株高や原油価格下落を好感 (12/14 12:15)
+- [ZUU online] FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号 (12/14 10:32)
+  概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社
+- [ZUU online] 2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン (12/14 10:30)
+  概要: この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう
+- [ZUU online] サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日 (12/13 12:02)
+  概要: かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
   概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Yahoo!ファイナンス] オービス(7827)、2期連続となる「増配」を発表し、配当利回り6.9％に！ 年間配当は2年で1.8倍に増加、2027年10月期は前期比51円増の｢1株あたり113円｣(ダイヤモンド・ザイ) (12/14 00:05)
-  概要: オービスは、2027年10月期の配当を前期比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、オービスの配当利回り(予想)は3.80％⇒6.93％にアップした。この配
-- [Yahoo!ファイナンス] スペース（9622）、4期連続の「増配」を発表して、配当利回り5.2％に！ 年間配当は4年で2.2倍に増加、2026年12月期は前期比2円増の｢1株あたり80円｣に(ダイヤモンド・ザイ) (12/13 23:40)
-  概要: スペースは、2026年12月期の配当予想を修正し、前期比および前回予想比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、スペースの配当利回り(予想)は4.70％⇒5
+- [Yahoo!ファイナンス] 「金利7％の時代に60回ローンで購入！」25歳から人生を共にするBNR32の熱き物語(MotorFan) (12/14 13:00)
+  概要: BNR32が生産終了になるという噂を聞き、購入を決意したのは25歳の時。金利7％、60回ローンという時代に手に入れた愛車は、当初のノーマル志向から一転、タービン交換やエンジン換装を経て現在の仕様へと進
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Investing.com日本] 今週決算で急騰期待の米国株4銘柄、AI分析で最大55％の上昇余地 (12/13 07:12)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Investing.com日本] バンク・オブ・アメリカ、AIの設備投資サイクルへの懸念からスイス株を推奨 (12/13 21:35)
-- [Investing.com日本] ユーロ圏の家計、預金から投資へ：欧州で構造的シフトは起きているか (12/13 05:21)
+- [Investing.com日本] アジア株が反発、半導体株が上昇もAIへの懸念は残る (12/14 12:38)
+- [Investing.com日本] 米半導体株高や原油価格下落を好感 (12/14 12:30)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1179,25 +1222,29 @@
 特に動きが大きかった指標について、その背景をニュースから推測して解説してください。
 
 【マーケットデータ】
+- 日経225: 58,735.37 pt (+2.03%)
+- TOPIX (1306連動ETF): 402.0 円 (+1.28%)
+- ドル円: 161.41 円 (-0.09%)
 - S&P 500: 7,066.17 (+0.28%)
 - NASDAQ: 23,587.96 (+1.09%)
 - ダウ: 48,993.88 (-0.31%)
-- ドル円: 161.56 円 (+0.29%)
 - 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 77.20 USD (+0.00%)
-- 金: 3743.70 USD (+0.00%)
-- 日経225: 57,564.61 pt (-3.76%)
-- TOPIX (1306連動ETF): 396.9 円 (-3.15%)
+- WTI原油: 77.91 USD (+0.92%)
+- 金: 3725.40 USD (-0.49%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++1.30円  KDDI(9433)  +1.29%  [通信]
+  ++83.93円  ファーストリテイリング(9983)  +3.12%  [小売]
+  ++37.32円  アドバンテスト(6857)  +4.10%  [電機]
+  ++17.32円  HOYA(7741)  +1.97%  [精密機器]
+  ++13.57円  リクルートHD(6098)  +2.36%  [サービス]
+  ++8.57円  キーエンス(6861)  +1.63%  [電機]
 ▼ 日経225 (下落寄与TOP5)
-  -163.21円  ファーストリテイリング(9983)  -5.72%  [小売]
-  -58.39円  リクルートHD(6098)  -9.23%  [サービス]
-  -54.11円  アドバンテスト(6857)  -5.61%  [電機]
-  -25.71円  ダイキン(6367)  -3.00%  [機械]
-  -23.39円  キーエンス(6861)  -4.27%  [電機]
+  -3.32円  任天堂(7974)  -1.06%  [電機]
+  -1.96円  みずほFG(8411)  -0.75%  [銀行]
+  -1.32円  オリエンタルランド(4661)  -1.01%  [サービス]
+  -0.89円  川崎重工(7012)  -1.39%  [機械]
+  -0.82円  三菱重工(7011)  -0.76%  [機械]
 ▼ S&P500 (上昇寄与TOP5)
   ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
   ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
@@ -1212,27 +1259,28 @@
   -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
 
 【関連ニュース見出し】
-- [Investing.com日本] インドの株式市場、8,140億ドルの反発が2027年に重大な試練に直面 (12/13 13:32)
-- [Investing.com日本] ペプシコ、CEO交代と戦略見直しを検討―株価低迷と米国売上不振で (12/13 06:13)
-- [ZUU online] 日々是相場［夕刊］――  2026年12月11日（金） (12/11 19:30)
-  概要: 日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄
+- [Investing.com日本] 日経平均は大幅反発、アドバンテとファーストリテの2銘柄で約415円押し上げ (12/14 12:30)
+- [Investing.com日本] 日経平均は大幅反発、米半導体株高や原油価格下落を好感 (12/14 12:15)
+- [ZUU online] FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号 (12/14 10:32)
+  概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社
+- [ZUU online] 2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン (12/14 10:30)
+  概要: この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう
+- [ZUU online] サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日 (12/13 12:02)
+  概要: かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
   概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Yahoo!ファイナンス] オービス(7827)、2期連続となる「増配」を発表し、配当利回り6.9％に！ 年間配当は2年で1.8倍に増加、2027年10月期は前期比51円増の｢1株あたり113円｣(ダイヤモンド・ザイ) (12/14 00:05)
-  概要: オービスは、2027年10月期の配当を前期比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、オービスの配当利回り(予想)は3.80％⇒6.93％にアップした。この配
-- [Yahoo!ファイナンス] スペース（9622）、4期連続の「増配」を発表して、配当利回り5.2％に！ 年間配当は4年で2.2倍に増加、2026年12月期は前期比2円増の｢1株あたり80円｣に(ダイヤモンド・ザイ) (12/13 23:40)
-  概要: スペースは、2026年12月期の配当予想を修正し、前期比および前回予想比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、スペースの配当利回り(予想)は4.70％⇒5
+- [Yahoo!ファイナンス] 「金利7％の時代に60回ローンで購入！」25歳から人生を共にするBNR32の熱き物語(MotorFan) (12/14 13:00)
+  概要: BNR32が生産終了になるという噂を聞き、購入を決意したのは25歳の時。金利7％、60回ローンという時代に手に入れた愛車は、当初のノーマル志向から一転、タービン交換やエンジン換装を経て現在の仕様へと進
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Investing.com日本] 今週決算で急騰期待の米国株4銘柄、AI分析で最大55％の上昇余地 (12/13 07:12)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Investing.com日本] バンク・オブ・アメリカ、AIの設備投資サイクルへの懸念からスイス株を推奨 (12/13 21:35)
-- [Investing.com日本] ユーロ圏の家計、預金から投資へ：欧州で構造的シフトは起きているか (12/13 05:21)
+- [Investing.com日本] アジア株が反発、半導体株が上昇もAIへの懸念は残る (12/14 12:38)
+- [Investing.com日本] 米半導体株高や原油価格下落を好感 (12/14 12:30)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1243,25 +1291,29 @@
 <textarea id="clip-risk"     readonly style="position:absolute;left:-9999px;top:0">以下の情報から、投資判断において注視すべきリスクと注目点を抽出してください。
 
 【マーケットデータ】
+- 日経225: 58,735.37 pt (+2.03%)
+- TOPIX (1306連動ETF): 402.0 円 (+1.28%)
+- ドル円: 161.41 円 (-0.09%)
 - S&P 500: 7,066.17 (+0.28%)
 - NASDAQ: 23,587.96 (+1.09%)
 - ダウ: 48,993.88 (-0.31%)
-- ドル円: 161.56 円 (+0.29%)
 - 米10年債利回り: 4.883 % (-0.93%)
-- WTI原油: 77.20 USD (+0.00%)
-- 金: 3743.70 USD (+0.00%)
-- 日経225: 57,564.61 pt (-3.76%)
-- TOPIX (1306連動ETF): 396.9 円 (-3.15%)
+- WTI原油: 77.91 USD (+0.92%)
+- 金: 3725.40 USD (-0.49%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
-  ++1.30円  KDDI(9433)  +1.29%  [通信]
+  ++83.93円  ファーストリテイリング(9983)  +3.12%  [小売]
+  ++37.32円  アドバンテスト(6857)  +4.10%  [電機]
+  ++17.32円  HOYA(7741)  +1.97%  [精密機器]
+  ++13.57円  リクルートHD(6098)  +2.36%  [サービス]
+  ++8.57円  キーエンス(6861)  +1.63%  [電機]
 ▼ 日経225 (下落寄与TOP5)
-  -163.21円  ファーストリテイリング(9983)  -5.72%  [小売]
-  -58.39円  リクルートHD(6098)  -9.23%  [サービス]
-  -54.11円  アドバンテスト(6857)  -5.61%  [電機]
-  -25.71円  ダイキン(6367)  -3.00%  [機械]
-  -23.39円  キーエンス(6861)  -4.27%  [電機]
+  -3.32円  任天堂(7974)  -1.06%  [電機]
+  -1.96円  みずほFG(8411)  -0.75%  [銀行]
+  -1.32円  オリエンタルランド(4661)  -1.01%  [サービス]
+  -0.89円  川崎重工(7012)  -1.39%  [機械]
+  -0.82円  三菱重工(7011)  -0.76%  [機械]
 ▼ S&P500 (上昇寄与TOP5)
   ++21.84pt  Broadcom(AVGO)  +8.72%  wt:3.55%  [Information Technology]
   ++14.90pt  Meta Platforms(META)  +5.85%  wt:3.61%  [Communication Services]
@@ -1276,27 +1328,28 @@
   -3.58pt  Chevron Corporation(CVX)  -5.53%  wt:0.92%  [Energy]
 
 【関連ニュース見出し】
-- [Investing.com日本] インドの株式市場、8,140億ドルの反発が2027年に重大な試練に直面 (12/13 13:32)
-- [Investing.com日本] ペプシコ、CEO交代と戦略見直しを検討―株価低迷と米国売上不振で (12/13 06:13)
-- [ZUU online] 日々是相場［夕刊］――  2026年12月11日（金） (12/11 19:30)
-  概要: 日経平均 57,564.61円 ▼2,249.43円 為替 １ドル＝161.464円 売買高（東証プライム、以下同） 28億2,655万株 売買代金 7兆7583億54百万円 値上り銘柄数 174銘柄
+- [Investing.com日本] 日経平均は大幅反発、アドバンテとファーストリテの2銘柄で約415円押し上げ (12/14 12:30)
+- [Investing.com日本] 日経平均は大幅反発、米半導体株高や原油価格下落を好感 (12/14 12:15)
+- [ZUU online] FX/為替「ドル/円今日の見通し｜日銀利上げをほぼ織り込む 短観への反応は限定的となりそう」 外為どっとコム トゥデイ 2026年12月14日号 (12/14 10:32)
+  概要: 主要通貨ペア（ドル/円、ユーロ/円、豪ドル/円、ポンド/円）について前営業日の値動きをわかりやすく解説し、今後の見通しをお届けします。 作成日時　：2026年12月14日8時30分執筆・監修：株式会社
+- [ZUU online] 2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどうなる？―― NSJヘッドライン (12/14 10:30)
+  概要: この記事は2026年12月11日に日本証券新聞で公開された「 NSJHL 373 2026_1211　【日経平均株価】2200円安！5万7000円台へ急落　エヌビディア問題が直撃…来週の日銀会合でどう
+- [ZUU online] サステナの象徴だった旧オールバーズ株が1ドル割れ　ランバン・グループは20.13％の急騰も1ドル回復ならず｜「SVT グローバル」12月11日 (12/13 12:02)
+  概要: かつてサステナブルシューズブランド「オールバーズ（Allbirds）」を展開していたスマートバードの株価が12月11日、1ドルを下回った。株価が1ドルを下回る状況が続いているランバン・グループ・ホール
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
   概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Yahoo!ファイナンス] オービス(7827)、2期連続となる「増配」を発表し、配当利回り6.9％に！ 年間配当は2年で1.8倍に増加、2027年10月期は前期比51円増の｢1株あたり113円｣(ダイヤモンド・ザイ) (12/14 00:05)
-  概要: オービスは、2027年10月期の配当を前期比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、オービスの配当利回り(予想)は3.80％⇒6.93％にアップした。この配
-- [Yahoo!ファイナンス] スペース（9622）、4期連続の「増配」を発表して、配当利回り5.2％に！ 年間配当は4年で2.2倍に増加、2026年12月期は前期比2円増の｢1株あたり80円｣に(ダイヤモンド・ザイ) (12/13 23:40)
-  概要: スペースは、2026年12月期の配当予想を修正し、前期比および前回予想比で「増配」とする予想を、2026年12月11日の15時30分に発表した。これにより、スペースの配当利回り(予想)は4.70％⇒5
+- [Yahoo!ファイナンス] 「金利7％の時代に60回ローンで購入！」25歳から人生を共にするBNR32の熱き物語(MotorFan) (12/14 13:00)
+  概要: BNR32が生産終了になるという噂を聞き、購入を決意したのは25歳の時。金利7％、60回ローンという時代に手に入れた愛車は、当初のノーマル志向から一転、タービン交換やエンジン換装を経て現在の仕様へと進
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
-- [Investing.com日本] 今週決算で急騰期待の米国株4銘柄、AI分析で最大55％の上昇余地 (12/13 07:12)
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Investing.com日本] バンク・オブ・アメリカ、AIの設備投資サイクルへの懸念からスイス株を推奨 (12/13 21:35)
-- [Investing.com日本] ユーロ圏の家計、預金から投資へ：欧州で構造的シフトは起きているか (12/13 05:21)
+- [Investing.com日本] アジア株が反発、半導体株が上昇もAIへの懸念は残る (12/14 12:38)
+- [Investing.com日本] 米半導体株高や原油価格下落を好感 (12/14 12:30)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
