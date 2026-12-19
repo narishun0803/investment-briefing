@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="投資ブリーフィング" />
   <link rel="apple-touch-icon" href="icon.png" />
-  <title>投資情報ブリーフィング [朝]</title>
+  <title>投資情報ブリーフィング [夕]</title>
   <style>
     :root[data-theme="dark"] {
       --bg: #0f1117;
@@ -521,11 +521,11 @@
 <header>
   <div class="header-left">
     <h1>📊 投資情報ブリーフィング</h1>
-    <span class="slot-badge">朝</span>
-    <span class="slot-desc">米国市場結果・ADR・先物・夜間ニュース</span>
+    <span class="slot-badge">夕</span>
+    <span class="slot-desc">日本大引け総括・主要決算・米国市場プレビュー</span>
   </div>
   <div class="header-right">
-    <span class="updated">更新: 2026年12月19日 08:56 JST</span>
+    <span class="updated">更新: 2026年12月19日 17:09 JST</span>
     <div class="claude-btns">
       <button class="btn-claude" onclick="copyClip('clip-overview', this)" title="全体の動きをニュースと紐付けて解説依頼">📊 全体解説を依頼</button>
       <button class="btn-claude" onclick="copyClip('clip-deep', this)" title="特に動きが大きかった指標の深掘り依頼">🔍 個別の動きを深掘り</button>
@@ -544,6 +544,41 @@
   <section class="card market-section">
     <div class="card-title">📈 マーケットデータ</div>
     <div class="market-grid">
+      
+      <div class="market-tile primary">
+        <div class="tile-name">日経225</div>
+        
+          <div class="tile-price">60,482.35 <span class="tile-unit">pt</span></div>
+          <div class="tile-change up">
+            +716.39&nbsp;&nbsp;+1.20%
+          </div>
+        
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">TOPIX (1306連動ETF)</div>
+        
+          <div class="tile-price">404.3 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +3.60&nbsp;&nbsp;+0.90%
+          </div>
+        
+        
+          <div class="tile-note">TOPIX指数連動ETF</div>
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">ドル円</div>
+        
+          <div class="tile-price">161.50 <span class="tile-unit">円</span></div>
+          <div class="tile-change down">
+            -0.65&nbsp;&nbsp;-0.40%
+          </div>
+        
+        
+      </div>
       
       <div class="market-tile primary">
         <div class="tile-name">S&P 500</div>
@@ -567,7 +602,7 @@
         
       </div>
       
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">ダウ</div>
         
           <div class="tile-price">49,574.63 <span class="tile-unit"></span></div>
@@ -578,18 +613,7 @@
         
       </div>
       
-      <div class="market-tile primary">
-        <div class="tile-name">ドル円</div>
-        
-          <div class="tile-price">161.78 <span class="tile-unit">円</span></div>
-          <div class="tile-change down">
-            -0.36&nbsp;&nbsp;-0.23%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">米10年債利回り</div>
         
           <div class="tile-price">4.979 <span class="tile-unit">%</span></div>
@@ -603,9 +627,9 @@
       <div class="market-tile ">
         <div class="tile-name">WTI原油</div>
         
-          <div class="tile-price">81.05 <span class="tile-unit">USD</span></div>
+          <div class="tile-price">81.25 <span class="tile-unit">USD</span></div>
           <div class="tile-change down">
-            -0.46&nbsp;&nbsp;-0.56%
+            -0.26&nbsp;&nbsp;-0.32%
           </div>
         
         
@@ -614,35 +638,11 @@
       <div class="market-tile ">
         <div class="tile-name">金</div>
         
-          <div class="tile-price">3675.10 <span class="tile-unit">USD</span></div>
+          <div class="tile-price">3677.90 <span class="tile-unit">USD</span></div>
           <div class="tile-change down">
-            -59.50&nbsp;&nbsp;-1.59%
+            -56.70&nbsp;&nbsp;-1.52%
           </div>
         
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">日経225</div>
-        
-          <div class="tile-price">59,765.96 <span class="tile-unit">pt</span></div>
-          <div class="tile-change flat">
-            +0.00&nbsp;&nbsp;+0.00%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">TOPIX (1306連動ETF)</div>
-        
-          <div class="tile-price">404.3 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +3.60&nbsp;&nbsp;+0.90%
-          </div>
-        
-        
-          <div class="tile-note">TOPIX指数連動ETF</div>
         
       </div>
       
@@ -887,7 +887,7 @@
 
   <!-- News -->
   <section class="card news-section">
-    <div class="card-title">📰 最新ニュース (17件)</div>
+    <div class="card-title">📰 最新ニュース (15件)</div>
     
     
     
@@ -897,73 +897,27 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📈 マーケット全般 (10件)</div>
+          <div class="news-group-title">📈 マーケット全般 (8件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/ada79238b8c2a90a38e97c78ce13009e691a6c6e?source=rss" target="_blank" rel="noopener">中国車を締め出す米国！ トヨタ・ホンダに追い風のはずが…日本勢にも迫る「供給網見直し」の現実とは(Merkmal)</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/19 08:51</span>
-              </div>
-              
-              <div class="news-summary">米国の自動車市場で、中国メーカーの参入を大幅に制限する動きが進んでいる。米議会は2026年12月17日、中国などの外国勢力と関係する自動車や関連技術の輸入、製造、販売を原則禁止する「2026年コネクテ…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1794804" target="_blank" rel="noopener">米国株式市場は大幅続伸、主要企業の好決算を好感</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1794347" target="_blank" rel="noopener">世界の株式市場の91%が「売られ過ぎ」、米金融大手が買いシグナルを指摘</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/19 08:00</span>
+                <span>12/19 09:43</span>
               </div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1794755" target="_blank" rel="noopener">Diagonal Therapeutics、NasdaqにDIAGのティッカーでIPO申請</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1793843" target="_blank" rel="noopener">「サンタクロース・ラリー」到来か？ 米ナスダックが週間で5.5%高</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Investing.com日本</span>
-                <span>12/19 07:00</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1794750" target="_blank" rel="noopener">LifeMDの株価、ノボのGlemwayをプラットフォームに追加後に上昇</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/19 06:56</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1794697" target="_blank" rel="noopener">Anthropic株が急騰、Nasdaq-100採用前日に8.4%上昇</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/19 05:43</span>
-              </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1794695" target="_blank" rel="noopener">カナダ国債利回り上昇、週間ベースでも上昇へ――投資家が債券から株式へ資金移動</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>12/19 05:32</span>
+                <span>12/19 09:14</span>
               </div>
               
             </div>
@@ -1009,14 +963,40 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://zuuonline.com/archives/304134" target="_blank" rel="noopener">アルマーニが株式15％をロレアル、エシロール・ルックスオティカ、一族に売却　「独立性の維持」と「ライセンスの長期化」を両立する資本再編</a>
+                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html" target="_blank" rel="noopener">米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む</a>
               </div>
               <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/18 12:02</span>
+                <span class="news-source">NHK経済</span>
+                <span>08/07 23:53</span>
               </div>
               
-              <div class="news-summary">ジョルジオ・アルマーニ財団（Fondazione Giorgio Armani）は12月16日、ジョルジオ・アルマーニ（Giorgio Armani S.p.A.）の株式15％を売却することを正式発表…</div>
+              <div class="news-summary">円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html" target="_blank" rel="noopener">東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">NHK経済</span>
+                <span>08/07 22:19</span>
+              </div>
+              
+              <div class="news-summary">株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html" target="_blank" rel="noopener">NY外国為替市場 円高ドル安が進む 米雇用統計発表受け</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">NHK経済</span>
+                <span>08/07 22:14</span>
+              </div>
+              
+              <div class="news-summary">7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい…</div>
               
             </div>
             
@@ -1027,32 +1007,17 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">🌐 マクロ・金利 (4件)</div>
+          <div class="news-group-title">🌐 マクロ・金利 (3件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/9f0d2dda66b23318188ce4076f31202c370abc93?source=rss" target="_blank" rel="noopener">地元の銀行に「500万円」を預けています。地方銀行がお金を集めるのに苦労しているそうですが、今後「預金金利」が上がる可能性はあるのでしょうか？(ファイナンシャルフィールド)</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1794923" target="_blank" rel="noopener">国内外の注目経済指標：米景気の底堅さと日米インフレ動向を見極めへ</a>
               </div>
               <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/19 08:50</span>
+                <span class="news-source">Investing.com日本</span>
+                <span>12/19 14:30</span>
               </div>
-              
-              <div class="news-summary">地方銀行がお金を貸すための資金確保を急いでいます。企業などからの借り入れ需要が高まる一方で、預金が伸び悩んでいるためです。銀行がお金を集める必要性が高まれば、私たちがお金を預ける際の金利にも変化が生じ…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/7466983c248fc1a6b3080f48c9859d795ea59c90?source=rss" target="_blank" rel="noopener">ゆうちょ銀行の通常貯金の金利が「0.5％」に上昇！ しかし、個人向け国債には「2％超」の商品もあるそうです。同じ300万円なら、どれほど利息に差が出るのでしょうか？(ファイナンシャルフィールド)</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/19 08:40</span>
-              </div>
-              
-              <div class="news-summary">銀行の金利上昇を受け、貯金の利息が以前より増えたと感じる人もいるでしょう。ゆうちょ銀行の通常貯金は2026年11月に年0.5％となりました。一方、個人向け国債には年2％を超える商品があります。年率だけ…</div>
               
             </div>
             
@@ -1112,19 +1077,28 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📌 その他 (2件)</div>
+          <div class="news-group-title">📌 その他 (3件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/5b1556034b7a2d032c439aedfb54b2f36725d748?source=rss" target="_blank" rel="noopener">お金が勝手に増える人が絶対にやらないこと、ワースト2は「チマチマ節約」、ではワースト1は？(ダイヤモンド・オンライン)</a>
+                <a href="https://jp.investing.com/news/stock-market-news/article-1789182" target="_blank" rel="noopener">半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄</a>
               </div>
               <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>12/19 08:30</span>
+                <span class="news-source">Investing.com日本</span>
+                <span>12/19 09:59</span>
               </div>
               
-              <div class="news-summary">20年前、当時ほとんど知られていなかったインデックス投資（今でいうオルカン）をいち早く紹介し、ブームにした勝間和代。当時、その教えに従って投資を続けた読者の中には、約20年間で資産が数百万円、数千万円…</div>
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-1788060" target="_blank" rel="noopener">米投資大手が選ぶ2027年の「最有望ソフトウェア株」、51%の上昇余地</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>12/19 09:58</span>
+              </div>
               
             </div>
             
@@ -1151,20 +1125,20 @@
 </main>
 
 <!-- Hidden clipboard data -->
-<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-19 08:56）の投資ブリーフィング情報です。
+<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2026-12-19 17:09）の投資ブリーフィング情報です。
 
-【時間帯】朝（米国市場結果・ADR・先物・夜間ニュース）
+【時間帯】夕（日本大引け総括・主要決算・米国市場プレビュー）
 
 【マーケットデータ】
+- 日経225: 60,482.35 pt (+1.20%)
+- TOPIX (1306連動ETF): 404.3 円 (+0.90%)
+- ドル円: 161.50 円 (-0.40%)
 - S&P 500: 7,301.33 (+1.46%)
 - NASDAQ: 24,888.18 (+1.92%)
 - ダウ: 49,574.63 (+1.23%)
-- ドル円: 161.78 円 (-0.23%)
 - 米10年債利回り: 4.979 % (+0.16%)
-- WTI原油: 81.05 USD (-0.56%)
-- 金: 3675.10 USD (-1.59%)
-- 日経225: 59,765.96 pt (+0.00%)
-- TOPIX (1306連動ETF): 404.3 円 (+0.90%)
+- WTI原油: 81.25 USD (-0.32%)
+- 金: 3677.90 USD (-1.52%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
@@ -1190,33 +1164,29 @@
   -0.27pt  UnitedHealth Group(UNH)  -0.54%  wt:0.70%  [Health Care]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 中国車を締め出す米国！ トヨタ・ホンダに追い風のはずが…日本勢にも迫る「供給網見直し」の現実とは(Merkmal) (12/19 08:51)
-  概要: 米国の自動車市場で、中国メーカーの参入を大幅に制限する動きが進んでいる。米議会は2026年12月17日、中国などの外国勢力と関係する自動車や関連技術の輸入、製造、販売を原則禁止する「2026年コネクテ
-- [Investing.com日本] 米国株式市場は大幅続伸、主要企業の好決算を好感 (12/19 08:00)
-- [Investing.com日本] Diagonal Therapeutics、NasdaqにDIAGのティッカーでIPO申請 (12/19 07:00)
-- [Investing.com日本] LifeMDの株価、ノボのGlemwayをプラットフォームに追加後に上昇 (12/19 06:56)
-- [Investing.com日本] Anthropic株が急騰、Nasdaq-100採用前日に8.4%上昇 (12/19 05:43)
-- [Investing.com日本] カナダ国債利回り上昇、週間ベースでも上昇へ――投資家が債券から株式へ資金移動 (12/19 05:32)
+- [Investing.com日本] 世界の株式市場の91%が「売られ過ぎ」、米金融大手が買いシグナルを指摘 (12/19 09:43)
+- [Investing.com日本] 「サンタクロース・ラリー」到来か？ 米ナスダックが週間で5.5%高 (12/19 09:14)
 - [ZUU online] 日々是相場［夕刊］――  2026年12月18日（金） (12/18 19:30)
   概要: 日経平均 60,482.35円 △716.39円 為替 １ドル＝160.912円 売買高（東証プライム、以下同） 35億3,398万株 売買代金 10兆0340億60百万円 値上り銘柄数 971銘柄 
 - [ZUU online] 能登で仮設トイレ延べ150基以上を無償提供。インプルーブエナジー・尾張社長が「ギブから始める」経営で防災市場に挑む理由 (12/18 14:00)
   概要: 災害の現場や工事現場、イベント会場で欠かせない仮設トイレは、快適さへの投資が後回しにされがちな分野だ。そこへ「臭わない感染予防型」という新しい価値を持ち込んだのが、インプルーブエナジー株式会社である。
 - [ZUU online] 1年で1143個のIT資格を取得する社員たち　ボールド・澤田代表が築いた「人が自ら学ぶ」仕組み (12/18 14:00)
   概要: ITエンジニアを顧客企業の現場に送り出す事業は、社員が自社ではなく客先で働くため、会社への帰属意識が育ちにくいと言われてきた。 株式会社ボールドの代表取締役・澤田敏氏は、1998年に個人で事業を始めた
-- [ZUU online] アルマーニが株式15％をロレアル、エシロール・ルックスオティカ、一族に売却　「独立性の維持」と「ライセンスの長期化」を両立する資本再編 (12/18 12:02)
-  概要: ジョルジオ・アルマーニ財団（Fondazione Giorgio Armani）は12月16日、ジョルジオ・アルマーニ（Giorgio Armani S.p.A.）の株式15％を売却することを正式発表
-- [Yahoo!ファイナンス] 地元の銀行に「500万円」を預けています。地方銀行がお金を集めるのに苦労しているそうですが、今後「預金金利」が上がる可能性はあるのでしょうか？(ファイナンシャルフィールド) (12/19 08:50)
-  概要: 地方銀行がお金を貸すための資金確保を急いでいます。企業などからの借り入れ需要が高まる一方で、預金が伸び悩んでいるためです。銀行がお金を集める必要性が高まれば、私たちがお金を預ける際の金利にも変化が生じ
-- [Yahoo!ファイナンス] ゆうちょ銀行の通常貯金の金利が「0.5％」に上昇！ しかし、個人向け国債には「2％超」の商品もあるそうです。同じ300万円なら、どれほど利息に差が出るのでしょうか？(ファイナンシャルフィールド) (12/19 08:40)
-  概要: 銀行の金利上昇を受け、貯金の利息が以前より増えたと感じる人もいるでしょう。ゆうちょ銀行の通常貯金は2026年11月に年0.5％となりました。一方、個人向け国債には年2％を超える商品があります。年率だけ
+- [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
+  概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
+- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
+  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
+- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
+  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
+- [Investing.com日本] 国内外の注目経済指標：米景気の底堅さと日米インフレ動向を見極めへ (12/19 14:30)
 - [ZUU online] アンダースロー：2027年は「強い経済成長」と「安定的な物価上昇」のデュアル・マンデート下での日銀が試される年に (12/18 13:00)
   概要: この記事は2026年12月18日に配信されたメールマガジン「アンダースロー：2027年は「強い経済成長」と「安定的な物価上昇」のデュアル・マンデート下での日銀が試される年に」を一部編集し、転載したもの
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Yahoo!ファイナンス] お金が勝手に増える人が絶対にやらないこと、ワースト2は「チマチマ節約」、ではワースト1は？(ダイヤモンド・オンライン) (12/19 08:30)
-  概要: 20年前、当時ほとんど知られていなかったインデックス投資（今でいうオルカン）をいち早く紹介し、ブームにした勝間和代。当時、その教えに従って投資を続けた読者の中には、約20年間で資産が数百万円、数千万円
+- [Investing.com日本] 半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄 (12/19 09:59)
+- [Investing.com日本] 米投資大手が選ぶ2027年の「最有望ソフトウェア株」、51%の上昇余地 (12/19 09:58)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1233,15 +1203,15 @@
 特に動きが大きかった指標について、その背景をニュースから推測して解説してください。
 
 【マーケットデータ】
+- 日経225: 60,482.35 pt (+1.20%)
+- TOPIX (1306連動ETF): 404.3 円 (+0.90%)
+- ドル円: 161.50 円 (-0.40%)
 - S&P 500: 7,301.33 (+1.46%)
 - NASDAQ: 24,888.18 (+1.92%)
 - ダウ: 49,574.63 (+1.23%)
-- ドル円: 161.78 円 (-0.23%)
 - 米10年債利回り: 4.979 % (+0.16%)
-- WTI原油: 81.05 USD (-0.56%)
-- 金: 3675.10 USD (-1.59%)
-- 日経225: 59,765.96 pt (+0.00%)
-- TOPIX (1306連動ETF): 404.3 円 (+0.90%)
+- WTI原油: 81.25 USD (-0.32%)
+- 金: 3677.90 USD (-1.52%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
@@ -1267,33 +1237,29 @@
   -0.27pt  UnitedHealth Group(UNH)  -0.54%  wt:0.70%  [Health Care]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 中国車を締め出す米国！ トヨタ・ホンダに追い風のはずが…日本勢にも迫る「供給網見直し」の現実とは(Merkmal) (12/19 08:51)
-  概要: 米国の自動車市場で、中国メーカーの参入を大幅に制限する動きが進んでいる。米議会は2026年12月17日、中国などの外国勢力と関係する自動車や関連技術の輸入、製造、販売を原則禁止する「2026年コネクテ
-- [Investing.com日本] 米国株式市場は大幅続伸、主要企業の好決算を好感 (12/19 08:00)
-- [Investing.com日本] Diagonal Therapeutics、NasdaqにDIAGのティッカーでIPO申請 (12/19 07:00)
-- [Investing.com日本] LifeMDの株価、ノボのGlemwayをプラットフォームに追加後に上昇 (12/19 06:56)
-- [Investing.com日本] Anthropic株が急騰、Nasdaq-100採用前日に8.4%上昇 (12/19 05:43)
-- [Investing.com日本] カナダ国債利回り上昇、週間ベースでも上昇へ――投資家が債券から株式へ資金移動 (12/19 05:32)
+- [Investing.com日本] 世界の株式市場の91%が「売られ過ぎ」、米金融大手が買いシグナルを指摘 (12/19 09:43)
+- [Investing.com日本] 「サンタクロース・ラリー」到来か？ 米ナスダックが週間で5.5%高 (12/19 09:14)
 - [ZUU online] 日々是相場［夕刊］――  2026年12月18日（金） (12/18 19:30)
   概要: 日経平均 60,482.35円 △716.39円 為替 １ドル＝160.912円 売買高（東証プライム、以下同） 35億3,398万株 売買代金 10兆0340億60百万円 値上り銘柄数 971銘柄 
 - [ZUU online] 能登で仮設トイレ延べ150基以上を無償提供。インプルーブエナジー・尾張社長が「ギブから始める」経営で防災市場に挑む理由 (12/18 14:00)
   概要: 災害の現場や工事現場、イベント会場で欠かせない仮設トイレは、快適さへの投資が後回しにされがちな分野だ。そこへ「臭わない感染予防型」という新しい価値を持ち込んだのが、インプルーブエナジー株式会社である。
 - [ZUU online] 1年で1143個のIT資格を取得する社員たち　ボールド・澤田代表が築いた「人が自ら学ぶ」仕組み (12/18 14:00)
   概要: ITエンジニアを顧客企業の現場に送り出す事業は、社員が自社ではなく客先で働くため、会社への帰属意識が育ちにくいと言われてきた。 株式会社ボールドの代表取締役・澤田敏氏は、1998年に個人で事業を始めた
-- [ZUU online] アルマーニが株式15％をロレアル、エシロール・ルックスオティカ、一族に売却　「独立性の維持」と「ライセンスの長期化」を両立する資本再編 (12/18 12:02)
-  概要: ジョルジオ・アルマーニ財団（Fondazione Giorgio Armani）は12月16日、ジョルジオ・アルマーニ（Giorgio Armani S.p.A.）の株式15％を売却することを正式発表
-- [Yahoo!ファイナンス] 地元の銀行に「500万円」を預けています。地方銀行がお金を集めるのに苦労しているそうですが、今後「預金金利」が上がる可能性はあるのでしょうか？(ファイナンシャルフィールド) (12/19 08:50)
-  概要: 地方銀行がお金を貸すための資金確保を急いでいます。企業などからの借り入れ需要が高まる一方で、預金が伸び悩んでいるためです。銀行がお金を集める必要性が高まれば、私たちがお金を預ける際の金利にも変化が生じ
-- [Yahoo!ファイナンス] ゆうちょ銀行の通常貯金の金利が「0.5％」に上昇！ しかし、個人向け国債には「2％超」の商品もあるそうです。同じ300万円なら、どれほど利息に差が出るのでしょうか？(ファイナンシャルフィールド) (12/19 08:40)
-  概要: 銀行の金利上昇を受け、貯金の利息が以前より増えたと感じる人もいるでしょう。ゆうちょ銀行の通常貯金は2026年11月に年0.5％となりました。一方、個人向け国債には年2％を超える商品があります。年率だけ
+- [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
+  概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
+- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
+  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
+- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
+  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
+- [Investing.com日本] 国内外の注目経済指標：米景気の底堅さと日米インフレ動向を見極めへ (12/19 14:30)
 - [ZUU online] アンダースロー：2027年は「強い経済成長」と「安定的な物価上昇」のデュアル・マンデート下での日銀が試される年に (12/18 13:00)
   概要: この記事は2026年12月18日に配信されたメールマガジン「アンダースロー：2027年は「強い経済成長」と「安定的な物価上昇」のデュアル・マンデート下での日銀が試される年に」を一部編集し、転載したもの
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Yahoo!ファイナンス] お金が勝手に増える人が絶対にやらないこと、ワースト2は「チマチマ節約」、ではワースト1は？(ダイヤモンド・オンライン) (12/19 08:30)
-  概要: 20年前、当時ほとんど知られていなかったインデックス投資（今でいうオルカン）をいち早く紹介し、ブームにした勝間和代。当時、その教えに従って投資を続けた読者の中には、約20年間で資産が数百万円、数千万円
+- [Investing.com日本] 半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄 (12/19 09:59)
+- [Investing.com日本] 米投資大手が選ぶ2027年の「最有望ソフトウェア株」、51%の上昇余地 (12/19 09:58)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1304,15 +1270,15 @@
 <textarea id="clip-risk"     readonly style="position:absolute;left:-9999px;top:0">以下の情報から、投資判断において注視すべきリスクと注目点を抽出してください。
 
 【マーケットデータ】
+- 日経225: 60,482.35 pt (+1.20%)
+- TOPIX (1306連動ETF): 404.3 円 (+0.90%)
+- ドル円: 161.50 円 (-0.40%)
 - S&P 500: 7,301.33 (+1.46%)
 - NASDAQ: 24,888.18 (+1.92%)
 - ダウ: 49,574.63 (+1.23%)
-- ドル円: 161.78 円 (-0.23%)
 - 米10年債利回り: 4.979 % (+0.16%)
-- WTI原油: 81.05 USD (-0.56%)
-- 金: 3675.10 USD (-1.59%)
-- 日経225: 59,765.96 pt (+0.00%)
-- TOPIX (1306連動ETF): 404.3 円 (+0.90%)
+- WTI原油: 81.25 USD (-0.32%)
+- 金: 3677.90 USD (-1.52%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
@@ -1338,33 +1304,29 @@
   -0.27pt  UnitedHealth Group(UNH)  -0.54%  wt:0.70%  [Health Care]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 中国車を締め出す米国！ トヨタ・ホンダに追い風のはずが…日本勢にも迫る「供給網見直し」の現実とは(Merkmal) (12/19 08:51)
-  概要: 米国の自動車市場で、中国メーカーの参入を大幅に制限する動きが進んでいる。米議会は2026年12月17日、中国などの外国勢力と関係する自動車や関連技術の輸入、製造、販売を原則禁止する「2026年コネクテ
-- [Investing.com日本] 米国株式市場は大幅続伸、主要企業の好決算を好感 (12/19 08:00)
-- [Investing.com日本] Diagonal Therapeutics、NasdaqにDIAGのティッカーでIPO申請 (12/19 07:00)
-- [Investing.com日本] LifeMDの株価、ノボのGlemwayをプラットフォームに追加後に上昇 (12/19 06:56)
-- [Investing.com日本] Anthropic株が急騰、Nasdaq-100採用前日に8.4%上昇 (12/19 05:43)
-- [Investing.com日本] カナダ国債利回り上昇、週間ベースでも上昇へ――投資家が債券から株式へ資金移動 (12/19 05:32)
+- [Investing.com日本] 世界の株式市場の91%が「売られ過ぎ」、米金融大手が買いシグナルを指摘 (12/19 09:43)
+- [Investing.com日本] 「サンタクロース・ラリー」到来か？ 米ナスダックが週間で5.5%高 (12/19 09:14)
 - [ZUU online] 日々是相場［夕刊］――  2026年12月18日（金） (12/18 19:30)
   概要: 日経平均 60,482.35円 △716.39円 為替 １ドル＝160.912円 売買高（東証プライム、以下同） 35億3,398万株 売買代金 10兆0340億60百万円 値上り銘柄数 971銘柄 
 - [ZUU online] 能登で仮設トイレ延べ150基以上を無償提供。インプルーブエナジー・尾張社長が「ギブから始める」経営で防災市場に挑む理由 (12/18 14:00)
   概要: 災害の現場や工事現場、イベント会場で欠かせない仮設トイレは、快適さへの投資が後回しにされがちな分野だ。そこへ「臭わない感染予防型」という新しい価値を持ち込んだのが、インプルーブエナジー株式会社である。
 - [ZUU online] 1年で1143個のIT資格を取得する社員たち　ボールド・澤田代表が築いた「人が自ら学ぶ」仕組み (12/18 14:00)
   概要: ITエンジニアを顧客企業の現場に送り出す事業は、社員が自社ではなく客先で働くため、会社への帰属意識が育ちにくいと言われてきた。 株式会社ボールドの代表取締役・澤田敏氏は、1998年に個人で事業を始めた
-- [ZUU online] アルマーニが株式15％をロレアル、エシロール・ルックスオティカ、一族に売却　「独立性の維持」と「ライセンスの長期化」を両立する資本再編 (12/18 12:02)
-  概要: ジョルジオ・アルマーニ財団（Fondazione Giorgio Armani）は12月16日、ジョルジオ・アルマーニ（Giorgio Armani S.p.A.）の株式15％を売却することを正式発表
-- [Yahoo!ファイナンス] 地元の銀行に「500万円」を預けています。地方銀行がお金を集めるのに苦労しているそうですが、今後「預金金利」が上がる可能性はあるのでしょうか？(ファイナンシャルフィールド) (12/19 08:50)
-  概要: 地方銀行がお金を貸すための資金確保を急いでいます。企業などからの借り入れ需要が高まる一方で、預金が伸び悩んでいるためです。銀行がお金を集める必要性が高まれば、私たちがお金を預ける際の金利にも変化が生じ
-- [Yahoo!ファイナンス] ゆうちょ銀行の通常貯金の金利が「0.5％」に上昇！ しかし、個人向け国債には「2％超」の商品もあるそうです。同じ300万円なら、どれほど利息に差が出るのでしょうか？(ファイナンシャルフィールド) (12/19 08:40)
-  概要: 銀行の金利上昇を受け、貯金の利息が以前より増えたと感じる人もいるでしょう。ゆうちょ銀行の通常貯金は2026年11月に年0.5％となりました。一方、個人向け国債には年2％を超える商品があります。年率だけ
+- [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
+  概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
+- [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
+  概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
+- [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
+  概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
+- [Investing.com日本] 国内外の注目経済指標：米景気の底堅さと日米インフレ動向を見極めへ (12/19 14:30)
 - [ZUU online] アンダースロー：2027年は「強い経済成長」と「安定的な物価上昇」のデュアル・マンデート下での日銀が試される年に (12/18 13:00)
   概要: この記事は2026年12月18日に配信されたメールマガジン「アンダースロー：2027年は「強い経済成長」と「安定的な物価上昇」のデュアル・マンデート下での日銀が試される年に」を一部編集し、転載したもの
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
-- [Yahoo!ファイナンス] お金が勝手に増える人が絶対にやらないこと、ワースト2は「チマチマ節約」、ではワースト1は？(ダイヤモンド・オンライン) (12/19 08:30)
-  概要: 20年前、当時ほとんど知られていなかったインデックス投資（今でいうオルカン）をいち早く紹介し、ブームにした勝間和代。当時、その教えに従って投資を続けた読者の中には、約20年間で資産が数百万円、数千万円
+- [Investing.com日本] 半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄 (12/19 09:59)
+- [Investing.com日本] 米投資大手が選ぶ2027年の「最有望ソフトウェア株」、51%の上昇余地 (12/19 09:58)
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
