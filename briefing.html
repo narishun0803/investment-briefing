@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="投資ブリーフィング" />
   <link rel="apple-touch-icon" href="icon.png" />
-  <title>投資情報ブリーフィング [朝]</title>
+  <title>投資情報ブリーフィング [夕]</title>
   <style>
     :root[data-theme="dark"] {
       --bg: #0f1117;
@@ -521,11 +521,11 @@
 <header>
   <div class="header-left">
     <h1>📊 投資情報ブリーフィング</h1>
-    <span class="slot-badge">朝</span>
-    <span class="slot-desc">米国市場結果・ADR・先物・夜間ニュース</span>
+    <span class="slot-badge">夕</span>
+    <span class="slot-desc">日本大引け総括・主要決算・米国市場プレビュー</span>
   </div>
   <div class="header-right">
-    <span class="updated">更新: 2027年01月01日 10:42 JST</span>
+    <span class="updated">更新: 2027年01月01日 18:56 JST</span>
     <div class="claude-btns">
       <button class="btn-claude" onclick="copyClip('clip-overview', this)" title="全体の動きをニュースと紐付けて解説依頼">📊 全体解説を依頼</button>
       <button class="btn-claude" onclick="copyClip('clip-deep', this)" title="特に動きが大きかった指標の深掘り依頼">🔍 個別の動きを深掘り</button>
@@ -544,6 +544,41 @@
   <section class="card market-section">
     <div class="card-title">📈 マーケットデータ</div>
     <div class="market-grid">
+      
+      <div class="market-tile primary">
+        <div class="tile-name">日経225</div>
+        
+          <div class="tile-price">61,060.46 <span class="tile-unit">pt</span></div>
+          <div class="tile-change up">
+            +304.65&nbsp;&nbsp;+0.50%
+          </div>
+        
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">TOPIX (1306連動ETF)</div>
+        
+          <div class="tile-price">419.3 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +1.80&nbsp;&nbsp;+0.43%
+          </div>
+        
+        
+          <div class="tile-note">TOPIX指数連動ETF</div>
+        
+      </div>
+      
+      <div class="market-tile primary">
+        <div class="tile-name">ドル円</div>
+        
+          <div class="tile-price">162.55 <span class="tile-unit">円</span></div>
+          <div class="tile-change up">
+            +0.12&nbsp;&nbsp;+0.08%
+          </div>
+        
+        
+      </div>
       
       <div class="market-tile primary">
         <div class="tile-name">S&P 500</div>
@@ -567,7 +602,7 @@
         
       </div>
       
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">ダウ</div>
         
           <div class="tile-price">49,520.78 <span class="tile-unit"></span></div>
@@ -578,18 +613,7 @@
         
       </div>
       
-      <div class="market-tile primary">
-        <div class="tile-name">ドル円</div>
-        
-          <div class="tile-price">162.43 <span class="tile-unit">円</span></div>
-          <div class="tile-change flat">
-            +0.00&nbsp;&nbsp;+0.00%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile primary">
+      <div class="market-tile ">
         <div class="tile-name">米10年債利回り</div>
         
           <div class="tile-price">5.200 <span class="tile-unit">%</span></div>
@@ -613,30 +637,6 @@
         
           <div class="tile-failed">取得失敗</div>
         
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">日経225</div>
-        
-          <div class="tile-price">61,060.46 <span class="tile-unit">pt</span></div>
-          <div class="tile-change up">
-            +304.65&nbsp;&nbsp;+0.50%
-          </div>
-        
-        
-      </div>
-      
-      <div class="market-tile ">
-        <div class="tile-name">TOPIX (1306連動ETF)</div>
-        
-          <div class="tile-price">419.3 <span class="tile-unit">円</span></div>
-          <div class="tile-change up">
-            +1.80&nbsp;&nbsp;+0.43%
-          </div>
-        
-        
-          <div class="tile-note">TOPIX指数連動ETF</div>
         
       </div>
       
@@ -777,12 +777,130 @@
 
         <div class="contrib-sub">
           <div class="contrib-sub-label up">▲ 上昇寄与 TOP5</div>
-          <p class="contrib-empty">データなし</p>
+          
+          <table class="contrib-table">
+            <thead><tr>
+              <th>銘柄</th><th>寄与(pt)</th><th>騰落</th><th>比率</th>
+            </tr></thead>
+            <tbody>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/TSLA:NASDAQ" target="_blank" rel="noopener">TSLA</a>
+                <span class="contrib-sector">Tesla, Inc.</span>
+              </td>
+              <td class="up">+1.54</td>
+              <td class="up">+0.63%</td>
+              <td style="color:var(--text2)">3.32%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/XOM:NYSE" target="_blank" rel="noopener">XOM</a>
+                <span class="contrib-sector">ExxonMobil</span>
+              </td>
+              <td class="up">+1.26</td>
+              <td class="up">+1.19%</td>
+              <td style="color:var(--text2)">1.45%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/CVX:NYSE" target="_blank" rel="noopener">CVX</a>
+                <span class="contrib-sector">Chevron Corporation</span>
+              </td>
+              <td class="up">+0.87</td>
+              <td class="up">+1.29%</td>
+              <td style="color:var(--text2)">0.92%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/UNH:NYSE" target="_blank" rel="noopener">UNH</a>
+                <span class="contrib-sector">UnitedHealth Group</span>
+              </td>
+              <td class="up">+0.09</td>
+              <td class="up">+0.17%</td>
+              <td style="color:var(--text2)">0.69%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/MRK:NYSE" target="_blank" rel="noopener">MRK</a>
+                <span class="contrib-sector">Merck & Co.</span>
+              </td>
+              <td class="up">+0.08</td>
+              <td class="up">+0.14%</td>
+              <td style="color:var(--text2)">0.74%</td>
+            </tr>
+            
+            </tbody>
+          </table>
+          
         </div>
 
         <div class="contrib-sub">
           <div class="contrib-sub-label down">▼ 下落寄与 TOP5</div>
-          <p class="contrib-empty">データなし</p>
+          
+          <table class="contrib-table">
+            <thead><tr>
+              <th>銘柄</th><th>寄与(pt)</th><th>騰落</th><th>比率</th>
+            </tr></thead>
+            <tbody>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/NVDA:NASDAQ" target="_blank" rel="noopener">NVDA</a>
+                <span class="contrib-sector">Nvidia</span>
+              </td>
+              <td class="down">-7.18</td>
+              <td class="down">-1.33%</td>
+              <td style="color:var(--text2)">7.35%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/AAPL:NASDAQ" target="_blank" rel="noopener">AAPL</a>
+                <span class="contrib-sector">Apple Inc.</span>
+              </td>
+              <td class="down">-6.23</td>
+              <td class="down">-0.78%</td>
+              <td style="color:var(--text2)">10.91%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/MSFT:NASDAQ" target="_blank" rel="noopener">MSFT</a>
+                <span class="contrib-sector">Microsoft</span>
+              </td>
+              <td class="down">-5.78</td>
+              <td class="down">-1.05%</td>
+              <td style="color:var(--text2)">7.50%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/AVGO:NASDAQ" target="_blank" rel="noopener">AVGO</a>
+                <span class="contrib-sector">Broadcom</span>
+              </td>
+              <td class="down">-5.30</td>
+              <td class="down">-1.74%</td>
+              <td style="color:var(--text2)">4.16%</td>
+            </tr>
+            
+            <tr>
+              <td>
+                <a class="contrib-name" href="https://www.google.com/finance/quote/MU:NASDAQ" target="_blank" rel="noopener">MU</a>
+                <span class="contrib-sector">Micron Technology</span>
+              </td>
+              <td class="down">-3.36</td>
+              <td class="down">-2.61%</td>
+              <td style="color:var(--text2)">1.76%</td>
+            </tr>
+            
+            </tbody>
+          </table>
+          
         </div>
       </div>
 
@@ -801,32 +919,58 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📈 マーケット全般 (9件)</div>
+          <div class="news-group-title">📈 マーケット全般 (10件)</div>
           <div class="news-list">
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/4a2d4a73d5134531db96884c044fa141924eda01?source=rss" target="_blank" rel="noopener">「お年玉は小学生以下1人5000円、中高生1万円」と決めていたのに、おい・めいが増えて「合計4万5000円」の出費に…！ 親戚間で金額のズレや不満が出ない相場と、無理のない決め方とは？(ファイナンシャルフィールド)</a>
+                <a href="https://news.yahoo.co.jp/articles/c99bfa995666b4ffeae3bfa4917764981d424369?source=rss" target="_blank" rel="noopener">大納会に年初来高値を更新【NTTの株主優待】100株を2年持つと1500ポイント、5年で3000ポイント。3月29日までに買うともらえるのはいつか(LIMO)</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Yahoo!ファイナンス</span>
-                <span>01/01 10:20</span>
+                <span>01/01 18:19</span>
               </div>
               
-              <div class="news-summary">「お年玉は小学生以下1人5000円、中高生1万円」と決めていても、おい・めいが増えるにつれて、年始の出費は大きくなります。合計4万5000円ともなれば、家計への負担を感じる人もいるでしょう。▼子ども名…</div>
+              <div class="news-summary">大納会に年初来高値を更新したNTT＜9432＞。12月30日の終値は187.5円でした。◆【画像】NTTの株価チャートを見る！12月30日の終値で計算すると1万8750円で100株の株主になれます（手…</div>
               
             </div>
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/f8d1528bfdd54088886f3e369a4b6ebd09b7522b?source=rss" target="_blank" rel="noopener">テスタ氏、2026年に最も多く取引したキオクシアが下落中もSNSで話題になり続け「これはめちゃくちゃ危険だなと」…投稿から読んだ需給の変化(みんかぶマガジン)</a>
+                <a href="https://news.yahoo.co.jp/articles/812fb7d707dd7afcbd08dd0f37e38db432f63a89?source=rss" target="_blank" rel="noopener">新築を100とすると中古は「60〜70」の感覚…5000万円で自宅を買った20代会社員が、今マンションを買うなら中古を選ぶ理由(みんかぶマガジン)</a>
               </div>
               <div class="news-meta">
                 <span class="news-source">Yahoo!ファイナンス</span>
-                <span>01/01 10:10</span>
+                <span>01/01 18:10</span>
               </div>
               
-              <div class="news-summary">AI・半導体関連株に資金が集中した2026年。大型株が急騰を続ける一方、相場の転換後には１日で１割近く下落する銘柄もあった。キオクシアはテスタ氏にとっても、2026年に最も多く取引した銘柄だったという…</div>
+              <div class="news-summary">マンション価格の上昇が続き、希望する物件になかなか手が届かなかった会社員にとって、2026年後半の市場の変化は購入を考えるきっかけにもなりそうだ。社会人2年目で浅草橋に約5000万円のマンションを購入…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://news.yahoo.co.jp/articles/ff2b655589aab67e2fb4a0e0955fd168a91adb58?source=rss" target="_blank" rel="noopener">パッケージとダウンロードの販売比率は2026年、業界全体で概ね半々に…ゲーム株で資産を築いた投資家が語る「売り切り型」からの変化(みんかぶマガジン)</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>01/01 18:10</span>
+              </div>
+              
+              <div class="news-summary">本稿で紹介している個別銘柄：任天堂（7974）、キオクシアホールディングス（285A） ゲーム株投資で成功を収めたゆず氏は、今こそゲーム株が面白いと言う。変化の最中にあるゲーム業界について、その変化の…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://zuuonline.com/archives/304218" target="_blank" rel="noopener">半導体の受託製造、新興国のシェアは9割超｜新興国に投資する理由が変わった背景</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">ZUU online</span>
+                <span>01/01 16:00</span>
+              </div>
+              
+              <div class="news-summary">［PR］インベスコ・アセット・マネジメント株式会社 この記事の結論 半導体の受託製造（ファウンドリ）の世界シェア（売上高ベース）は、新興国の企業が9割超を占めています（TrendForceによる202…</div>
               
             </div>
             
@@ -843,12 +987,14 @@
             
             <div class="news-item">
               <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1801476" target="_blank" rel="noopener">Datadogの株価が本日下落した理由</a>
+                <a href="https://zuuonline.com/archives/304256" target="_blank" rel="noopener">「顧客を牛のように搾り取る」ケリングCEOの発言が流出　「グッチ」再建に社内外から不信感、株価は年初来50％超安</a>
               </div>
               <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>01/01 04:19</span>
+                <span class="news-source">ZUU online</span>
+                <span>12/31 12:02</span>
               </div>
+              
+              <div class="news-summary">ケリングの株価が12月30日のパリ市場で下落している。ルカ・デ・メオ（Luca de Meo）CEOが傘下ブランド「グッチ（GUCCI）」の社内会議で、年間数万ユーロを費やす上位顧客を「正気ではない人…</div>
               
             </div>
             
@@ -862,19 +1008,6 @@
               </div>
               
               <div class="news-summary">2026年11月、株式会社ミスミグループ本社が、大型イベント「MISUMIX（ミスミックス）」を東京・日本橋で開催し、2027年に提供開始予定の新たなサービス「MISUMI MiMA（MISUMI M…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/304254" target="_blank" rel="noopener">日々是相場［夕刊］――  2026年12月30日（水）</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/30 19:30</span>
-              </div>
-              
-              <div class="news-summary">日経平均 61,060.46円 △304.65円 為替 １ドル＝162.476円 売買高（東証プライム、以下同） 21億2,626万株 売買代金 6兆0130億26百万円 値上り銘柄数 749銘柄 値…</div>
               
             </div>
             
@@ -924,32 +1057,8 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">🌐 マクロ・金利 (5件)</div>
+          <div class="news-group-title">🌐 マクロ・金利 (2件)</div>
           <div class="news-list">
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://news.yahoo.co.jp/articles/0050cb7171ac66241e41c432d1cedac1331268de?source=rss" target="_blank" rel="noopener">速すぎて規制を生んだ軽自動車も世界最速F40も同期！　ちょうど40年前の1987年に誕生した熱き名車8選(WEB CARTOP)</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Yahoo!ファイナンス</span>
-                <span>01/01 10:10</span>
-              </div>
-              
-              <div class="news-summary">2027年の幕開けとともに、1987年（昭和62年）にデビューしたクルマたちが誕生40周年を迎えます。バブル景気へと向かう日本経済の熱気と技術の進化が噛み合い、国産大衆車から高級セダン、さらには世界最…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://jp.investing.com/news/stock-market-news/article-1801565" target="_blank" rel="noopener">カナダ国債利回りが急上昇、2年債は2026年に70bp超の上昇</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">Investing.com日本</span>
-                <span>01/01 07:29</span>
-              </div>
-              
-            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -961,19 +1070,6 @@
               </div>
               
               <div class="news-summary">この記事は2026年12月18日に「きんざいOnline：週刊金融財政事情」で公開された「人為的な小康状態のドル円、政策の手詰まりで円売りリスクも」を一部編集し、転載したものです。 2026年初来の対…</div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/304209" target="_blank" rel="noopener">インフレ時代になぜ不動産投資が向いているのか？ モノとお金の価値をわかりやすく解説</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/30 18:02</span>
-              </div>
-              
-              <div class="news-summary">Aさん　メーカー勤務　課長職 スーパーの商品やランチの値段などにインフレを実感。社会人4〜5年目からNISAを継続するも、ニュースなどで見聞きする「老後2,000万円問題」「インフレ」「物価高」などに…</div>
               
             </div>
             
@@ -1020,8 +1116,43 @@
         
         
         <div class="news-group">
-          <div class="news-group-title">📌 その他 (3件)</div>
+          <div class="news-group-title">📌 その他 (5件)</div>
           <div class="news-list">
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://news.yahoo.co.jp/articles/31f8811bd221220fd82091514d94680b06f5ce38?source=rss" target="_blank" rel="noopener">資産1,000万円から3,000万円は7年以上、1億円から2億円は4年…インデックス投資を約25年続ける会社員が振り返る、含み損の停滞期(みんかぶマガジン)</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Yahoo!ファイナンス</span>
+                <span>01/01 18:10</span>
+              </div>
+              
+              <div class="news-summary">資産1,000万円から3,000万円になるまでに7年以上。それが、1億円から2億円への到達には、わずか4年しかかからなかった。約25年間、インデックス投資を続けてきた会社員投資家・水瀬ケンイチ氏の資産…</div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-93CH-1801633" target="_blank" rel="noopener">TotalEnergiesがAdani Greenとの合弁事業に1億6600万ドルを追加投資</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>01/01 18:04</span>
+              </div>
+              
+            </div>
+            
+            <div class="news-item">
+              <div class="news-title">
+                <a href="https://jp.investing.com/news/stock-market-news/article-1789182" target="_blank" rel="noopener">半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄</a>
+              </div>
+              <div class="news-meta">
+                <span class="news-source">Investing.com日本</span>
+                <span>01/01 16:48</span>
+              </div>
+              
+            </div>
             
             <div class="news-item">
               <div class="news-title">
@@ -1031,19 +1162,6 @@
                 <span class="news-source">Investing.com日本</span>
                 <span>01/01 10:23</span>
               </div>
-              
-            </div>
-            
-            <div class="news-item">
-              <div class="news-title">
-                <a href="https://zuuonline.com/archives/304238" target="_blank" rel="noopener">【11月アクティビストサマリー】米ダルトン、文化シヤッター株を伊藤忠に274億円で売却｜旧村上系は名鉄系REITに触手</a>
-              </div>
-              <div class="news-meta">
-                <span class="news-source">ZUU online</span>
-                <span>12/30 17:32</span>
-              </div>
-              
-              <div class="news-summary">11月中、アクティビスト（物言う株主）関連で最も注目を集めた銘柄の一つが文化シヤッターだ。米投資ファンドのダルトン・インベストメンツとの3年にわたる攻防が収束。ダルトンが保有する文化シヤッター株のすべ…</div>
               
             </div>
             
@@ -1070,20 +1188,20 @@
 </main>
 
 <!-- Hidden clipboard data -->
-<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2027-01-01 10:42）の投資ブリーフィング情報です。
+<textarea id="clip-overview" readonly style="position:absolute;left:-9999px;top:0">以下は本日（2027-01-01 18:56）の投資ブリーフィング情報です。
 
-【時間帯】朝（米国市場結果・ADR・先物・夜間ニュース）
+【時間帯】夕（日本大引け総括・主要決算・米国市場プレビュー）
 
 【マーケットデータ】
+- 日経225: 61,060.46 pt (+0.50%)
+- TOPIX (1306連動ETF): 419.3 円 (+0.43%)
+- ドル円: 162.55 円 (+0.08%)
 - S&P 500: 7,265.61 (-0.90%)
 - NASDAQ: 24,493.17 (-0.96%)
 - ダウ: 49,520.78 (-0.88%)
-- ドル円: 162.43 円 (+0.00%)
 - 米10年債利回り: 5.200 % (+2.85%)
 - WTI原油: 取得失敗
 - 金: 取得失敗
-- 日経225: 61,060.46 pt (+0.50%)
-- TOPIX (1306連動ETF): 419.3 円 (+0.43%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
@@ -1099,39 +1217,49 @@
   -1.43円  キーエンス(6861)  -0.26%  [電機]
   -1.18円  村田製作所(6981)  -0.62%  [電機]
 ▼ S&P500 (上昇寄与TOP5)
+  ++1.54pt  Tesla, Inc.(TSLA)  +0.63%  wt:3.32%  [Consumer Discretionary]
+  ++1.26pt  ExxonMobil(XOM)  +1.19%  wt:1.45%  [Energy]
+  ++0.87pt  Chevron Corporation(CVX)  +1.29%  wt:0.92%  [Energy]
+  ++0.09pt  UnitedHealth Group(UNH)  +0.17%  wt:0.69%  [Health Care]
+  ++0.08pt  Merck & Co.(MRK)  +0.14%  wt:0.74%  [Health Care]
 ▼ S&P500 (下落寄与TOP5)
+  -7.18pt  Nvidia(NVDA)  -1.33%  wt:7.35%  [Information Technology]
+  -6.23pt  Apple Inc.(AAPL)  -0.78%  wt:10.91%  [Information Technology]
+  -5.78pt  Microsoft(MSFT)  -1.05%  wt:7.50%  [Information Technology]
+  -5.30pt  Broadcom(AVGO)  -1.74%  wt:4.16%  [Information Technology]
+  -3.36pt  Micron Technology(MU)  -2.61%  wt:1.76%  [Information Technology]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 「お年玉は小学生以下1人5000円、中高生1万円」と決めていたのに、おい・めいが増えて「合計4万5000円」の出費に…！ 親戚間で金額のズレや不満が出ない相場と、無理のない決め方とは？(ファイナンシャルフィールド) (01/01 10:20)
-  概要: 「お年玉は小学生以下1人5000円、中高生1万円」と決めていても、おい・めいが増えるにつれて、年始の出費は大きくなります。合計4万5000円ともなれば、家計への負担を感じる人もいるでしょう。▼子ども名
-- [Yahoo!ファイナンス] テスタ氏、2026年に最も多く取引したキオクシアが下落中もSNSで話題になり続け「これはめちゃくちゃ危険だなと」…投稿から読んだ需給の変化(みんかぶマガジン) (01/01 10:10)
-  概要: AI・半導体関連株に資金が集中した2026年。大型株が急騰を続ける一方、相場の転換後には１日で１割近く下落する銘柄もあった。キオクシアはテスタ氏にとっても、2026年に最も多く取引した銘柄だったという
+- [Yahoo!ファイナンス] 大納会に年初来高値を更新【NTTの株主優待】100株を2年持つと1500ポイント、5年で3000ポイント。3月29日までに買うともらえるのはいつか(LIMO) (01/01 18:19)
+  概要: 大納会に年初来高値を更新したNTT＜9432＞。12月30日の終値は187.5円でした。◆【画像】NTTの株価チャートを見る！12月30日の終値で計算すると1万8750円で100株の株主になれます（手
+- [Yahoo!ファイナンス] 新築を100とすると中古は「60〜70」の感覚…5000万円で自宅を買った20代会社員が、今マンションを買うなら中古を選ぶ理由(みんかぶマガジン) (01/01 18:10)
+  概要: マンション価格の上昇が続き、希望する物件になかなか手が届かなかった会社員にとって、2026年後半の市場の変化は購入を考えるきっかけにもなりそうだ。社会人2年目で浅草橋に約5000万円のマンションを購入
+- [Yahoo!ファイナンス] パッケージとダウンロードの販売比率は2026年、業界全体で概ね半々に…ゲーム株で資産を築いた投資家が語る「売り切り型」からの変化(みんかぶマガジン) (01/01 18:10)
+  概要: 本稿で紹介している個別銘柄：任天堂（7974）、キオクシアホールディングス（285A） ゲーム株投資で成功を収めたゆず氏は、今こそゲーム株が面白いと言う。変化の最中にあるゲーム業界について、その変化の
+- [ZUU online] 半導体の受託製造、新興国のシェアは9割超｜新興国に投資する理由が変わった背景 (01/01 16:00)
+  概要: ［PR］インベスコ・アセット・マネジメント株式会社 この記事の結論 半導体の受託製造（ファウンドリ）の世界シェア（売上高ベース）は、新興国の企業が9割超を占めています（TrendForceによる202
 - [Investing.com日本] 2027年のS&P 500は14%上昇へ、米シティが「波乱含みの1年」を予測 (01/01 08:26)
-- [Investing.com日本] Datadogの株価が本日下落した理由 (01/01 04:19)
+- [ZUU online] 「顧客を牛のように搾り取る」ケリングCEOの発言が流出　「グッチ」再建に社内外から不信感、株価は年初来50％超安 (12/31 12:02)
+  概要: ケリングの株価が12月30日のパリ市場で下落している。ルカ・デ・メオ（Luca de Meo）CEOが傘下ブランド「グッチ（GUCCI）」の社内会議で、年間数万ユーロを費やす上位顧客を「正気ではない人
 - [ZUU online] 【イベントレポート】ミスミグループの大型イベント「MISUMIX」を取材　新サービス「MISUMI MiMA」で目指す未来のものづくりとは (12/31 10:00)
   概要: 2026年11月、株式会社ミスミグループ本社が、大型イベント「MISUMIX（ミスミックス）」を東京・日本橋で開催し、2027年に提供開始予定の新たなサービス「MISUMI MiMA（MISUMI M
-- [ZUU online] 日々是相場［夕刊］――  2026年12月30日（水） (12/30 19:30)
-  概要: 日経平均 61,060.46円 △304.65円 為替 １ドル＝162.476円 売買高（東証プライム、以下同） 21億2,626万株 売買代金 6兆0130億26百万円 値上り銘柄数 749銘柄 値
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
   概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Yahoo!ファイナンス] 速すぎて規制を生んだ軽自動車も世界最速F40も同期！　ちょうど40年前の1987年に誕生した熱き名車8選(WEB CARTOP) (01/01 10:10)
-  概要: 2027年の幕開けとともに、1987年（昭和62年）にデビューしたクルマたちが誕生40周年を迎えます。バブル景気へと向かう日本経済の熱気と技術の進化が噛み合い、国産大衆車から高級セダン、さらには世界最
-- [Investing.com日本] カナダ国債利回りが急上昇、2年債は2026年に70bp超の上昇 (01/01 07:29)
 - [ZUU online] 人為的な小康状態のドル円、政策の手詰まりで円売りリスクも (12/31 15:00)
   概要: この記事は2026年12月18日に「きんざいOnline：週刊金融財政事情」で公開された「人為的な小康状態のドル円、政策の手詰まりで円売りリスクも」を一部編集し、転載したものです。 2026年初来の対
-- [ZUU online] インフレ時代になぜ不動産投資が向いているのか？ モノとお金の価値をわかりやすく解説 (12/30 18:02)
-  概要: Aさん　メーカー勤務　課長職 スーパーの商品やランチの値段などにインフレを実感。社会人4〜5年目からNISAを継続するも、ニュースなどで見聞きする「老後2,000万円問題」「インフレ」「物価高」などに
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Yahoo!ファイナンス] 資産1,000万円から3,000万円は7年以上、1億円から2億円は4年…インデックス投資を約25年続ける会社員が振り返る、含み損の停滞期(みんかぶマガジン) (01/01 18:10)
+  概要: 資産1,000万円から3,000万円になるまでに7年以上。それが、1億円から2億円への到達には、わずか4年しかかからなかった。約25年間、インデックス投資を続けてきた会社員投資家・水瀬ケンイチ氏の資産
+- [Investing.com日本] TotalEnergiesがAdani Greenとの合弁事業に1億6600万ドルを追加投資 (01/01 18:04)
+- [Investing.com日本] 半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄 (01/01 16:48)
 - [Investing.com日本] 2027年に注目すべき世界の6銘柄、AI関連以外にも広がる投資機会 (01/01 10:23)
-- [ZUU online] 【11月アクティビストサマリー】米ダルトン、文化シヤッター株を伊藤忠に274億円で売却｜旧村上系は名鉄系REITに触手 (12/30 17:32)
-  概要: 11月中、アクティビスト（物言う株主）関連で最も注目を集めた銘柄の一つが文化シヤッターだ。米投資ファンドのダルトン・インベストメンツとの3年にわたる攻防が収束。ダルトンが保有する文化シヤッター株のすべ
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1148,15 +1276,15 @@
 特に動きが大きかった指標について、その背景をニュースから推測して解説してください。
 
 【マーケットデータ】
+- 日経225: 61,060.46 pt (+0.50%)
+- TOPIX (1306連動ETF): 419.3 円 (+0.43%)
+- ドル円: 162.55 円 (+0.08%)
 - S&P 500: 7,265.61 (-0.90%)
 - NASDAQ: 24,493.17 (-0.96%)
 - ダウ: 49,520.78 (-0.88%)
-- ドル円: 162.43 円 (+0.00%)
 - 米10年債利回り: 5.200 % (+2.85%)
 - WTI原油: 取得失敗
 - 金: 取得失敗
-- 日経225: 61,060.46 pt (+0.50%)
-- TOPIX (1306連動ETF): 419.3 円 (+0.43%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
@@ -1172,39 +1300,49 @@
   -1.43円  キーエンス(6861)  -0.26%  [電機]
   -1.18円  村田製作所(6981)  -0.62%  [電機]
 ▼ S&P500 (上昇寄与TOP5)
+  ++1.54pt  Tesla, Inc.(TSLA)  +0.63%  wt:3.32%  [Consumer Discretionary]
+  ++1.26pt  ExxonMobil(XOM)  +1.19%  wt:1.45%  [Energy]
+  ++0.87pt  Chevron Corporation(CVX)  +1.29%  wt:0.92%  [Energy]
+  ++0.09pt  UnitedHealth Group(UNH)  +0.17%  wt:0.69%  [Health Care]
+  ++0.08pt  Merck & Co.(MRK)  +0.14%  wt:0.74%  [Health Care]
 ▼ S&P500 (下落寄与TOP5)
+  -7.18pt  Nvidia(NVDA)  -1.33%  wt:7.35%  [Information Technology]
+  -6.23pt  Apple Inc.(AAPL)  -0.78%  wt:10.91%  [Information Technology]
+  -5.78pt  Microsoft(MSFT)  -1.05%  wt:7.50%  [Information Technology]
+  -5.30pt  Broadcom(AVGO)  -1.74%  wt:4.16%  [Information Technology]
+  -3.36pt  Micron Technology(MU)  -2.61%  wt:1.76%  [Information Technology]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 「お年玉は小学生以下1人5000円、中高生1万円」と決めていたのに、おい・めいが増えて「合計4万5000円」の出費に…！ 親戚間で金額のズレや不満が出ない相場と、無理のない決め方とは？(ファイナンシャルフィールド) (01/01 10:20)
-  概要: 「お年玉は小学生以下1人5000円、中高生1万円」と決めていても、おい・めいが増えるにつれて、年始の出費は大きくなります。合計4万5000円ともなれば、家計への負担を感じる人もいるでしょう。▼子ども名
-- [Yahoo!ファイナンス] テスタ氏、2026年に最も多く取引したキオクシアが下落中もSNSで話題になり続け「これはめちゃくちゃ危険だなと」…投稿から読んだ需給の変化(みんかぶマガジン) (01/01 10:10)
-  概要: AI・半導体関連株に資金が集中した2026年。大型株が急騰を続ける一方、相場の転換後には１日で１割近く下落する銘柄もあった。キオクシアはテスタ氏にとっても、2026年に最も多く取引した銘柄だったという
+- [Yahoo!ファイナンス] 大納会に年初来高値を更新【NTTの株主優待】100株を2年持つと1500ポイント、5年で3000ポイント。3月29日までに買うともらえるのはいつか(LIMO) (01/01 18:19)
+  概要: 大納会に年初来高値を更新したNTT＜9432＞。12月30日の終値は187.5円でした。◆【画像】NTTの株価チャートを見る！12月30日の終値で計算すると1万8750円で100株の株主になれます（手
+- [Yahoo!ファイナンス] 新築を100とすると中古は「60〜70」の感覚…5000万円で自宅を買った20代会社員が、今マンションを買うなら中古を選ぶ理由(みんかぶマガジン) (01/01 18:10)
+  概要: マンション価格の上昇が続き、希望する物件になかなか手が届かなかった会社員にとって、2026年後半の市場の変化は購入を考えるきっかけにもなりそうだ。社会人2年目で浅草橋に約5000万円のマンションを購入
+- [Yahoo!ファイナンス] パッケージとダウンロードの販売比率は2026年、業界全体で概ね半々に…ゲーム株で資産を築いた投資家が語る「売り切り型」からの変化(みんかぶマガジン) (01/01 18:10)
+  概要: 本稿で紹介している個別銘柄：任天堂（7974）、キオクシアホールディングス（285A） ゲーム株投資で成功を収めたゆず氏は、今こそゲーム株が面白いと言う。変化の最中にあるゲーム業界について、その変化の
+- [ZUU online] 半導体の受託製造、新興国のシェアは9割超｜新興国に投資する理由が変わった背景 (01/01 16:00)
+  概要: ［PR］インベスコ・アセット・マネジメント株式会社 この記事の結論 半導体の受託製造（ファウンドリ）の世界シェア（売上高ベース）は、新興国の企業が9割超を占めています（TrendForceによる202
 - [Investing.com日本] 2027年のS&P 500は14%上昇へ、米シティが「波乱含みの1年」を予測 (01/01 08:26)
-- [Investing.com日本] Datadogの株価が本日下落した理由 (01/01 04:19)
+- [ZUU online] 「顧客を牛のように搾り取る」ケリングCEOの発言が流出　「グッチ」再建に社内外から不信感、株価は年初来50％超安 (12/31 12:02)
+  概要: ケリングの株価が12月30日のパリ市場で下落している。ルカ・デ・メオ（Luca de Meo）CEOが傘下ブランド「グッチ（GUCCI）」の社内会議で、年間数万ユーロを費やす上位顧客を「正気ではない人
 - [ZUU online] 【イベントレポート】ミスミグループの大型イベント「MISUMIX」を取材　新サービス「MISUMI MiMA」で目指す未来のものづくりとは (12/31 10:00)
   概要: 2026年11月、株式会社ミスミグループ本社が、大型イベント「MISUMIX（ミスミックス）」を東京・日本橋で開催し、2027年に提供開始予定の新たなサービス「MISUMI MiMA（MISUMI M
-- [ZUU online] 日々是相場［夕刊］――  2026年12月30日（水） (12/30 19:30)
-  概要: 日経平均 61,060.46円 △304.65円 為替 １ドル＝162.476円 売買高（東証プライム、以下同） 21億2,626万株 売買代金 6兆0130億26百万円 値上り銘柄数 749銘柄 値
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
   概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Yahoo!ファイナンス] 速すぎて規制を生んだ軽自動車も世界最速F40も同期！　ちょうど40年前の1987年に誕生した熱き名車8選(WEB CARTOP) (01/01 10:10)
-  概要: 2027年の幕開けとともに、1987年（昭和62年）にデビューしたクルマたちが誕生40周年を迎えます。バブル景気へと向かう日本経済の熱気と技術の進化が噛み合い、国産大衆車から高級セダン、さらには世界最
-- [Investing.com日本] カナダ国債利回りが急上昇、2年債は2026年に70bp超の上昇 (01/01 07:29)
 - [ZUU online] 人為的な小康状態のドル円、政策の手詰まりで円売りリスクも (12/31 15:00)
   概要: この記事は2026年12月18日に「きんざいOnline：週刊金融財政事情」で公開された「人為的な小康状態のドル円、政策の手詰まりで円売りリスクも」を一部編集し、転載したものです。 2026年初来の対
-- [ZUU online] インフレ時代になぜ不動産投資が向いているのか？ モノとお金の価値をわかりやすく解説 (12/30 18:02)
-  概要: Aさん　メーカー勤務　課長職 スーパーの商品やランチの値段などにインフレを実感。社会人4〜5年目からNISAを継続するも、ニュースなどで見聞きする「老後2,000万円問題」「インフレ」「物価高」などに
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Yahoo!ファイナンス] 資産1,000万円から3,000万円は7年以上、1億円から2億円は4年…インデックス投資を約25年続ける会社員が振り返る、含み損の停滞期(みんかぶマガジン) (01/01 18:10)
+  概要: 資産1,000万円から3,000万円になるまでに7年以上。それが、1億円から2億円への到達には、わずか4年しかかからなかった。約25年間、インデックス投資を続けてきた会社員投資家・水瀬ケンイチ氏の資産
+- [Investing.com日本] TotalEnergiesがAdani Greenとの合弁事業に1億6600万ドルを追加投資 (01/01 18:04)
+- [Investing.com日本] 半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄 (01/01 16:48)
 - [Investing.com日本] 2027年に注目すべき世界の6銘柄、AI関連以外にも広がる投資機会 (01/01 10:23)
-- [ZUU online] 【11月アクティビストサマリー】米ダルトン、文化シヤッター株を伊藤忠に274億円で売却｜旧村上系は名鉄系REITに触手 (12/30 17:32)
-  概要: 11月中、アクティビスト（物言う株主）関連で最も注目を集めた銘柄の一つが文化シヤッターだ。米投資ファンドのダルトン・インベストメンツとの3年にわたる攻防が収束。ダルトンが保有する文化シヤッター株のすべ
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
@@ -1215,15 +1353,15 @@
 <textarea id="clip-risk"     readonly style="position:absolute;left:-9999px;top:0">以下の情報から、投資判断において注視すべきリスクと注目点を抽出してください。
 
 【マーケットデータ】
+- 日経225: 61,060.46 pt (+0.50%)
+- TOPIX (1306連動ETF): 419.3 円 (+0.43%)
+- ドル円: 162.55 円 (+0.08%)
 - S&P 500: 7,265.61 (-0.90%)
 - NASDAQ: 24,493.17 (-0.96%)
 - ダウ: 49,520.78 (-0.88%)
-- ドル円: 162.43 円 (+0.00%)
 - 米10年債利回り: 5.200 % (+2.85%)
 - WTI原油: 取得失敗
 - 金: 取得失敗
-- 日経225: 61,060.46 pt (+0.50%)
-- TOPIX (1306連動ETF): 419.3 円 (+0.43%)
 
 【個別株の寄与度ランキング】
 ▼ 日経225 (上昇寄与TOP5)
@@ -1239,39 +1377,49 @@
   -1.43円  キーエンス(6861)  -0.26%  [電機]
   -1.18円  村田製作所(6981)  -0.62%  [電機]
 ▼ S&P500 (上昇寄与TOP5)
+  ++1.54pt  Tesla, Inc.(TSLA)  +0.63%  wt:3.32%  [Consumer Discretionary]
+  ++1.26pt  ExxonMobil(XOM)  +1.19%  wt:1.45%  [Energy]
+  ++0.87pt  Chevron Corporation(CVX)  +1.29%  wt:0.92%  [Energy]
+  ++0.09pt  UnitedHealth Group(UNH)  +0.17%  wt:0.69%  [Health Care]
+  ++0.08pt  Merck & Co.(MRK)  +0.14%  wt:0.74%  [Health Care]
 ▼ S&P500 (下落寄与TOP5)
+  -7.18pt  Nvidia(NVDA)  -1.33%  wt:7.35%  [Information Technology]
+  -6.23pt  Apple Inc.(AAPL)  -0.78%  wt:10.91%  [Information Technology]
+  -5.78pt  Microsoft(MSFT)  -1.05%  wt:7.50%  [Information Technology]
+  -5.30pt  Broadcom(AVGO)  -1.74%  wt:4.16%  [Information Technology]
+  -3.36pt  Micron Technology(MU)  -2.61%  wt:1.76%  [Information Technology]
 
 【関連ニュース見出し】
-- [Yahoo!ファイナンス] 「お年玉は小学生以下1人5000円、中高生1万円」と決めていたのに、おい・めいが増えて「合計4万5000円」の出費に…！ 親戚間で金額のズレや不満が出ない相場と、無理のない決め方とは？(ファイナンシャルフィールド) (01/01 10:20)
-  概要: 「お年玉は小学生以下1人5000円、中高生1万円」と決めていても、おい・めいが増えるにつれて、年始の出費は大きくなります。合計4万5000円ともなれば、家計への負担を感じる人もいるでしょう。▼子ども名
-- [Yahoo!ファイナンス] テスタ氏、2026年に最も多く取引したキオクシアが下落中もSNSで話題になり続け「これはめちゃくちゃ危険だなと」…投稿から読んだ需給の変化(みんかぶマガジン) (01/01 10:10)
-  概要: AI・半導体関連株に資金が集中した2026年。大型株が急騰を続ける一方、相場の転換後には１日で１割近く下落する銘柄もあった。キオクシアはテスタ氏にとっても、2026年に最も多く取引した銘柄だったという
+- [Yahoo!ファイナンス] 大納会に年初来高値を更新【NTTの株主優待】100株を2年持つと1500ポイント、5年で3000ポイント。3月29日までに買うともらえるのはいつか(LIMO) (01/01 18:19)
+  概要: 大納会に年初来高値を更新したNTT＜9432＞。12月30日の終値は187.5円でした。◆【画像】NTTの株価チャートを見る！12月30日の終値で計算すると1万8750円で100株の株主になれます（手
+- [Yahoo!ファイナンス] 新築を100とすると中古は「60〜70」の感覚…5000万円で自宅を買った20代会社員が、今マンションを買うなら中古を選ぶ理由(みんかぶマガジン) (01/01 18:10)
+  概要: マンション価格の上昇が続き、希望する物件になかなか手が届かなかった会社員にとって、2026年後半の市場の変化は購入を考えるきっかけにもなりそうだ。社会人2年目で浅草橋に約5000万円のマンションを購入
+- [Yahoo!ファイナンス] パッケージとダウンロードの販売比率は2026年、業界全体で概ね半々に…ゲーム株で資産を築いた投資家が語る「売り切り型」からの変化(みんかぶマガジン) (01/01 18:10)
+  概要: 本稿で紹介している個別銘柄：任天堂（7974）、キオクシアホールディングス（285A） ゲーム株投資で成功を収めたゆず氏は、今こそゲーム株が面白いと言う。変化の最中にあるゲーム業界について、その変化の
+- [ZUU online] 半導体の受託製造、新興国のシェアは9割超｜新興国に投資する理由が変わった背景 (01/01 16:00)
+  概要: ［PR］インベスコ・アセット・マネジメント株式会社 この記事の結論 半導体の受託製造（ファウンドリ）の世界シェア（売上高ベース）は、新興国の企業が9割超を占めています（TrendForceによる202
 - [Investing.com日本] 2027年のS&P 500は14%上昇へ、米シティが「波乱含みの1年」を予測 (01/01 08:26)
-- [Investing.com日本] Datadogの株価が本日下落した理由 (01/01 04:19)
+- [ZUU online] 「顧客を牛のように搾り取る」ケリングCEOの発言が流出　「グッチ」再建に社内外から不信感、株価は年初来50％超安 (12/31 12:02)
+  概要: ケリングの株価が12月30日のパリ市場で下落している。ルカ・デ・メオ（Luca de Meo）CEOが傘下ブランド「グッチ（GUCCI）」の社内会議で、年間数万ユーロを費やす上位顧客を「正気ではない人
 - [ZUU online] 【イベントレポート】ミスミグループの大型イベント「MISUMIX」を取材　新サービス「MISUMI MiMA」で目指す未来のものづくりとは (12/31 10:00)
   概要: 2026年11月、株式会社ミスミグループ本社が、大型イベント「MISUMIX（ミスミックス）」を東京・日本橋で開催し、2027年に提供開始予定の新たなサービス「MISUMI MiMA（MISUMI M
-- [ZUU online] 日々是相場［夕刊］――  2026年12月30日（水） (12/30 19:30)
-  概要: 日経平均 61,060.46円 △304.65円 為替 １ドル＝162.476円 売買高（東証プライム、以下同） 21億2,626万株 売買代金 6兆0130億26百万円 値上り銘柄数 749銘柄 値
 - [NHK経済] 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む (08/07 23:53)
   概要: 円相場や株価に影響を及ぼすアメリカの雇用統計が発表され、7月の農業分野以外の就業者は減少に転じ、市場の予想を大幅に下回りました。アメリカのFRB＝連邦準備制度理事会が早期に利上げに踏み切るという観測が
 - [NHK経済] 東芝 最終利益4兆4000億円余 キオクシアHD株の評価益などで (08/07 22:19)
   概要: 株式を非上場化して経営の立て直しを進めている東芝は、ことし4月から6月までの決算を発表し、株式を保有する半導体大手、キオクシアホールディングスの評価益などの影響で、最終的な利益が前の年の同じ時期のおよ
 - [NHK経済] NY外国為替市場 円高ドル安が進む 米雇用統計発表受け (08/07 22:14)
   概要: 7日のニューヨーク外国為替市場では、アメリカの雇用統計の発表を受けて、労働市場が減速しているという受け止めからドルを売って円を買う動きが強まりました。発表前、円相場は1ドル＝158円台前半で推移してい
-- [Yahoo!ファイナンス] 速すぎて規制を生んだ軽自動車も世界最速F40も同期！　ちょうど40年前の1987年に誕生した熱き名車8選(WEB CARTOP) (01/01 10:10)
-  概要: 2027年の幕開けとともに、1987年（昭和62年）にデビューしたクルマたちが誕生40周年を迎えます。バブル景気へと向かう日本経済の熱気と技術の進化が噛み合い、国産大衆車から高級セダン、さらには世界最
-- [Investing.com日本] カナダ国債利回りが急上昇、2年債は2026年に70bp超の上昇 (01/01 07:29)
 - [ZUU online] 人為的な小康状態のドル円、政策の手詰まりで円売りリスクも (12/31 15:00)
   概要: この記事は2026年12月18日に「きんざいOnline：週刊金融財政事情」で公開された「人為的な小康状態のドル円、政策の手詰まりで円売りリスクも」を一部編集し、転載したものです。 2026年初来の対
-- [ZUU online] インフレ時代になぜ不動産投資が向いているのか？ モノとお金の価値をわかりやすく解説 (12/30 18:02)
-  概要: Aさん　メーカー勤務　課長職 スーパーの商品やランチの値段などにインフレを実感。社会人4〜5年目からNISAを継続するも、ニュースなどで見聞きする「老後2,000万円問題」「インフレ」「物価高」などに
 - [NHK経済] 千葉 銚子 輸入サバ高騰で加工業者の約2割が倒産や廃業状態に (08/08 07:28)
   概要: サバの加工が盛んな千葉県銚子市では、原料の大半を占めるノルウェー産などの輸入サバの価格高騰で水産加工業者の採算が悪化し、およそ2割が倒産や、事実上の廃業状態にあることが分かりました。
 - [NHK経済] KDDI 楽天への回線提供の契約 9月で終了 一部では提供継続 (08/08 00:04)
   概要: KDDIが楽天モバイルに回線を貸し出す「ローミング契約」について、KDDIの松田浩路社長は、決算会見で、現在の契約は9月末で終了するものの、過疎地などエリアを限定して通信回線の提供を続ける考えを明らか
+- [Yahoo!ファイナンス] 資産1,000万円から3,000万円は7年以上、1億円から2億円は4年…インデックス投資を約25年続ける会社員が振り返る、含み損の停滞期(みんかぶマガジン) (01/01 18:10)
+  概要: 資産1,000万円から3,000万円になるまでに7年以上。それが、1億円から2億円への到達には、わずか4年しかかからなかった。約25年間、インデックス投資を続けてきた会社員投資家・水瀬ケンイチ氏の資産
+- [Investing.com日本] TotalEnergiesがAdani Greenとの合弁事業に1億6600万ドルを追加投資 (01/01 18:04)
+- [Investing.com日本] 半導体株は2027年初めに底打ちか、米金融大手が選ぶ有望5銘柄 (01/01 16:48)
 - [Investing.com日本] 2027年に注目すべき世界の6銘柄、AI関連以外にも広がる投資機会 (01/01 10:23)
-- [ZUU online] 【11月アクティビストサマリー】米ダルトン、文化シヤッター株を伊藤忠に274億円で売却｜旧村上系は名鉄系REITに触手 (12/30 17:32)
-  概要: 11月中、アクティビスト（物言う株主）関連で最も注目を集めた銘柄の一つが文化シヤッターだ。米投資ファンドのダルトン・インベストメンツとの3年にわたる攻防が収束。ダルトンが保有する文化シヤッター株のすべ
 - [NHK経済] 石油元売りに新交付金案 原油の代替調達促す 経産省会合で (08/07 22:28)
   概要: 原油の調達先を多角化するため、石油元売り会社がホルムズ海峡をはじめリスクの高いルートを避けて調達する場合、会社に対して交付金を支給するという案が7日に開かれた経済産業省の会合で新たに示されました。
 
